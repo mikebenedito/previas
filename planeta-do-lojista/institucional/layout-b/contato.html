@@ -1,0 +1,466 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Planeta do Lojista · Prévia (Layout B)</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</head>
+<body>
+<div id="dc-raiz"></div>
+<template id="dc-m-BContato">
+
+<div data-topo="{{idTopo}}" style="container-type: inline-size; width: 100%; background: {{cor.fundo}}; font-family: Inter, sans-serif; color: {{cor.texto}}; font-size: 17px; line-height: 1.6; overflow: clip">
+  <dc-import name="BCabecalho" cores="{{cor}}" ativo="contato" celular="{{celular}}" hint-size="100%,92px"></dc-import>
+  <section style="max-width: 860px; margin: 0 auto; padding: 64px 24px 40px; display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center">
+    
+    <h1 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 800; font-size: clamp(36px, 5cqi, 56px); line-height: 1.06">Contato</h1>
+    <span aria-hidden="true" style="width: 56px; height: 4px; border-radius: 4px; background: {{cor.destaque}}"></span>
+    <p style="margin: 0; font-size: 19px; color: {{cor.textoSuave}}">Fale com a gente pelo WhatsApp ou venha até a loja.</p>
+  </section>
+
+  <section style="max-width: 1180px; margin: 0 auto; padding: 8px 24px 56px; display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start">
+    <div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
+      <a href="#" style="background: {{cor.destaque}}; color: #ffffff; border-radius: 10px; padding: 26px; display: flex; gap: 16px; align-items: center; text-decoration: none"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.5A9 9 0 1 1 21 12z"/></svg><span style="display: flex; flex-direction: column"><span style="font-weight: 600">Chame no WhatsApp</span><span style="font-family: Manrope, sans-serif; font-weight: 800; font-size: 26px">(16) 99325-0601</span></span></a>
+      <span style="display: flex; gap: 10px; align-items: flex-start; color: {{cor.texto}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="{{cor.destaque}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap">Endereço: </span><b>Av. Brasil, 2263</b><br>Vila Aparecida, Franca · SP</span></span>
+      <span style="display: flex; gap: 10px; align-items: flex-start; color: {{cor.texto}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="{{cor.destaque}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap">Horário: </span><b>Seg a sex, 9h às 18h</b><br>Sábado, 9h às 13h</span></span>
+      <span style="display: flex; gap: 10px; align-items: flex-start; color: {{cor.texto}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="{{cor.destaque}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8"/></svg><span><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap">Instagram: </span><b>@planetado_lojista</b></span></span>
+    </div>
+    <form style="flex: 1 1 400px; min-width: 0; background: {{cor.cartao}}; border-radius: 10px; padding: 32px; display: flex; flex-direction: column; gap: 16px; border: 1px solid {{cor.borda}};">
+      <h2 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 800; font-size: 28px">Peça um orçamento</h2>
+      <sc-if value="{{enviado}}" hint-placeholder-val="{{ false }}">
+        <p role="status" style="margin: 0; padding: 16px; border-radius: 10px; background: {{cor.superficie}}; font-weight: 600">Recebemos o seu pedido. Um vendedor vai te chamar no WhatsApp.</p>
+      </sc-if>
+      <label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 15px">Seu nome<input type="text" style="color: {{cor.texto}}; background: {{cor.campo}}; min-height: 48px; box-sizing: border-box; padding: 10px 14px; border: 1px solid #7a82a3; border-radius: 10px; font: inherit; font-weight: 400; background: {{cor.fundo}}"></label>
+      <label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 15px">Nome da sua loja<input type="text" style="color: {{cor.texto}}; background: {{cor.campo}}; min-height: 48px; box-sizing: border-box; padding: 10px 14px; border: 1px solid #7a82a3; border-radius: 10px; font: inherit; font-weight: 400; background: {{cor.fundo}}"></label>
+      <label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 15px">WhatsApp<input type="tel" placeholder="(00) 00000-0000" style="color: {{cor.texto}}; background: {{cor.campo}}; min-height: 48px; box-sizing: border-box; padding: 10px 14px; border: 1px solid #7a82a3; border-radius: 10px; font: inherit; font-weight: 400; background: {{cor.fundo}}"></label>
+      <label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 15px">O que você procura<select style="color: {{cor.texto}}; min-height: 48px; box-sizing: border-box; padding: 10px 14px; border: 1px solid #7a82a3; border-radius: 10px; font: inherit; font-weight: 400; background: {{cor.campo}}"><option>Manequins</option><option>Cabides (promoção)</option><option>Araras</option><option>Suportes para vitrine</option><option>Expositores</option><option>Espelhos (promoção)</option><option>Balcões e estantes</option><option>Etiquetas</option><option>Acessórios (porta-preços, placas)</option><option>Móvel sob encomenda</option></select></label>
+      <button type="button" onClick="{{enviar}}" style="display: inline-flex; gap: 8px; align-items: center; align-self: flex-start; min-height: 50px; padding: 12px 26px; border: 0; border-radius: 10px; background: {{cor.destaque}}; color: #ffffff; font: 700 17px Inter, sans-serif; cursor: pointer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: 0 0 auto"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.5A9 9 0 1 1 21 12z"/></svg>Quero um orçamento</button>
+    </form>
+  </section>
+
+  <section style="max-width: 1180px; margin: 0 auto; padding: 0 24px 80px">
+    <div style="min-height: 340px; border-radius: 10px; background: {{cor.superficie}}; display: flex; align-items: center; justify-content: center; gap: 8px; color: {{cor.textoSuave}}; font-weight: 700; font-size: 15px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="{{cor.textoSuave}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Mapa do Google: Av. Brasil, 2263</div>
+  </section>
+
+  <dc-import name="BRodape" cores="{{cor}}" celular="{{celular}}" hint-size="100%,400px"></dc-import>
+  <!-- Botão flutuante de modo claro/escuro (D54) -->
+  <div style="position: sticky; bottom: 16px; height: 0; z-index: 60; pointer-events: none">
+    <button type="button" onClick="{{trocarModo}}" aria-label="{{rotuloModo}}" title="{{rotuloModo}}" style="position: absolute; left: 16px; bottom: 0; pointer-events: auto; width: 52px; height: 52px; padding: 0; display: inline-flex; align-items: center; justify-content: center; border: 1.5px solid {{cor.borda}}; border-radius: 999px; background: {{cor.cartao}}; color: {{cor.texto}}; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3); cursor: pointer"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{iconeModo}}"/></svg></button>
+    <sc-if value="{{mostrarTopo}}" hint-placeholder-val="{{ false }}">
+      <button type="button" onClick="{{irTopo}}" aria-label="Voltar ao topo" style="position: absolute; right: 16px; bottom: 0; pointer-events: auto; width: 52px; height: 52px; border: 2px solid #ffffff; border-radius: 999px; background: {{cor.destaque}}; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3); cursor: pointer; display: inline-flex; align-items: center; justify-content: center; padding: 0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+    </sc-if>
+  </div>
+</div>
+</template>
+<template id="dc-m-BCabecalho">
+
+<header style="width: 100%; font-family: Inter, sans-serif; background: {{cor.topo}}; color: {{cor.texto}}; border-bottom: 1px solid {{cor.borda}}">
+  <div style="max-width: 1180px; margin: 0 auto; padding: 10px 24px; display: flex; flex-wrap: {{quebraLinha}}; align-items: center; justify-content: space-between; gap: {{espacoItens}}">
+    <a href="{{l.inicio}}" aria-label="Planeta do Lojista, página inicial" style="display: inline-flex"><img src="img/11b7529c-11b7529c04441ab1f81db163871b308c.png" alt="Planeta do Lojista" style="background: {{cor.logoFundo}}; padding: {{cor.logoPad}}; box-sizing: border-box; border-radius: 10px; height: 64px; width: auto; display: block"></a>
+    <sc-if value="{{menuLinha}}" hint-placeholder-val="{{ true }}">
+      <nav aria-label="Menu principal" style="flex: 1 1 360px; display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; font-weight: 600; font-size: 16px">
+        <sc-for list="{{links}}" as="link" hint-placeholder-count="4">
+          <a href="{{link.href}}" aria-current="{{link.current}}" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px; text-decoration: none; color: {{link.cor}}; background: {{link.fundo}}">{{link.label}}</a>
+        </sc-for>
+      </nav>
+      <span style="display: inline-flex; gap: 6px; align-items: center; font-weight: 700; font-size: 15px; white-space: nowrap"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="{{cor.destaque}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>(16) 99325-0601</span>
+    </sc-if>
+    <div style="display: flex; align-items: center; gap: 8px">
+      <a href="#" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; box-sizing: border-box; padding: 10px 14px; border-radius: 10px; background: {{cor.destaque}}; color: #ffffff; font-weight: 700; text-decoration: none; font-size: 15px; white-space: nowrap"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.5A9 9 0 1 1 21 12z"/></svg>{{textoZap}}</a>
+      <sc-if value="{{celular}}" hint-placeholder-val="{{ false }}">
+        <button type="button" onClick="{{alternar}}" aria-expanded="{{expandido}}" style="display: inline-flex; align-items: center; gap: 6px; min-height: 44px; box-sizing: border-box; padding: 10px 12px; border: 1.5px solid #7a82a3; border-radius: 10px; background: {{cor.cartao}}; color: {{cor.texto}}; font: 700 15px Inter, sans-serif; cursor: pointer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="{{cor.texto}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{iconeMenu}}"/></svg>Menu</button>
+      </sc-if>
+    </div>
+  </div>
+  <sc-if value="{{menuAberto}}" hint-placeholder-val="{{ false }}">
+    <nav aria-label="Menu principal" style="padding: 4px 24px 18px; display: flex; flex-direction: column; font-family: Manrope, sans-serif; font-weight: 700; font-size: 17px; border-top: 1px solid {{cor.borda}}">
+      <sc-for list="{{links}}" as="link" hint-placeholder-count="4">
+        <a href="{{link.href}}" aria-current="{{link.current}}" style="display: flex; align-items: center; justify-content: space-between; min-height: 52px; border-bottom: 1px solid {{cor.borda}}; text-decoration: none; color: {{link.cor}}">{{link.label}}<span aria-hidden="true" style="color: {{cor.destaqueTexto}}">→</span></a>
+      </sc-for>
+      <span style="margin-top: 14px; display: flex; gap: 8px; align-items: center; font-family: Inter, sans-serif; font-weight: 600; font-size: 16px; color: {{cor.texto}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="{{cor.destaque}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>(16) 99325-0601</span>
+    </nav>
+  </sc-if>
+</header>
+</template>
+<template id="dc-m-BRodape">
+
+<footer style="width: 100%; background: {{cor.rodape}}; color: {{cor.texto}}; font-family: Inter, sans-serif; font-size: 16px; line-height: 1.6; border-top: 1px solid {{cor.borda}}">
+  <div style="max-width: 1180px; margin: 0 auto; padding: 56px 24px 28px; display: flex; flex-direction: column; align-items: center; gap: 26px; text-align: center">
+    <img src="img/11b7529c-11b7529c04441ab1f81db163871b308c.png" alt="Planeta do Lojista" style="background: {{cor.logoFundo}}; padding: {{cor.logoPad}}; box-sizing: border-box; border-radius: 10px; height: 96px; width: auto; display: block">
+    <nav aria-label="Rodapé" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 28px; font-weight: 600"><a href="{{l.inicio}}" style="display: inline-flex; align-items: center; min-height: 44px; color: {{cor.texto}}">Início</a><a href="{{l.sobre}}" style="display: inline-flex; align-items: center; min-height: 44px; color: {{cor.texto}}">Quem somos</a><a href="{{l.produtos}}" style="display: inline-flex; align-items: center; min-height: 44px; color: {{cor.texto}}">Produtos</a><a href="{{l.contato}}" style="display: inline-flex; align-items: center; min-height: 44px; color: {{cor.texto}}">Contato</a></nav>
+    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 32px; text-align: left"><span style="display: flex; gap: 10px; align-items: flex-start; color: {{cor.textoSuave}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="{{cor.destaque}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap">Endereço: </span>Av. Brasil, 2263, Vila Aparecida, Franca · SP</span></span><span style="display: flex; gap: 10px; align-items: flex-start; color: {{cor.textoSuave}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="{{cor.destaque}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap">Telefone e WhatsApp: </span>(16) 99325-0601</span></span><span style="display: flex; gap: 10px; align-items: flex-start; color: {{cor.textoSuave}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="{{cor.destaque}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8"/></svg><span><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap">Instagram: </span>@planetado_lojista</span></span><span style="display: flex; gap: 10px; align-items: flex-start; color: {{cor.textoSuave}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="{{cor.destaque}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap">Horário: </span>Seg a sex 9h–18h · Sáb 9h–13h</span></span></div>
+    <span style="font-size: 14px; color: {{cor.textoSuave}}; border-top: 1px solid {{cor.borda}}; padding-top: 18px; width: 100%">© 2026 Planeta do Lojista · CNPJ [CNPJ] · Compra pelo WhatsApp ou na loja</span>
+  </div>
+</footer>
+</template>
+<script>window.DC_CONFIG = {"alvo":"BContato","blobs":{"11b7529c04441ab1f81db163871b308c":"img/11b7529c-11b7529c04441ab1f81db163871b308c.png","1edeb7623d97091b016cfc68dcca54fb":"img/1edeb762-1edeb7623d97091b016cfc68dcca54fb.webp","2ef33ee3dfa558cb916a5a6f62d7155d":"img/2ef33ee3-2ef33ee3dfa558cb916a5a6f62d7155d.webp","343e5b43b2074c4e7eac428893ebbf3c":"img/343e5b43-343e5b43b2074c4e7eac428893ebbf3c.jpg","40165ab7e4c694e9c5b8dc9b85915596":"img/40165ab7-40165ab7e4c694e9c5b8dc9b85915596.jpg","410f65350452061d1a351b21957c8644":"img/410f6535-410f65350452061d1a351b21957c8644.jpg","4ce6a1c835d78e58e995472e16efbd60":"img/4ce6a1c8-4ce6a1c835d78e58e995472e16efbd60.jpg","51cad7f5b6e96eb829b4b000f1a79c77":"img/51cad7f5-51cad7f5b6e96eb829b4b000f1a79c77.webp","796e9f61ff4dde11dcb2d33270150038":"img/796e9f61-796e9f61ff4dde11dcb2d33270150038.webp","7c692fc8908835097ae3be71efd6a401":"img/7c692fc8-7c692fc8908835097ae3be71efd6a401.jpg","8649bc96cb0144838d8927558ffd1e84":"img/8649bc96-8649bc96cb0144838d8927558ffd1e84.jpg","8883f253ddc6196b8f059e4ab7162ba5":"img/8883f253-8883f253ddc6196b8f059e4ab7162ba5.webp","8a0c8d110da4b76ee17d8cfeb2f040f5":"img/8a0c8d11-8a0c8d110da4b76ee17d8cfeb2f040f5.jpg","b66517eb75719b0db54bbaef29d8927d":"img/b66517eb-b66517eb75719b0db54bbaef29d8927d.jpg","bf1382738d390d08708f97ab9f8d5c5e":"img/bf138273-bf1382738d390d08708f97ab9f8d5c5e.jpg","c91c5873f6ed600b26b4536b620f23de":"img/c91c5873-c91c5873f6ed600b26b4536b620f23de.jpg","dccdcdef473e4345dcae13527e76105a":"img/dccdcdef-dccdcdef473e4345dcae13527e76105a.jpg","e070ac6766cf5db1bd5bdafc02dcb216":"img/e070ac67-e070ac6766cf5db1bd5bdafc02dcb216.jpg","ebe65cfdb7b813b1aa0cb762a1fe482d":"img/ebe65cfd-ebe65cfdb7b813b1aa0cb762a1fe482d.jpg","ecb52603eca793e47a0e950b69ec31dd":"img/ecb52603-ecb52603eca793e47a0e950b69ec31dd.jpg","ed5909b79e71d562aa28dcd05aadda2b":"img/ed5909b7-ed5909b79e71d562aa28dcd05aadda2b.jpg","f88388db7940a5cb417b1d48383b2578":"img/f88388db-f88388db7940a5cb417b1d48383b2578.jpg"},"links":{"BInicio.dc.html":"index.html","BSobre.dc.html":"quem-somos.html","BProdutos.dc.html":"produtos.html","BContato.dc.html":"contato.html","BCelInicio.dc.html":"index.html","BCelSobre.dc.html":"quem-somos.html","BCelProdutos.dc.html":"produtos.html","BCelContato.dc.html":"contato.html"},"padroes":{"BContato":{"celular":false,"modo":"claro","marca":"#151a33","destaque":"#d71f27","fundoClaro":"#ffffff","fundoPaginaClaro":"#f6f7fb","superficieClaro":"#e4e7f3","textoClaro":"#151a33","textoSuaveClaro":"#545a70","bordaClaro":"#c9cfe6","fundoEscuro":"#181818","fundoPaginaEscuro":"#0f0f0f","secaoEscuro":"#222222","cartaoEscuro":"#2c2c2c","superficieEscuro":"#363636","textoEscuro":"#f2f2f2","textoSuaveEscuro":"#b3b3b3","bordaEscuro":"#3d3d3d","marcaNoEscuro":"#d2d6e6","destaqueNoEscuro":"#d71f27"},"BCabecalho":{"celular":false,"ativo":"inicio"},"BRodape":{"celular":false}},"nomesProps":{"BContato":["celular","cores","modo","marca","destaque","fundoClaro","fundoPaginaClaro","superficieClaro","textoClaro","textoSuaveClaro","bordaClaro","fundoEscuro","fundoPaginaEscuro","secaoEscuro","cartaoEscuro","superficieEscuro","textoEscuro","textoSuaveEscuro","bordaEscuro","marcaNoEscuro","destaqueNoEscuro"],"BCabecalho":["celular","ativo","cores"],"BRodape":["celular","cores"]},"props":{"modo":"claro"},"propCelular":"celular","larguraCelular":760};</script>
+<script>
+// dc-solto.js: faz um artboard .dc.html (protótipo do Claude) funcionar como página comum,
+// sem login e sem o editor. Lê os modelos de <template id="dc-m-<Nome>">, as classes de
+// window.DC_CLASSES e as configurações de window.DC_CONFIG (feitos pelo exportar.js).
+// Junta as peças importadas (<dc-import>), como cabeçalho e rodapé.
+(function () {
+  'use strict';
+  var CFG = window.DC_CONFIG || {};
+  var BLOBS = CFG.blobs || {};
+  var LINKS = CFG.links || {};
+
+  function trocaBlobs(s) {
+    if (typeof s !== 'string' || s.indexOf('/_blob/') < 0) return s;
+    return s.replace(/\/_blob\/([0-9a-f]{32})/g, function (m, id) { return BLOBS[id] || m; });
+  }
+  function trocaLink(s) {
+    if (typeof s !== 'string') return s;
+    var i = s.indexOf('#'), base = i < 0 ? s : s.slice(0, i), resto = i < 0 ? '' : s.slice(i);
+    return LINKS[base] ? LINKS[base] + resto : s;
+  }
+
+  window.DCLogic = class DCLogic {
+    constructor(props) { this.props = props || {}; this.state = {}; }
+    setState(o) {
+      var novo = typeof o === 'function' ? o(this.state || {}, this.props) : o;
+      this.state = Object.assign({}, this.state || {}, novo || {});
+      agenda();
+    }
+    forceUpdate() { agenda(); }
+  };
+
+  function procura(escopo, caminho) {
+    caminho = caminho.trim();
+    if (caminho === 'true') return true;
+    if (caminho === 'false') return false;
+    if (caminho === 'null') return null;
+    if (/^-?\d+(\.\d+)?$/.test(caminho)) return Number(caminho);
+    if (/^'.*'$/.test(caminho) || /^".*"$/.test(caminho)) return caminho.slice(1, -1);
+    var v = escopo;
+    var partes = caminho.split('.');
+    for (var i = 0; i < partes.length; i++) { if (v == null) return undefined; v = v[partes[i]]; }
+    return v;
+  }
+  var SO_BURACO = /^\s*\{\{([^}]*)\}\}\s*$/;
+  function texto(str, escopo) {
+    return str.replace(/\{\{([^}]*)\}\}/g, function (m, c) { var v = procura(escopo, c); return v == null ? '' : String(v); });
+  }
+  function valorAtr(v, escopo) {
+    var m = v.match(SO_BURACO);
+    return m ? procura(escopo, m[1]) : (v.indexOf('{{') >= 0 ? texto(v, escopo) : v);
+  }
+
+  function ouvir(el, tipo) {
+    el.__ev = el.__ev || {};
+    el.__tipos = el.__tipos || {};
+    if (el.__tipos[tipo]) return;
+    el.__tipos[tipo] = true;
+    el.addEventListener(tipo, function (e) { var f = el.__ev && el.__ev[tipo]; if (typeof f === 'function') f(e); });
+  }
+
+  // ---- peças (componentes) ----
+  var INST = {};          // instâncias vivas, pela chave do lugar onde aparecem
+  var novosMontados = []; // instâncias criadas neste desenho (para chamar componentDidMount)
+
+  function nomeProp(nome, attr) {
+    var lista = (CFG.nomesProps || {})[nome] || [];
+    var a = attr.toLowerCase(), semTraco = a.replace(/-/g, '');
+    for (var i = 0; i < lista.length; i++) if (lista[i].toLowerCase() === a || lista[i].toLowerCase() === semTraco) return lista[i];
+    return attr.replace(/-([a-z])/g, function (m, c) { return c.toUpperCase(); });
+  }
+
+  function instancia(nome, chave, props) {
+    var inst = INST[chave];
+    if (!inst || inst.__nome !== nome) {
+      var Classe = (window.DC_CLASSES || {})[nome];
+      if (!Classe) throw new Error('peça não exportada: ' + nome);
+      inst = new Classe(props);
+      if (!inst.state) inst.state = {};
+      inst.__nome = nome;
+      INST[chave] = inst;
+      novosMontados.push(inst);
+    } else {
+      inst.props = props;
+    }
+    return inst;
+  }
+
+  function desenhaPeca(inst, chave, saida) {
+    var modelo = document.getElementById('dc-m-' + inst.__nome);
+    var escopo = inst.renderVals ? (inst.renderVals() || {}) : {};
+    var ctx = { chave: chave, cont: 0 };
+    filhos(modelo.content, escopo, saida, ctx);
+  }
+
+  // monta nós novos (soltos) a partir do modelo
+  function monta(no, escopo, saida, ctx) {
+    if (no.nodeType === 3) {
+      var t = no.nodeValue;
+      saida.push(document.createTextNode(t.indexOf('{{') >= 0 ? trocaBlobs(texto(t, escopo)) : t));
+      return;
+    }
+    if (no.nodeType !== 1) return;
+    var nome = no.localName;
+    if (nome === 'sc-for') {
+      var lista = procura(escopo, (no.getAttribute('list') || '').replace(/^\s*\{\{|\}\}\s*$/g, '')) || [];
+      var como = no.getAttribute('as') || 'item';
+      var comoIndice = no.getAttribute('index-as');
+      for (var i = 0; i < lista.length; i++) {
+        var e2 = Object.create(escopo);
+        e2[como] = lista[i];
+        if (comoIndice) e2[comoIndice] = i;
+        filhos(no, e2, saida, ctx);
+      }
+      return;
+    }
+    if (nome === 'sc-if') {
+      var val = procura(escopo, (no.getAttribute('value') || '').replace(/^\s*\{\{|\}\}\s*$/g, ''));
+      if (val) filhos(no, escopo, saida, ctx);
+      return;
+    }
+    if (nome === 'dc-import') {
+      var peca = no.getAttribute('name');
+      var props = Object.assign({}, (CFG.padroes || {})[peca] || {});
+      for (var p = 0; p < no.attributes.length; p++) {
+        var an = no.attributes[p].name;
+        if (an === 'name' || an.indexOf('hint-') === 0) continue;
+        props[nomeProp(peca, an)] = valorAtr(no.attributes[p].value, escopo);
+      }
+      var chave = ctx.chave + '/' + peca + '#' + (ctx.cont++);
+      desenhaPeca(instancia(peca, chave, props), chave, saida);
+      return;
+    }
+    if (nome.indexOf('sc-') === 0) { filhos(no, escopo, saida, ctx); return; }
+    var el = document.createElementNS(no.namespaceURI, no.localName);
+    var atrs = no.attributes;
+    for (var a = 0; a < atrs.length; a++) {
+      var n = atrs[a].name, v = atrs[a].value;
+      if (n.indexOf('hint-') === 0) continue;
+      var m = v.match(SO_BURACO);
+      if (n.indexOf('on') === 0 && n.length > 2) {
+        var f = m ? procura(escopo, m[1]) : null;
+        if (typeof f === 'function') { el.__ev = el.__ev || {}; el.__ev[n.slice(2)] = f; ouvir(el, n.slice(2)); }
+        continue;
+      }
+      var x;
+      if (m) {
+        x = procura(escopo, m[1]);
+        if (x === false || x == null) continue;
+        x = x === true ? '' : String(x);
+      } else {
+        x = v.indexOf('{{') >= 0 ? texto(v, escopo) : v;
+      }
+      x = trocaBlobs(x);
+      if (n === 'href') x = trocaLink(x);
+      el.setAttribute(n, x);
+    }
+    var dentro = [];
+    filhos(no, escopo, dentro, ctx);
+    for (var k = 0; k < dentro.length; k++) el.appendChild(dentro[k]);
+    saida.push(el);
+  }
+  function filhos(no, escopo, saida, ctx) {
+    var c = no.childNodes;
+    for (var i = 0; i < c.length; i++) monta(c[i], escopo, saida, ctx);
+  }
+
+  // atualiza a página viva só onde mudou (não apaga o que a pessoa digitou nos campos)
+  function remenda(pai, novos) {
+    var i;
+    for (i = 0; i < novos.length; i++) {
+      var velho = pai.childNodes[i], novo = novos[i];
+      if (!velho) { pai.appendChild(novo); continue; }
+      if (velho.nodeType !== novo.nodeType || velho.nodeName !== novo.nodeName) { pai.replaceChild(novo, velho); continue; }
+      if (velho.nodeType === 3) { if (velho.nodeValue !== novo.nodeValue) velho.nodeValue = novo.nodeValue; continue; }
+      var va = velho.attributes, j;
+      for (j = va.length - 1; j >= 0; j--) if (!novo.hasAttribute(va[j].name)) velho.removeAttribute(va[j].name);
+      var na = novo.attributes;
+      for (j = 0; j < na.length; j++) if (velho.getAttribute(na[j].name) !== na[j].value) velho.setAttribute(na[j].name, na[j].value);
+      velho.__ev = novo.__ev || {};
+      for (var tipo in velho.__ev) ouvir(velho, tipo);
+      remenda(velho, Array.prototype.slice.call(novo.childNodes));
+    }
+    while (pai.childNodes.length > novos.length) pai.removeChild(pai.lastChild);
+  }
+
+  var raiz, raizInst, pendente = false;
+  function agenda() {
+    if (pendente || !raizInst) return;
+    pendente = true;
+    Promise.resolve().then(function () { pendente = false; desenha(); });
+  }
+  function desenha() {
+    var novos = [];
+    desenhaPeca(raizInst, 'raiz', novos);
+    remenda(raiz, novos);
+    var montar = novosMontados; novosMontados = [];
+    for (var i = 0; i < montar.length; i++) if (typeof montar[i].componentDidMount === 'function') montar[i].componentDidMount();
+  }
+
+  function liga() {
+    raiz = document.getElementById('dc-raiz');
+    var props = Object.assign({}, (CFG.padroes || {})[CFG.alvo] || {}, CFG.props || {});
+    var cel = CFG.propCelular;
+    var mq = cel ? window.matchMedia('(max-width: ' + (CFG.larguraCelular || 760) + 'px)') : null;
+    if (mq) props[cel] = mq.matches;
+    novosMontados = [];
+    raizInst = instancia(CFG.alvo, 'raiz', props);
+    desenha();
+    if (mq) {
+      var muda = function () { raizInst.props = Object.assign({}, raizInst.props); raizInst.props[cel] = mq.matches; agenda(); };
+      if (mq.addEventListener) mq.addEventListener('change', muda); else mq.addListener(muda);
+    }
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', liga); else liga();
+})();
+
+</script>
+<script>
+window.DC_CLASSES = window.DC_CLASSES || {};
+window.DC_CLASSES["BContato"] = (function () {
+
+class Component extends DCLogic {
+  tema() {
+    const P = this.props;
+    const G = window.__plTema || (window.__plTema = { modo: (() => { try { return sessionStorage.getItem('plModo'); } catch (e) { return null; } })(), ouvintes: new Set() });
+    if (P.cores) return P.cores;
+    G.ouvintes.add(this);
+    const d = (k, v) => (P[k] == null || P[k] === '' ? v : P[k]);
+    const painel = d('modo', 'claro');
+    if (this._painel !== undefined && this._painel !== painel) { G.modo = null; try { sessionStorage.removeItem('plModo'); } catch (e) {} }
+    this._painel = painel;
+    const marca = d('marca', '#151a33'), destaque = d('destaque', '#d71f27');
+    if ((G.modo || painel) === 'escuro') return { escuro: true, marca: marca, destaque: destaque, fundo: d('fundoEscuro', '#181818'), fundo2: d('fundoPaginaEscuro', '#0f0f0f'), secao: d('secaoEscuro', '#222222'), cartao: d('cartaoEscuro', '#2c2c2c'), campo: '#141414', topo: '#0a0a0a', rodape: '#0a0a0a', superficie: d('superficieEscuro', '#363636'), foto: '#e9ecf6', texto: d('textoEscuro', '#f2f2f2'), textoSuave: d('textoSuaveEscuro', '#b3b3b3'), borda: d('bordaEscuro', '#3d3d3d'), marcaTexto: d('marcaNoEscuro', '#d2d6e6'), destaqueTexto: d('destaqueNoEscuro', destaque), promoFundo: '#3a1c1f', promoTexto: '#ff9aa0', promoBorda: '#a3232b', promoChipTexto: '#ff2a2a', cabecalhoC: '#0a0a0a', botaoCarrossel: destaque, depoimentos: '#1b1b1b', logoFundo: '#ffffff', logoPad: '4px 10px' };
+    const fundo = d('fundoClaro', '#ffffff');
+    return { escuro: false, marca: marca, destaque: destaque, fundo: fundo, fundo2: d('fundoPaginaClaro', '#f6f7fb'), secao: fundo, cartao: fundo, campo: fundo, topo: fundo, rodape: fundo, superficie: d('superficieClaro', '#e4e7f3'), foto: '#eef0f7', texto: d('textoClaro', '#151a33'), textoSuave: d('textoSuaveClaro', '#545a70'), borda: d('bordaClaro', '#c9cfe6'), marcaTexto: marca, destaqueTexto: destaque, promoFundo: '#fbe9ea', promoTexto: '#b3141c', promoBorda: '#e3a1a5', promoChipTexto: destaque, cabecalhoC: '#0b0d18', botaoCarrossel: marca, depoimentos: '#eef0f7', logoFundo: 'transparent', logoPad: '4px 10px' };
+  }
+  componentDidMount() { this.vigiarTopo(); }
+  componentWillUnmount() { this.pararTopo(); }
+  vigiarTopo() {
+    if (this.onRolarTopo) return;
+    this.onRolarTopo = (e) => {
+      try {
+        const t = e.target;
+        let y = 0;
+        if (!t || t === document || t === document.documentElement || t === document.body) { y = window.scrollY || 0; this.roladorTopo = null; }
+        else { const r = document.querySelector('[data-topo="' + this.idTopo + '"]'); if (!r || !t.contains || !t.contains(r)) return; y = t.scrollTop; this.roladorTopo = t; }
+        const m = y > 600;
+        if (m !== (this.state?.topo === true)) this.setState({ topo: m });
+      } catch (err) {}
+    };
+    try { document.addEventListener('scroll', this.onRolarTopo, true); } catch (e) {}
+  }
+  pararTopo() { try { document.removeEventListener('scroll', this.onRolarTopo, true); } catch (e) {} this.onRolarTopo = null; }
+  irTopo() {
+    let reduz = false;
+    try { reduz = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
+    try { if (this.roladorTopo) this.roladorTopo.scrollTo({ top: 0, behavior: reduz ? 'auto' : 'smooth' }); else window.scrollTo({ top: 0, behavior: reduz ? 'auto' : 'smooth' }); } catch (e) {}
+  }
+  renderVals() {
+    const cor = this.tema();
+    const cel = this.props.celular === true;
+    const l = cel ? {"inicio":"BCelInicio.dc.html","sobre":"BCelSobre.dc.html","produtos":"BCelProdutos.dc.html","contato":"BCelContato.dc.html"} : {"inicio":"BInicio.dc.html","sobre":"BSobre.dc.html","produtos":"BProdutos.dc.html","contato":"BContato.dc.html"};
+    
+    return {
+      idTopo: this.idTopo || (this.idTopo = 't' + Math.random().toString(36).slice(2)),
+      mostrarTopo: this.state?.topo === true,
+      irTopo: () => this.irTopo(),
+      naoCelular: this.props.celular !== true,
+      trocarModo: () => { const G = window.__plTema; if (!G) return; const novo = this.tema().escuro ? 'claro' : 'escuro'; G.modo = novo; try { sessionStorage.setItem('plModo', novo); } catch (e) {} G.ouvintes.forEach((c) => { try { c.setState({ modoTema: novo }); } catch (e) {} }); },
+      rotuloModo: this.tema().escuro ? 'Modo claro' : 'Modo escuro',
+      iconeModo: this.tema().escuro ? 'M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M5.6 18.4L7 17M17 7l1.4-1.4M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0z' : 'M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z',
+      cor: cor,
+      marca: cor.marca,
+      celular: cel,
+      l: l,
+      enviado: this.state?.enviado === true,
+      enviar: () => this.setState({ enviado: true }),
+    };
+  }
+}
+
+return Component;
+})();
+window.DC_CLASSES["BCabecalho"] = (function () {
+
+class Component extends DCLogic {
+  tema() {
+    const P = this.props;
+    const G = window.__plTema || (window.__plTema = { modo: (() => { try { return sessionStorage.getItem('plModo'); } catch (e) { return null; } })(), ouvintes: new Set() });
+    if (P.cores) return P.cores;
+    G.ouvintes.add(this);
+    const d = (k, v) => (P[k] == null || P[k] === '' ? v : P[k]);
+    const painel = d('modo', 'claro');
+    if (this._painel !== undefined && this._painel !== painel) { G.modo = null; try { sessionStorage.removeItem('plModo'); } catch (e) {} }
+    this._painel = painel;
+    const marca = d('marca', '#151a33'), destaque = d('destaque', '#d71f27');
+    if ((G.modo || painel) === 'escuro') return { escuro: true, marca: marca, destaque: destaque, fundo: d('fundoEscuro', '#181818'), fundo2: d('fundoPaginaEscuro', '#0f0f0f'), secao: d('secaoEscuro', '#222222'), cartao: d('cartaoEscuro', '#2c2c2c'), campo: '#141414', topo: '#0a0a0a', rodape: '#0a0a0a', superficie: d('superficieEscuro', '#363636'), foto: '#e9ecf6', texto: d('textoEscuro', '#f2f2f2'), textoSuave: d('textoSuaveEscuro', '#b3b3b3'), borda: d('bordaEscuro', '#3d3d3d'), marcaTexto: d('marcaNoEscuro', '#d2d6e6'), destaqueTexto: d('destaqueNoEscuro', destaque), promoFundo: '#3a1c1f', promoTexto: '#ff9aa0', promoBorda: '#a3232b', promoChipTexto: '#ff2a2a', cabecalhoC: '#0a0a0a', botaoCarrossel: destaque, depoimentos: '#1b1b1b', logoFundo: '#ffffff', logoPad: '4px 10px' };
+    const fundo = d('fundoClaro', '#ffffff');
+    return { escuro: false, marca: marca, destaque: destaque, fundo: fundo, fundo2: d('fundoPaginaClaro', '#f6f7fb'), secao: fundo, cartao: fundo, campo: fundo, topo: fundo, rodape: fundo, superficie: d('superficieClaro', '#e4e7f3'), foto: '#eef0f7', texto: d('textoClaro', '#151a33'), textoSuave: d('textoSuaveClaro', '#545a70'), borda: d('bordaClaro', '#c9cfe6'), marcaTexto: marca, destaqueTexto: destaque, promoFundo: '#fbe9ea', promoTexto: '#b3141c', promoBorda: '#e3a1a5', promoChipTexto: destaque, cabecalhoC: '#0b0d18', botaoCarrossel: marca, depoimentos: '#eef0f7', logoFundo: 'transparent', logoPad: '4px 10px' };
+  }
+  renderVals() {
+    const cor = this.tema();
+    const ativo = this.props.ativo ?? 'inicio';
+    const cel = this.props.celular === true;
+    const l = cel ? {"inicio":"BCelInicio.dc.html","sobre":"BCelSobre.dc.html","produtos":"BCelProdutos.dc.html","contato":"BCelContato.dc.html"} : {"inicio":"BInicio.dc.html","sobre":"BSobre.dc.html","produtos":"BProdutos.dc.html","contato":"BContato.dc.html"};
+    const aberto = cel && this.state?.aberto === true;
+    const itens = [['inicio', 'Início'], ['sobre', 'Quem somos'], ['produtos', 'Produtos'], ['contato', 'Contato']];
+    const trocarModo = () => { const G = window.__plTema; if (!G) return; const novo = cor.escuro ? 'claro' : 'escuro'; G.modo = novo; try { sessionStorage.setItem('plModo', novo); } catch (e) {} G.ouvintes.forEach((c) => { try { c.setState({ modoTema: novo }); } catch (e) {} }); };
+    return {
+      cor: cor,
+      trocarModo: trocarModo,
+      rotuloModo: cor.escuro ? 'Modo claro' : 'Modo escuro',
+      iconeModo: cor.escuro ? 'M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M5.6 18.4L7 17M17 7l1.4-1.4M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0z' : 'M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z',
+      marca: cor.marca,
+      l: l,
+      celular: cel,
+      menuLinha: !cel,
+      menuAberto: aberto,
+      expandido: aberto ? 'true' : 'false',
+      iconeMenu: aberto ? 'M6 6l12 12M18 6L6 18' : 'M4 7h16M4 12h16M4 17h16',
+      alternar: () => this.setState({ aberto: !aberto }),
+      textoZap: cel ? 'WhatsApp' : 'Pedir orçamento',
+      quebraLinha: cel ? 'nowrap' : 'wrap',
+      espacoItens: cel ? '10px' : '8px 28px',
+      links: itens.map(([id, label]) => ({ href: l[id], label: label, current: id === ativo ? 'page' : 'false', ativo: id === ativo,
+        cor: id === ativo ? cor.marcaTexto : cor.textoSuave,
+        sombra: id === ativo ? 'inset 0 -3px 0 #d71f27' : 'none',
+        fundo: id === ativo ? cor.superficie : 'transparent' }))
+    };
+  }
+}
+
+return Component;
+})();
+window.DC_CLASSES["BRodape"] = (function () {
+
+class Component extends DCLogic {
+  tema() {
+    const P = this.props;
+    const G = window.__plTema || (window.__plTema = { modo: (() => { try { return sessionStorage.getItem('plModo'); } catch (e) { return null; } })(), ouvintes: new Set() });
+    if (P.cores) return P.cores;
+    G.ouvintes.add(this);
+    const d = (k, v) => (P[k] == null || P[k] === '' ? v : P[k]);
+    const painel = d('modo', 'claro');
+    if (this._painel !== undefined && this._painel !== painel) { G.modo = null; try { sessionStorage.removeItem('plModo'); } catch (e) {} }
+    this._painel = painel;
+    const marca = d('marca', '#151a33'), destaque = d('destaque', '#d71f27');
+    if ((G.modo || painel) === 'escuro') return { escuro: true, marca: marca, destaque: destaque, fundo: d('fundoEscuro', '#181818'), fundo2: d('fundoPaginaEscuro', '#0f0f0f'), secao: d('secaoEscuro', '#222222'), cartao: d('cartaoEscuro', '#2c2c2c'), campo: '#141414', topo: '#0a0a0a', rodape: '#0a0a0a', superficie: d('superficieEscuro', '#363636'), foto: '#e9ecf6', texto: d('textoEscuro', '#f2f2f2'), textoSuave: d('textoSuaveEscuro', '#b3b3b3'), borda: d('bordaEscuro', '#3d3d3d'), marcaTexto: d('marcaNoEscuro', '#d2d6e6'), destaqueTexto: d('destaqueNoEscuro', destaque), promoFundo: '#3a1c1f', promoTexto: '#ff9aa0', promoBorda: '#a3232b', promoChipTexto: '#ff2a2a', cabecalhoC: '#0a0a0a', botaoCarrossel: destaque, depoimentos: '#1b1b1b', logoFundo: '#ffffff', logoPad: '4px 10px' };
+    const fundo = d('fundoClaro', '#ffffff');
+    return { escuro: false, marca: marca, destaque: destaque, fundo: fundo, fundo2: d('fundoPaginaClaro', '#f6f7fb'), secao: fundo, cartao: fundo, campo: fundo, topo: fundo, rodape: fundo, superficie: d('superficieClaro', '#e4e7f3'), foto: '#eef0f7', texto: d('textoClaro', '#151a33'), textoSuave: d('textoSuaveClaro', '#545a70'), borda: d('bordaClaro', '#c9cfe6'), marcaTexto: marca, destaqueTexto: destaque, promoFundo: '#fbe9ea', promoTexto: '#b3141c', promoBorda: '#e3a1a5', promoChipTexto: destaque, cabecalhoC: '#0b0d18', botaoCarrossel: marca, depoimentos: '#eef0f7', logoFundo: 'transparent', logoPad: '4px 10px' };
+  }
+  renderVals() {
+    const cor = this.tema();
+    const cel = this.props.celular === true;
+    const l = cel ? {"inicio":"BCelInicio.dc.html","sobre":"BCelSobre.dc.html","produtos":"BCelProdutos.dc.html","contato":"BCelContato.dc.html"} : {"inicio":"BInicio.dc.html","sobre":"BSobre.dc.html","produtos":"BProdutos.dc.html","contato":"BContato.dc.html"};
+    return {
+      cor: cor, l: l };
+  }
+}
+
+return Component;
+})();
+</script>
+</body>
+</html>

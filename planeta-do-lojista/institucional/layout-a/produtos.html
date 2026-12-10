@@ -1,0 +1,531 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Planeta do Lojista · Prévia (Layout A)</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</head>
+<body>
+<div id="dc-raiz"></div>
+<template id="dc-m-AProdutos">
+
+<div data-raiz="{{raiz}}" data-topo="{{idTopo}}" style="container-type: inline-size; width: 100%; background: {{cor.fundo2}}; font-family: Inter, sans-serif; color: {{cor.texto}}; font-size: 17px; line-height: 1.6; overflow: clip">
+  <dc-import name="ACabecalho" cores="{{cor}}" ativo="produtos" celular="{{celular}}" hint-size="100%,168px"></dc-import>
+  <section style="background: {{cor.secao}}; border-bottom: 1px solid {{cor.borda}}">
+    <div style="max-width: 1180px; margin: 0 auto; padding: 40px 24px 44px; display: flex; flex-direction: column; gap: 10px">
+      <nav aria-label="Você está em" style="font-size: 15px; color: {{cor.textoSuave}}"><a href="{{l.inicio}}" style="color: {{cor.textoSuave}}">Início</a> › <span aria-current="page">Produtos</span></nav>
+      
+      <h1 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 800; font-size: clamp(36px, 5cqi, 56px); line-height: 1.06; color: {{cor.marcaTexto}}">Produtos</h1>
+      <p style="margin: 0; font-size: 19px; color: {{cor.textoSuave}}; max-width: 36em">Os valores mudam conforme o modelo e a quantidade. Peça o seu orçamento no WhatsApp ou venha até a loja: aqui no site não tem compra online.</p>
+    </div>
+  </section>
+
+  <section style="max-width: 1180px; margin: 0 auto; padding: 32px 24px 80px; display: flex; flex-direction: column">
+    <nav aria-label="Categorias" style="display: flex; flex-wrap: wrap; gap: 8px; padding-bottom: 32px"><a href="#p-manequins" onClick="{{ir.manequins}}" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px; background: {{cor.cartao}}; color: {{cor.texto}}; font-weight: 600; box-shadow: inset 0 0 0 1px {{cor.borda}}; text-decoration: none; font-size: 15px">Manequins</a><a href="#p-cabides" onClick="{{ir.cabides}}" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px; position: relative; background: {{cor.cartao}}; color: {{cor.promoChipTexto}}; box-shadow: inset 0 0 0 2px {{cor.destaque}}; font-weight: 700; text-decoration: none; font-size: 15px"><svg width="28" height="28" viewBox="0 0 24 24" fill="#ffd8a8" stroke="#ff1a1a" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true" style="position: absolute; top: -15px; right: -8px; display: block; z-index: 1"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.07-2.14-.22-4.05 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.15.43-2.29 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg><span>Cabides · promoção</span></a><a href="#p-araras" onClick="{{ir.araras}}" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px; background: {{cor.cartao}}; color: {{cor.texto}}; font-weight: 600; box-shadow: inset 0 0 0 1px {{cor.borda}}; text-decoration: none; font-size: 15px">Araras</a><a href="#p-vitrine" onClick="{{ir.vitrine}}" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px; background: {{cor.cartao}}; color: {{cor.texto}}; font-weight: 600; box-shadow: inset 0 0 0 1px {{cor.borda}}; text-decoration: none; font-size: 15px">Suportes para vitrine e parede</a><a href="#p-expositores" onClick="{{ir.expositores}}" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px; background: {{cor.cartao}}; color: {{cor.texto}}; font-weight: 600; box-shadow: inset 0 0 0 1px {{cor.borda}}; text-decoration: none; font-size: 15px">Expositores</a><a href="#p-espelhos" onClick="{{ir.espelhos}}" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px; position: relative; background: {{cor.cartao}}; color: {{cor.promoChipTexto}}; box-shadow: inset 0 0 0 2px {{cor.destaque}}; font-weight: 700; text-decoration: none; font-size: 15px"><svg width="28" height="28" viewBox="0 0 24 24" fill="#ffd8a8" stroke="#ff1a1a" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true" style="position: absolute; top: -15px; right: -8px; display: block; z-index: 1"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.07-2.14-.22-4.05 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.15.43-2.29 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg><span>Espelhos · promoção</span></a><a href="#p-balcoes" onClick="{{ir.balcoes}}" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px; background: {{cor.cartao}}; color: {{cor.texto}}; font-weight: 600; box-shadow: inset 0 0 0 1px {{cor.borda}}; text-decoration: none; font-size: 15px">Balcões e estantes</a><a href="#p-etiquetas" onClick="{{ir.etiquetas}}" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px; background: {{cor.cartao}}; color: {{cor.texto}}; font-weight: 600; box-shadow: inset 0 0 0 1px {{cor.borda}}; text-decoration: none; font-size: 15px">Etiquetas</a><a href="#p-acessorios" onClick="{{ir.acessorios}}" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px; background: {{cor.cartao}}; color: {{cor.texto}}; font-weight: 600; box-shadow: inset 0 0 0 1px {{cor.borda}}; text-decoration: none; font-size: 15px">Acessórios</a><a href="#p-encomenda" onClick="{{ir.encomenda}}" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px; background: {{cor.cartao}}; color: {{cor.texto}}; font-weight: 600; box-shadow: inset 0 0 0 1px {{cor.borda}}; text-decoration: none; font-size: 15px">Sob encomenda</a></nav>
+      <article id="p-manequins" style="display: flex; flex-wrap: wrap; flex-direction: row; align-items: center; gap: 32px; padding: 40px 0; border-top: 1px solid {{cor.borda}}">
+        <div style="flex: 1 1 420px; min-width: 0"><div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px"><img src="img/bf138273-bf1382738d390d08708f97ab9f8d5c5e.jpg" alt="Manequins adultos e infantis" style="display: block; width: 100%; aspect-ratio: 3 / 5; object-fit: contain; background: {{cor.foto}}; border-radius: 10px"><img src="img/e070ac67-e070ac6766cf5db1bd5bdafc02dcb216.jpg" alt="Busto feminino branco" style="display: block; width: 100%; aspect-ratio: 3 / 5; object-fit: contain; background: {{cor.foto}}; border-radius: 10px"><img src="img/dccdcdef-dccdcdef473e4345dcae13527e76105a.jpg" alt="Busto de costura com pé" style="display: block; width: 100%; aspect-ratio: 3 / 5; object-fit: contain; background: {{cor.foto}}; border-radius: 10px"></div></div>
+        <div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 10px"><h2 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 800; font-size: 30px; line-height: 1.15">Manequins</h2><p style="margin: 0; color: {{cor.textoSuave}}">Masculinos, femininos e infantis, de corpo inteiro ou busto.</p><a href="#" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; box-sizing: border-box; padding: 10px 18px; border-radius: 10px; border: 1.5px solid {{cor.marcaTexto}}; color: {{cor.marcaTexto}}; font-weight: 700; text-decoration: none"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="{{cor.marcaTexto}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.5A9 9 0 1 1 21 12z"/></svg>Pedir orçamento</a></div>
+      </article>
+      <article id="p-cabides" style="display: flex; flex-wrap: wrap; flex-direction: row-reverse; align-items: center; gap: 32px; padding: 40px 0; border-top: 1px solid {{cor.borda}}">
+        <div style="flex: 1 1 420px; min-width: 0"><div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px"><img src="img/8a0c8d11-8a0c8d110da4b76ee17d8cfeb2f040f5.jpg" alt="Arara com cabides em promoção a dúzia" style="display: block; width: 100%; aspect-ratio: 3 / 5; object-fit: contain; background: {{cor.foto}}; border-radius: 10px"><img src="img/343e5b43-343e5b43b2074c4e7eac428893ebbf3c.jpg" alt="Cabide de acrílico para moda praia" style="display: block; width: 100%; aspect-ratio: 3 / 5; object-fit: contain; background: {{cor.foto}}; border-radius: 10px"><img src="img/c91c5873-c91c5873f6ed600b26b4536b620f23de.jpg" alt="Cabides transparentes e pretos na arara" style="display: block; width: 100%; aspect-ratio: 3 / 5; object-fit: contain; background: {{cor.foto}}; border-radius: 10px"></div></div>
+        <div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 10px"><span style="align-self: flex-start; padding: 3px 10px; border-radius: 999px; background: {{cor.destaque}}; color: #ffffff; font-size: 13px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase">Promoção</span><h2 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 800; font-size: 30px; line-height: 1.15">Cabides</h2><p style="margin: 0; color: {{cor.textoSuave}}">Preço especial comprando a dúzia. Modelos em acrílico, transparentes e pretos.</p><a href="#" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; box-sizing: border-box; padding: 10px 18px; border-radius: 10px; background: {{cor.destaque}}; color: #ffffff; font-weight: 700; text-decoration: none"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.5A9 9 0 1 1 21 12z"/></svg>Pedir orçamento</a></div>
+      </article>
+      <article id="p-araras" style="display: flex; flex-wrap: wrap; flex-direction: row; align-items: center; gap: 32px; padding: 40px 0; border-top: 1px solid {{cor.borda}}">
+        <div style="flex: 1 1 420px; min-width: 0"><div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px"><img src="img/410f6535-410f65350452061d1a351b21957c8644.jpg" alt="Arara branca com roupas" style="display: block; width: 100%; aspect-ratio: 3 / 5; object-fit: contain; background: {{cor.foto}}; border-radius: 10px"><img src="img/40165ab7-40165ab7e4c694e9c5b8dc9b85915596.jpg" alt="Araras pretas e brancas" style="display: block; width: 100%; aspect-ratio: 3 / 5; object-fit: contain; background: {{cor.foto}}; border-radius: 10px"></div></div>
+        <div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 10px"><h2 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 800; font-size: 30px; line-height: 1.15">Araras</h2><p style="margin: 0; color: {{cor.textoSuave}}">Araras de chão em preto e branco, com e sem prateleira.</p><a href="#" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; box-sizing: border-box; padding: 10px 18px; border-radius: 10px; border: 1.5px solid {{cor.marcaTexto}}; color: {{cor.marcaTexto}}; font-weight: 700; text-decoration: none"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="{{cor.marcaTexto}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.5A9 9 0 1 1 21 12z"/></svg>Pedir orçamento</a></div>
+      </article>
+      <article id="p-vitrine" style="display: flex; flex-wrap: wrap; flex-direction: row-reverse; align-items: center; gap: 32px; padding: 40px 0; border-top: 1px solid {{cor.borda}}">
+        <div style="flex: 1 1 420px; min-width: 0"><div style="display: grid; grid-template-columns: repeat(1, minmax(0, 1fr)); gap: 8px; max-width: 420px; width: 100%"><img src="img/8883f253-8883f253ddc6196b8f059e4ab7162ba5.webp" alt="Suportes de parede em várias cores" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: contain; background: {{cor.foto}}; border-radius: 10px"></div></div>
+        <div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 10px"><h2 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 800; font-size: 30px; line-height: 1.15">Suportes para vitrine e parede</h2><p style="margin: 0; color: {{cor.textoSuave}}">Suportes de parede em várias cores e tamanhos.</p><a href="#" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; box-sizing: border-box; padding: 10px 18px; border-radius: 10px; border: 1.5px solid {{cor.marcaTexto}}; color: {{cor.marcaTexto}}; font-weight: 700; text-decoration: none"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="{{cor.marcaTexto}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.5A9 9 0 1 1 21 12z"/></svg>Pedir orçamento</a></div>
+      </article>
+      <article id="p-expositores" style="display: flex; flex-wrap: wrap; flex-direction: row; align-items: center; gap: 32px; padding: 40px 0; border-top: 1px solid {{cor.borda}}">
+        <div style="flex: 1 1 420px; min-width: 0"><div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px"><img src="img/7c692fc8-7c692fc8908835097ae3be71efd6a401.jpg" alt="Expositores de colar em corino" style="display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: contain; background: {{cor.foto}}; border-radius: 10px"><img src="img/796e9f61-796e9f61ff4dde11dcb2d33270150038.webp" alt="Parede com expositores de joias e calçados" style="display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: contain; background: {{cor.foto}}; border-radius: 10px"></div></div>
+        <div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 10px"><h2 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 800; font-size: 30px; line-height: 1.15">Expositores</h2><p style="margin: 0; color: {{cor.textoSuave}}">Para joias e para calçados: colares, brincos, pulseiras, sapatos e chinelos.</p><a href="#" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; box-sizing: border-box; padding: 10px 18px; border-radius: 10px; border: 1.5px solid {{cor.marcaTexto}}; color: {{cor.marcaTexto}}; font-weight: 700; text-decoration: none"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="{{cor.marcaTexto}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.5A9 9 0 1 1 21 12z"/></svg>Pedir orçamento</a></div>
+      </article>
+      <article id="p-espelhos" style="display: flex; flex-wrap: wrap; flex-direction: row-reverse; align-items: center; gap: 32px; padding: 40px 0; border-top: 1px solid {{cor.borda}}">
+        <div style="flex: 1 1 420px; min-width: 0"><div style="display: grid; grid-template-columns: repeat(1, minmax(0, 1fr)); gap: 8px; max-width: 420px; width: 100%"><img src="img/ecb52603-ecb52603eca793e47a0e950b69ec31dd.jpg" alt="Espelhos de formato orgânico com moldura em couro" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: contain; background: {{cor.foto}}; border-radius: 10px"></div></div>
+        <div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 10px"><span style="align-self: flex-start; padding: 3px 10px; border-radius: 999px; background: {{cor.destaque}}; color: #ffffff; font-size: 13px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase">Promoção</span><h2 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 800; font-size: 30px; line-height: 1.15">Espelhos</h2><p style="margin: 0; color: {{cor.textoSuave}}">Espelhos de formato orgânico com moldura em couro, entre outros modelos.</p><a href="#" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; box-sizing: border-box; padding: 10px 18px; border-radius: 10px; background: {{cor.destaque}}; color: #ffffff; font-weight: 700; text-decoration: none"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.5A9 9 0 1 1 21 12z"/></svg>Pedir orçamento</a></div>
+      </article>
+      <article id="p-balcoes" style="display: flex; flex-wrap: wrap; flex-direction: row; align-items: center; gap: 32px; padding: 40px 0; border-top: 1px solid {{cor.borda}}">
+        <div style="flex: 1 1 420px; min-width: 0"><div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px"><img src="img/51cad7f5-51cad7f5b6e96eb829b4b000f1a79c77.webp" alt="Estantes de aço coloridas" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: contain; background: {{cor.foto}}; border-radius: 10px"><img src="img/4ce6a1c8-4ce6a1c835d78e58e995472e16efbd60.jpg" alt="Colunas de aramado em vários tamanhos" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: contain; background: {{cor.foto}}; border-radius: 10px"></div></div>
+        <div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 10px"><h2 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 800; font-size: 30px; line-height: 1.15">Balcões e estantes</h2><p style="margin: 0; color: {{cor.textoSuave}}">Em vidro, em aramado ou em MDF. Estantes de aço coloridas e colunas de aramado em vários tamanhos.</p><a href="#" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; box-sizing: border-box; padding: 10px 18px; border-radius: 10px; border: 1.5px solid {{cor.marcaTexto}}; color: {{cor.marcaTexto}}; font-weight: 700; text-decoration: none"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="{{cor.marcaTexto}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.5A9 9 0 1 1 21 12z"/></svg>Pedir orçamento</a></div>
+      </article>
+      <article id="p-etiquetas" style="display: flex; flex-wrap: wrap; flex-direction: row-reverse; align-items: center; gap: 32px; padding: 40px 0; border-top: 1px solid {{cor.borda}}">
+        <div style="flex: 1 1 420px; min-width: 0"><div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px"><img src="img/b66517eb-b66517eb75719b0db54bbaef29d8927d.jpg" alt="Etiquetas de preço em PVC" style="display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: contain; background: {{cor.foto}}; border-radius: 10px"><img src="img/ed5909b7-ed5909b79e71d562aa28dcd05aadda2b.jpg" alt="Etiquetas de promoção" style="display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: contain; background: {{cor.foto}}; border-radius: 10px"><img src="img/f88388db-f88388db7940a5cb417b1d48383b2578.jpg" alt="Etiquetas de papel e etiquetadora" style="display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: contain; background: {{cor.foto}}; border-radius: 10px"></div></div>
+        <div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 10px"><h2 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 800; font-size: 30px; line-height: 1.15">Etiquetas</h2><p style="margin: 0; color: {{cor.textoSuave}}">Para roupas e calçados, etiquetas colantes e de promoção. Também etiquetas de preço em PVC, em vários tamanhos.</p><a href="#" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; box-sizing: border-box; padding: 10px 18px; border-radius: 10px; border: 1.5px solid {{cor.marcaTexto}}; color: {{cor.marcaTexto}}; font-weight: 700; text-decoration: none"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="{{cor.marcaTexto}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.5A9 9 0 1 1 21 12z"/></svg>Pedir orçamento</a></div>
+      </article>
+      <article id="p-acessorios" style="display: flex; flex-wrap: wrap; flex-direction: row; align-items: center; gap: 32px; padding: 40px 0; border-top: 1px solid {{cor.borda}}">
+        <div style="flex: 1 1 420px; min-width: 0"><div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px"><img src="img/2ef33ee3-2ef33ee3dfa558cb916a5a6f62d7155d.webp" alt="Parede com placas de aviso e ganchos" style="display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: contain; background: {{cor.foto}}; border-radius: 10px"><img src="img/8649bc96-8649bc96cb0144838d8927558ffd1e84.jpg" alt="Porta-preços em acrílico e PVC" style="display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: contain; background: {{cor.foto}}; border-radius: 10px"></div></div>
+        <div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 10px"><h2 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 800; font-size: 30px; line-height: 1.15">Acessórios</h2><p style="margin: 0; color: {{cor.textoSuave}}">Porta-preços, placas de aviso, etiquetadoras, pinos e ganchos.</p><a href="#" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; box-sizing: border-box; padding: 10px 18px; border-radius: 10px; border: 1.5px solid {{cor.marcaTexto}}; color: {{cor.marcaTexto}}; font-weight: 700; text-decoration: none"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="{{cor.marcaTexto}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.5A9 9 0 1 1 21 12z"/></svg>Pedir orçamento</a></div>
+      </article>
+    <div style="padding-top: 40px; border-top: 1px solid {{cor.borda}}"><article id="p-encomenda" style="background: {{cor.marca}}; color: #ffffff; border-radius: 10px; padding: 36px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px"><div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 8px"><h2 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 800; font-size: 28px">Móveis sob encomenda</h2><p style="margin: 0; color: #e4e7f3">Precisa de um móvel do tamanho exato da sua loja? A gente faz por encomenda. Mande as medidas e uma foto do espaço pelo WhatsApp.</p></div><a href="#" style="display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 52px; box-sizing: border-box; padding: 12px 26px; border-radius: 10px; font-weight: 700; text-decoration: none; background: {{cor.destaque}}; color: #ffffff"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.5A9 9 0 1 1 21 12z"/></svg>Falar sobre a minha loja</a></article></div>
+  </section>
+
+  <section style="background: {{cor.secao}}; border-top: 1px solid {{cor.borda}}">
+    <div style="max-width: 1180px; margin: 0 auto; padding: 72px 24px; display: flex; flex-direction: column; gap: 24px">
+      <h2 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 800; font-size: clamp(28px, 3.2cqi, 38px); line-height: 1.15">Dúvidas e regras</h2>
+      <p style="margin: -12px 0 0; color: {{cor.textoSuave}}">Respostas rápidas para as perguntas mais comuns.</p>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px">
+        <div style="background: {{cor.cartao}}; border: 1px solid {{cor.borda}}; border-top: 4px solid {{cor.destaque}}; border-radius: 12px; padding: 22px; display: flex; flex-direction: column; gap: 10px"><span style="width: 44px; height: 44px; border-radius: 999px; background: rgba(215, 31, 39, 0.12); display: inline-flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="{{cor.destaque}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.7 12.4a2 2 0 0 0 2 1.6h8.6a2 2 0 0 0 2-1.6L22 7H6"/></svg></span><h3 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 800; font-size: 18px; line-height: 1.25">Dá para comprar pelo site?</h3><p style="margin: 0; color: {{cor.textoSuave}}; font-size: 16px; line-height: 1.5">Não. Peça o orçamento no WhatsApp ou compre direto na loja.</p></div>
+        <div style="background: {{cor.cartao}}; border: 1px solid {{cor.borda}}; border-top: 4px solid {{cor.destaque}}; border-radius: 12px; padding: 22px; display: flex; flex-direction: column; gap: 10px"><span style="width: 44px; height: 44px; border-radius: 999px; background: rgba(215, 31, 39, 0.12); display: inline-flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="{{cor.destaque}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.4l-7.2 7.2a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></span><h3 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 800; font-size: 18px; line-height: 1.25">Quanto custa?</h3><p style="margin: 0; color: {{cor.textoSuave}}; font-size: 16px; line-height: 1.5">Os valores são passados pelos vendedores, conforme o modelo e a quantidade.</p></div>
+        <div style="background: {{cor.cartao}}; border: 1px solid {{cor.borda}}; border-top: 4px solid {{cor.destaque}}; border-radius: 12px; padding: 22px; display: flex; flex-direction: column; gap: 10px"><span style="width: 44px; height: 44px; border-radius: 999px; background: rgba(215, 31, 39, 0.12); display: inline-flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="{{cor.destaque}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 6h13v10H1zM14 10h4l3 3v3h-7"/><circle cx="5.5" cy="18.5" r="2"/><circle cx="17.5" cy="18.5" r="2"/></svg></span><h3 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 800; font-size: 18px; line-height: 1.25">Vocês entregam?</h3><p style="margin: 0; color: {{cor.textoSuave}}; font-size: 16px; line-height: 1.5">Sim, em toda a região de Franca.</p></div>
+        <div style="background: {{cor.cartao}}; border: 1px solid {{cor.borda}}; border-top: 4px solid {{cor.destaque}}; border-radius: 12px; padding: 22px; display: flex; flex-direction: column; gap: 10px"><span style="width: 44px; height: 44px; border-radius: 999px; background: rgba(215, 31, 39, 0.12); display: inline-flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="{{cor.destaque}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.5 6.2L3 16M3 21v-5h5"/></svg></span><h3 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 800; font-size: 18px; line-height: 1.25">Trocas e devoluções</h3><p style="margin: 0; color: {{cor.textoSuave}}; font-size: 16px; line-height: 1.5">Fale com a gente pelo WhatsApp que a gente resolve.</p></div>
+      </div>
+      <div><a href="#" style="display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 52px; box-sizing: border-box; padding: 12px 26px; border-radius: 10px; font-weight: 700; text-decoration: none; background: {{cor.destaque}}; color: #ffffff"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.5A9 9 0 1 1 21 12z"/></svg>Chamar no WhatsApp</a></div>
+    </div>
+  </section>
+
+  <dc-import name="ARodape" cores="{{cor}}" celular="{{celular}}" hint-size="100%,420px"></dc-import>
+  <!-- Botão flutuante de modo claro/escuro (D54) -->
+  <div style="position: sticky; bottom: 16px; height: 0; z-index: 60; pointer-events: none">
+    <button type="button" onClick="{{trocarModo}}" aria-label="{{rotuloModo}}" title="{{rotuloModo}}" style="position: absolute; left: 16px; bottom: 0; pointer-events: auto; width: 52px; height: 52px; padding: 0; display: inline-flex; align-items: center; justify-content: center; border: 1.5px solid {{cor.borda}}; border-radius: 999px; background: {{cor.cartao}}; color: {{cor.texto}}; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3); cursor: pointer"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{iconeModo}}"/></svg></button>
+    <sc-if value="{{mostrarTopo}}" hint-placeholder-val="{{ false }}">
+      <button type="button" onClick="{{irTopo}}" aria-label="Voltar ao topo" style="position: absolute; right: 16px; bottom: 0; pointer-events: auto; width: 52px; height: 52px; border: 2px solid #ffffff; border-radius: 999px; background: {{cor.destaque}}; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3); cursor: pointer; display: inline-flex; align-items: center; justify-content: center; padding: 0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+    </sc-if>
+  </div>
+</div>
+</template>
+<template id="dc-m-ACabecalho">
+
+<header style="width: 100%; font-family: Inter, sans-serif; background: {{cor.topo}}; color: {{cor.texto}}; border-bottom: 1px solid {{cor.borda}}">
+  <div style="background: #151a33; color: #e4e7f3; font-size: 14px">
+    <div style="max-width: 1180px; margin: 0 auto; padding: 8px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 20px">
+      <span style="display: inline-flex; gap: 6px; align-items: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="{{cor.destaque}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Av. Brasil, 2263 · Vila Aparecida, Franca</span>
+      <span style="display: inline-flex; gap: 6px; align-items: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="{{cor.destaque}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Seg a sex 9h–18h · Sáb 9h–13h</span>
+    </div>
+  </div>
+  <div style="max-width: 1180px; margin: 0 auto; padding: 10px 24px; display: flex; align-items: center; justify-content: space-between; gap: 10px">
+    <a href="{{l.inicio}}" aria-label="Planeta do Lojista, página inicial" style="display: inline-flex"><img src="img/11b7529c-11b7529c04441ab1f81db163871b308c.png" alt="Planeta do Lojista" style="background: {{cor.logoFundo}}; padding: {{cor.logoPad}}; box-sizing: border-box; border-radius: 10px; height: 68px; width: auto; display: block"></a>
+    <div style="display: flex; align-items: center; gap: 8px">
+      <a href="#" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; box-sizing: border-box; padding: 10px 14px; border-radius: 10px; background: {{cor.destaque}}; color: #ffffff; font-weight: 700; text-decoration: none; font-size: 15px; white-space: nowrap"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.5A9 9 0 1 1 21 12z"/></svg>{{textoZap}}</a>
+      <sc-if value="{{celular}}" hint-placeholder-val="{{ false }}">
+        <button type="button" onClick="{{alternar}}" aria-expanded="{{expandido}}" style="display: inline-flex; align-items: center; gap: 6px; min-height: 44px; box-sizing: border-box; padding: 10px 12px; border: 1.5px solid #7a82a3; border-radius: 10px; background: {{cor.cartao}}; color: {{cor.texto}}; font: 700 15px Inter, sans-serif; cursor: pointer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="{{cor.texto}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{iconeMenu}}"/></svg>Menu</button>
+      </sc-if>
+    </div>
+  </div>
+  <sc-if value="{{menuLinha}}" hint-placeholder-val="{{ true }}">
+    <nav aria-label="Menu principal" style="border-top: 1px solid {{cor.borda}}">
+      <div style="max-width: 1180px; margin: 0 auto; padding: 0 24px; display: flex; flex-wrap: wrap; gap: 0 32px; font-weight: 600; font-size: 16px">
+        <sc-for list="{{links}}" as="link" hint-placeholder-count="4">
+          <a href="{{link.href}}" aria-current="{{link.current}}" style="display: inline-flex; align-items: center; min-height: 48px; text-decoration: none; color: {{link.cor}}; box-shadow: {{link.sombra}}">{{link.label}}</a>
+        </sc-for>
+      </div>
+    </nav>
+  </sc-if>
+  <sc-if value="{{menuAberto}}" hint-placeholder-val="{{ false }}">
+    <nav aria-label="Menu principal" style="padding: 4px 24px 18px; display: flex; flex-direction: column; font-family: Manrope, sans-serif; font-weight: 700; font-size: 17px; border-top: 1px solid {{cor.borda}}">
+      <sc-for list="{{links}}" as="link" hint-placeholder-count="4">
+        <a href="{{link.href}}" aria-current="{{link.current}}" style="display: flex; align-items: center; justify-content: space-between; min-height: 52px; border-bottom: 1px solid {{cor.borda}}; text-decoration: none; color: {{link.cor}}">{{link.label}}<span aria-hidden="true" style="color: {{cor.destaqueTexto}}">→</span></a>
+      </sc-for>
+      <span style="margin-top: 14px; display: flex; gap: 8px; align-items: center; font-family: Inter, sans-serif; font-weight: 600; font-size: 16px; color: {{cor.texto}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="{{cor.destaque}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>(16) 99325-0601</span>
+    </nav>
+  </sc-if>
+</header>
+</template>
+<template id="dc-m-ARodape">
+
+<footer style="width: 100%; background: {{cor.marca}}; color: #ffffff; font-family: Inter, sans-serif; font-size: 16px; line-height: 1.6">
+  <div style="max-width: 1180px; margin: 0 auto; padding: 56px 24px 24px; display: flex; flex-direction: column; gap: 40px">
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 36px">
+      <div style="display: flex; flex-direction: column; gap: 14px">
+        <span style="align-self: flex-start; display: inline-flex; background: #ffffff; border-radius: 10px; padding: 8px 12px"><img src="img/11b7529c-11b7529c04441ab1f81db163871b308c.png" alt="Planeta do Lojista" style="height: 88px; width: auto; display: block"></span>
+        <p style="margin: 0; color: #e4e7f3">Tudo para a sua loja, em um lugar só. Desde 2011 em Franca.</p>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 8px"><span style="font-weight: 700; color: {{cor.destaque}}; text-transform: uppercase; letter-spacing: 1px; font-size: 13px">Navegue</span><a href="{{l.inicio}}" style="color: #ffffff">Início</a><a href="{{l.sobre}}" style="color: #ffffff">Quem somos</a><a href="{{l.produtos}}" style="color: #ffffff">Produtos</a><a href="{{l.contato}}" style="color: #ffffff">Contato</a></div>
+      <div style="display: flex; flex-direction: column; gap: 8px"><span style="font-weight: 700; color: {{cor.destaque}}; text-transform: uppercase; letter-spacing: 1px; font-size: 13px">Horário</span><span style="display: flex; gap: 10px; align-items: flex-start; color: #e4e7f3"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="{{cor.destaque}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap">Horário: </span>Seg a sex, 9h às 18h<br>Sábado, 9h às 13h</span></span></div>
+      <div style="display: flex; flex-direction: column; gap: 8px"><span style="font-weight: 700; color: {{cor.destaque}}; text-transform: uppercase; letter-spacing: 1px; font-size: 13px">Contato</span><span style="display: flex; gap: 10px; align-items: flex-start; color: #e4e7f3"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="{{cor.destaque}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap">Endereço: </span>Av. Brasil, 2263<br>Vila Aparecida, Franca · SP</span></span><span style="display: flex; gap: 10px; align-items: flex-start; color: #e4e7f3"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="{{cor.destaque}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap">Telefone e WhatsApp: </span>(16) 99325-0601</span></span><span style="display: flex; gap: 10px; align-items: flex-start; color: #e4e7f3"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="{{cor.destaque}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8"/></svg><span><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap">Instagram: </span>@planetado_lojista</span></span></div>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 20px; font-size: 14px; color: #c9cfe6; border-top: 1px solid #36428a; padding-top: 18px"><span>© 2026 Planeta do Lojista · CNPJ [CNPJ]</span><span>Compra pelo WhatsApp ou na loja</span></div>
+  </div>
+</footer>
+</template>
+<script>window.DC_CONFIG = {"alvo":"AProdutos","blobs":{"11b7529c04441ab1f81db163871b308c":"img/11b7529c-11b7529c04441ab1f81db163871b308c.png","1edeb7623d97091b016cfc68dcca54fb":"img/1edeb762-1edeb7623d97091b016cfc68dcca54fb.webp","2ef33ee3dfa558cb916a5a6f62d7155d":"img/2ef33ee3-2ef33ee3dfa558cb916a5a6f62d7155d.webp","343e5b43b2074c4e7eac428893ebbf3c":"img/343e5b43-343e5b43b2074c4e7eac428893ebbf3c.jpg","40165ab7e4c694e9c5b8dc9b85915596":"img/40165ab7-40165ab7e4c694e9c5b8dc9b85915596.jpg","410f65350452061d1a351b21957c8644":"img/410f6535-410f65350452061d1a351b21957c8644.jpg","4ce6a1c835d78e58e995472e16efbd60":"img/4ce6a1c8-4ce6a1c835d78e58e995472e16efbd60.jpg","51cad7f5b6e96eb829b4b000f1a79c77":"img/51cad7f5-51cad7f5b6e96eb829b4b000f1a79c77.webp","796e9f61ff4dde11dcb2d33270150038":"img/796e9f61-796e9f61ff4dde11dcb2d33270150038.webp","7c692fc8908835097ae3be71efd6a401":"img/7c692fc8-7c692fc8908835097ae3be71efd6a401.jpg","8649bc96cb0144838d8927558ffd1e84":"img/8649bc96-8649bc96cb0144838d8927558ffd1e84.jpg","8883f253ddc6196b8f059e4ab7162ba5":"img/8883f253-8883f253ddc6196b8f059e4ab7162ba5.webp","8a0c8d110da4b76ee17d8cfeb2f040f5":"img/8a0c8d11-8a0c8d110da4b76ee17d8cfeb2f040f5.jpg","b66517eb75719b0db54bbaef29d8927d":"img/b66517eb-b66517eb75719b0db54bbaef29d8927d.jpg","bf1382738d390d08708f97ab9f8d5c5e":"img/bf138273-bf1382738d390d08708f97ab9f8d5c5e.jpg","c91c5873f6ed600b26b4536b620f23de":"img/c91c5873-c91c5873f6ed600b26b4536b620f23de.jpg","dccdcdef473e4345dcae13527e76105a":"img/dccdcdef-dccdcdef473e4345dcae13527e76105a.jpg","e070ac6766cf5db1bd5bdafc02dcb216":"img/e070ac67-e070ac6766cf5db1bd5bdafc02dcb216.jpg","ebe65cfdb7b813b1aa0cb762a1fe482d":"img/ebe65cfd-ebe65cfdb7b813b1aa0cb762a1fe482d.jpg","ecb52603eca793e47a0e950b69ec31dd":"img/ecb52603-ecb52603eca793e47a0e950b69ec31dd.jpg","ed5909b79e71d562aa28dcd05aadda2b":"img/ed5909b7-ed5909b79e71d562aa28dcd05aadda2b.jpg","f88388db7940a5cb417b1d48383b2578":"img/f88388db-f88388db7940a5cb417b1d48383b2578.jpg"},"links":{"Main.dc.html":"index.html","ASobre.dc.html":"quem-somos.html","AProdutos.dc.html":"produtos.html","AContato.dc.html":"contato.html","ACelInicio.dc.html":"index.html","ACelSobre.dc.html":"quem-somos.html","ACelProdutos.dc.html":"produtos.html","ACelContato.dc.html":"contato.html"},"padroes":{"AProdutos":{"celular":false,"modo":"claro","marca":"#151a33","destaque":"#d71f27","fundoClaro":"#ffffff","fundoPaginaClaro":"#f6f7fb","superficieClaro":"#e4e7f3","textoClaro":"#151a33","textoSuaveClaro":"#545a70","bordaClaro":"#c9cfe6","fundoEscuro":"#181818","fundoPaginaEscuro":"#0f0f0f","secaoEscuro":"#222222","cartaoEscuro":"#2c2c2c","superficieEscuro":"#363636","textoEscuro":"#f2f2f2","textoSuaveEscuro":"#b3b3b3","bordaEscuro":"#3d3d3d","marcaNoEscuro":"#d2d6e6","destaqueNoEscuro":"#d71f27"},"ACabecalho":{"celular":false,"ativo":"inicio"},"ARodape":{"celular":false}},"nomesProps":{"AProdutos":["celular","cores","modo","marca","destaque","fundoClaro","fundoPaginaClaro","superficieClaro","textoClaro","textoSuaveClaro","bordaClaro","fundoEscuro","fundoPaginaEscuro","secaoEscuro","cartaoEscuro","superficieEscuro","textoEscuro","textoSuaveEscuro","bordaEscuro","marcaNoEscuro","destaqueNoEscuro"],"ACabecalho":["celular","ativo","cores"],"ARodape":["celular","cores"]},"props":{"modo":"claro"},"propCelular":"celular","larguraCelular":760};</script>
+<script>
+// dc-solto.js: faz um artboard .dc.html (protótipo do Claude) funcionar como página comum,
+// sem login e sem o editor. Lê os modelos de <template id="dc-m-<Nome>">, as classes de
+// window.DC_CLASSES e as configurações de window.DC_CONFIG (feitos pelo exportar.js).
+// Junta as peças importadas (<dc-import>), como cabeçalho e rodapé.
+(function () {
+  'use strict';
+  var CFG = window.DC_CONFIG || {};
+  var BLOBS = CFG.blobs || {};
+  var LINKS = CFG.links || {};
+
+  function trocaBlobs(s) {
+    if (typeof s !== 'string' || s.indexOf('/_blob/') < 0) return s;
+    return s.replace(/\/_blob\/([0-9a-f]{32})/g, function (m, id) { return BLOBS[id] || m; });
+  }
+  function trocaLink(s) {
+    if (typeof s !== 'string') return s;
+    var i = s.indexOf('#'), base = i < 0 ? s : s.slice(0, i), resto = i < 0 ? '' : s.slice(i);
+    return LINKS[base] ? LINKS[base] + resto : s;
+  }
+
+  window.DCLogic = class DCLogic {
+    constructor(props) { this.props = props || {}; this.state = {}; }
+    setState(o) {
+      var novo = typeof o === 'function' ? o(this.state || {}, this.props) : o;
+      this.state = Object.assign({}, this.state || {}, novo || {});
+      agenda();
+    }
+    forceUpdate() { agenda(); }
+  };
+
+  function procura(escopo, caminho) {
+    caminho = caminho.trim();
+    if (caminho === 'true') return true;
+    if (caminho === 'false') return false;
+    if (caminho === 'null') return null;
+    if (/^-?\d+(\.\d+)?$/.test(caminho)) return Number(caminho);
+    if (/^'.*'$/.test(caminho) || /^".*"$/.test(caminho)) return caminho.slice(1, -1);
+    var v = escopo;
+    var partes = caminho.split('.');
+    for (var i = 0; i < partes.length; i++) { if (v == null) return undefined; v = v[partes[i]]; }
+    return v;
+  }
+  var SO_BURACO = /^\s*\{\{([^}]*)\}\}\s*$/;
+  function texto(str, escopo) {
+    return str.replace(/\{\{([^}]*)\}\}/g, function (m, c) { var v = procura(escopo, c); return v == null ? '' : String(v); });
+  }
+  function valorAtr(v, escopo) {
+    var m = v.match(SO_BURACO);
+    return m ? procura(escopo, m[1]) : (v.indexOf('{{') >= 0 ? texto(v, escopo) : v);
+  }
+
+  function ouvir(el, tipo) {
+    el.__ev = el.__ev || {};
+    el.__tipos = el.__tipos || {};
+    if (el.__tipos[tipo]) return;
+    el.__tipos[tipo] = true;
+    el.addEventListener(tipo, function (e) { var f = el.__ev && el.__ev[tipo]; if (typeof f === 'function') f(e); });
+  }
+
+  // ---- peças (componentes) ----
+  var INST = {};          // instâncias vivas, pela chave do lugar onde aparecem
+  var novosMontados = []; // instâncias criadas neste desenho (para chamar componentDidMount)
+
+  function nomeProp(nome, attr) {
+    var lista = (CFG.nomesProps || {})[nome] || [];
+    var a = attr.toLowerCase(), semTraco = a.replace(/-/g, '');
+    for (var i = 0; i < lista.length; i++) if (lista[i].toLowerCase() === a || lista[i].toLowerCase() === semTraco) return lista[i];
+    return attr.replace(/-([a-z])/g, function (m, c) { return c.toUpperCase(); });
+  }
+
+  function instancia(nome, chave, props) {
+    var inst = INST[chave];
+    if (!inst || inst.__nome !== nome) {
+      var Classe = (window.DC_CLASSES || {})[nome];
+      if (!Classe) throw new Error('peça não exportada: ' + nome);
+      inst = new Classe(props);
+      if (!inst.state) inst.state = {};
+      inst.__nome = nome;
+      INST[chave] = inst;
+      novosMontados.push(inst);
+    } else {
+      inst.props = props;
+    }
+    return inst;
+  }
+
+  function desenhaPeca(inst, chave, saida) {
+    var modelo = document.getElementById('dc-m-' + inst.__nome);
+    var escopo = inst.renderVals ? (inst.renderVals() || {}) : {};
+    var ctx = { chave: chave, cont: 0 };
+    filhos(modelo.content, escopo, saida, ctx);
+  }
+
+  // monta nós novos (soltos) a partir do modelo
+  function monta(no, escopo, saida, ctx) {
+    if (no.nodeType === 3) {
+      var t = no.nodeValue;
+      saida.push(document.createTextNode(t.indexOf('{{') >= 0 ? trocaBlobs(texto(t, escopo)) : t));
+      return;
+    }
+    if (no.nodeType !== 1) return;
+    var nome = no.localName;
+    if (nome === 'sc-for') {
+      var lista = procura(escopo, (no.getAttribute('list') || '').replace(/^\s*\{\{|\}\}\s*$/g, '')) || [];
+      var como = no.getAttribute('as') || 'item';
+      var comoIndice = no.getAttribute('index-as');
+      for (var i = 0; i < lista.length; i++) {
+        var e2 = Object.create(escopo);
+        e2[como] = lista[i];
+        if (comoIndice) e2[comoIndice] = i;
+        filhos(no, e2, saida, ctx);
+      }
+      return;
+    }
+    if (nome === 'sc-if') {
+      var val = procura(escopo, (no.getAttribute('value') || '').replace(/^\s*\{\{|\}\}\s*$/g, ''));
+      if (val) filhos(no, escopo, saida, ctx);
+      return;
+    }
+    if (nome === 'dc-import') {
+      var peca = no.getAttribute('name');
+      var props = Object.assign({}, (CFG.padroes || {})[peca] || {});
+      for (var p = 0; p < no.attributes.length; p++) {
+        var an = no.attributes[p].name;
+        if (an === 'name' || an.indexOf('hint-') === 0) continue;
+        props[nomeProp(peca, an)] = valorAtr(no.attributes[p].value, escopo);
+      }
+      var chave = ctx.chave + '/' + peca + '#' + (ctx.cont++);
+      desenhaPeca(instancia(peca, chave, props), chave, saida);
+      return;
+    }
+    if (nome.indexOf('sc-') === 0) { filhos(no, escopo, saida, ctx); return; }
+    var el = document.createElementNS(no.namespaceURI, no.localName);
+    var atrs = no.attributes;
+    for (var a = 0; a < atrs.length; a++) {
+      var n = atrs[a].name, v = atrs[a].value;
+      if (n.indexOf('hint-') === 0) continue;
+      var m = v.match(SO_BURACO);
+      if (n.indexOf('on') === 0 && n.length > 2) {
+        var f = m ? procura(escopo, m[1]) : null;
+        if (typeof f === 'function') { el.__ev = el.__ev || {}; el.__ev[n.slice(2)] = f; ouvir(el, n.slice(2)); }
+        continue;
+      }
+      var x;
+      if (m) {
+        x = procura(escopo, m[1]);
+        if (x === false || x == null) continue;
+        x = x === true ? '' : String(x);
+      } else {
+        x = v.indexOf('{{') >= 0 ? texto(v, escopo) : v;
+      }
+      x = trocaBlobs(x);
+      if (n === 'href') x = trocaLink(x);
+      el.setAttribute(n, x);
+    }
+    var dentro = [];
+    filhos(no, escopo, dentro, ctx);
+    for (var k = 0; k < dentro.length; k++) el.appendChild(dentro[k]);
+    saida.push(el);
+  }
+  function filhos(no, escopo, saida, ctx) {
+    var c = no.childNodes;
+    for (var i = 0; i < c.length; i++) monta(c[i], escopo, saida, ctx);
+  }
+
+  // atualiza a página viva só onde mudou (não apaga o que a pessoa digitou nos campos)
+  function remenda(pai, novos) {
+    var i;
+    for (i = 0; i < novos.length; i++) {
+      var velho = pai.childNodes[i], novo = novos[i];
+      if (!velho) { pai.appendChild(novo); continue; }
+      if (velho.nodeType !== novo.nodeType || velho.nodeName !== novo.nodeName) { pai.replaceChild(novo, velho); continue; }
+      if (velho.nodeType === 3) { if (velho.nodeValue !== novo.nodeValue) velho.nodeValue = novo.nodeValue; continue; }
+      var va = velho.attributes, j;
+      for (j = va.length - 1; j >= 0; j--) if (!novo.hasAttribute(va[j].name)) velho.removeAttribute(va[j].name);
+      var na = novo.attributes;
+      for (j = 0; j < na.length; j++) if (velho.getAttribute(na[j].name) !== na[j].value) velho.setAttribute(na[j].name, na[j].value);
+      velho.__ev = novo.__ev || {};
+      for (var tipo in velho.__ev) ouvir(velho, tipo);
+      remenda(velho, Array.prototype.slice.call(novo.childNodes));
+    }
+    while (pai.childNodes.length > novos.length) pai.removeChild(pai.lastChild);
+  }
+
+  var raiz, raizInst, pendente = false;
+  function agenda() {
+    if (pendente || !raizInst) return;
+    pendente = true;
+    Promise.resolve().then(function () { pendente = false; desenha(); });
+  }
+  function desenha() {
+    var novos = [];
+    desenhaPeca(raizInst, 'raiz', novos);
+    remenda(raiz, novos);
+    var montar = novosMontados; novosMontados = [];
+    for (var i = 0; i < montar.length; i++) if (typeof montar[i].componentDidMount === 'function') montar[i].componentDidMount();
+  }
+
+  function liga() {
+    raiz = document.getElementById('dc-raiz');
+    var props = Object.assign({}, (CFG.padroes || {})[CFG.alvo] || {}, CFG.props || {});
+    var cel = CFG.propCelular;
+    var mq = cel ? window.matchMedia('(max-width: ' + (CFG.larguraCelular || 760) + 'px)') : null;
+    if (mq) props[cel] = mq.matches;
+    novosMontados = [];
+    raizInst = instancia(CFG.alvo, 'raiz', props);
+    desenha();
+    if (mq) {
+      var muda = function () { raizInst.props = Object.assign({}, raizInst.props); raizInst.props[cel] = mq.matches; agenda(); };
+      if (mq.addEventListener) mq.addEventListener('change', muda); else mq.addListener(muda);
+    }
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', liga); else liga();
+})();
+
+</script>
+<script>
+window.DC_CLASSES = window.DC_CLASSES || {};
+window.DC_CLASSES["AProdutos"] = (function () {
+
+class Component extends DCLogic {
+  rolar(id) {
+    try {
+      if (!this.raiz) return;
+      const raiz = document.querySelector('[data-raiz="' + this.raiz + '"]');
+      const alvo = raiz ? raiz.querySelector('#' + id) : null;
+      if (!alvo) return;
+      let p = alvo.parentElement;
+      while (p) {
+        const o = getComputedStyle(p).overflowY;
+        if ((o === 'auto' || o === 'scroll') && p.scrollHeight > p.clientHeight) {
+          const escala = (p.getBoundingClientRect().height / p.offsetHeight) || 1;
+          p.scrollTo({ top: p.scrollTop + (alvo.getBoundingClientRect().top - p.getBoundingClientRect().top) / escala - 16, behavior: 'smooth' });
+          return;
+        }
+        p = p.parentElement;
+      }
+      alvo.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    } catch (e) {}
+  }
+  tema() {
+    const P = this.props;
+    const G = window.__plTema || (window.__plTema = { modo: (() => { try { return sessionStorage.getItem('plModo'); } catch (e) { return null; } })(), ouvintes: new Set() });
+    if (P.cores) return P.cores;
+    G.ouvintes.add(this);
+    const d = (k, v) => (P[k] == null || P[k] === '' ? v : P[k]);
+    const painel = d('modo', 'claro');
+    if (this._painel !== undefined && this._painel !== painel) { G.modo = null; try { sessionStorage.removeItem('plModo'); } catch (e) {} }
+    this._painel = painel;
+    const marca = d('marca', '#151a33'), destaque = d('destaque', '#d71f27');
+    if ((G.modo || painel) === 'escuro') return { escuro: true, marca: marca, destaque: destaque, fundo: d('fundoEscuro', '#181818'), fundo2: d('fundoPaginaEscuro', '#0f0f0f'), secao: d('secaoEscuro', '#222222'), cartao: d('cartaoEscuro', '#2c2c2c'), campo: '#141414', topo: '#0a0a0a', rodape: '#0a0a0a', superficie: d('superficieEscuro', '#363636'), foto: '#e9ecf6', texto: d('textoEscuro', '#f2f2f2'), textoSuave: d('textoSuaveEscuro', '#b3b3b3'), borda: d('bordaEscuro', '#3d3d3d'), marcaTexto: d('marcaNoEscuro', '#d2d6e6'), destaqueTexto: d('destaqueNoEscuro', destaque), promoFundo: '#3a1c1f', promoTexto: '#ff9aa0', promoBorda: '#a3232b', promoChipTexto: '#ff2a2a', cabecalhoC: '#0a0a0a', botaoCarrossel: destaque, depoimentos: '#1b1b1b', logoFundo: '#ffffff', logoPad: '4px 10px' };
+    const fundo = d('fundoClaro', '#ffffff');
+    return { escuro: false, marca: marca, destaque: destaque, fundo: fundo, fundo2: d('fundoPaginaClaro', '#f6f7fb'), secao: fundo, cartao: fundo, campo: fundo, topo: fundo, rodape: fundo, superficie: d('superficieClaro', '#e4e7f3'), foto: '#eef0f7', texto: d('textoClaro', '#151a33'), textoSuave: d('textoSuaveClaro', '#545a70'), borda: d('bordaClaro', '#c9cfe6'), marcaTexto: marca, destaqueTexto: destaque, promoFundo: '#fbe9ea', promoTexto: '#b3141c', promoBorda: '#e3a1a5', promoChipTexto: destaque, cabecalhoC: '#0b0d18', botaoCarrossel: marca, depoimentos: '#eef0f7', logoFundo: 'transparent', logoPad: '4px 10px' };
+  }
+  componentDidMount() { this.vigiarTopo(); }
+  componentWillUnmount() { this.pararTopo(); }
+  vigiarTopo() {
+    if (this.onRolarTopo) return;
+    this.onRolarTopo = (e) => {
+      try {
+        const t = e.target;
+        let y = 0;
+        if (!t || t === document || t === document.documentElement || t === document.body) { y = window.scrollY || 0; this.roladorTopo = null; }
+        else { const r = document.querySelector('[data-topo="' + this.idTopo + '"]'); if (!r || !t.contains || !t.contains(r)) return; y = t.scrollTop; this.roladorTopo = t; }
+        const m = y > 600;
+        if (m !== (this.state?.topo === true)) this.setState({ topo: m });
+      } catch (err) {}
+    };
+    try { document.addEventListener('scroll', this.onRolarTopo, true); } catch (e) {}
+  }
+  pararTopo() { try { document.removeEventListener('scroll', this.onRolarTopo, true); } catch (e) {} this.onRolarTopo = null; }
+  irTopo() {
+    let reduz = false;
+    try { reduz = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
+    try { if (this.roladorTopo) this.roladorTopo.scrollTo({ top: 0, behavior: reduz ? 'auto' : 'smooth' }); else window.scrollTo({ top: 0, behavior: reduz ? 'auto' : 'smooth' }); } catch (e) {}
+  }
+  renderVals() {
+    const cor = this.tema();
+    const cel = this.props.celular === true;
+    const l = cel ? {"inicio":"ACelInicio.dc.html","sobre":"ACelSobre.dc.html","produtos":"ACelProdutos.dc.html","contato":"ACelContato.dc.html"} : {"inicio":"Main.dc.html","sobre":"ASobre.dc.html","produtos":"AProdutos.dc.html","contato":"AContato.dc.html"};
+    if (!this.raiz) this.raiz = 'pg' + Math.random().toString(36).slice(2, 9);
+    const ir = {};
+    ["manequins","cabides","araras","vitrine","expositores","espelhos","balcoes","etiquetas","acessorios","encomenda"].forEach((id) => { ir[id] = (e) => { if (e && e.preventDefault) e.preventDefault(); this.rolar('p-' + id); }; });
+    return {
+      idTopo: this.idTopo || (this.idTopo = 't' + Math.random().toString(36).slice(2)),
+      mostrarTopo: this.state?.topo === true,
+      irTopo: () => this.irTopo(),
+      naoCelular: this.props.celular !== true,
+      trocarModo: () => { const G = window.__plTema; if (!G) return; const novo = this.tema().escuro ? 'claro' : 'escuro'; G.modo = novo; try { sessionStorage.setItem('plModo', novo); } catch (e) {} G.ouvintes.forEach((c) => { try { c.setState({ modoTema: novo }); } catch (e) {} }); },
+      rotuloModo: this.tema().escuro ? 'Modo claro' : 'Modo escuro',
+      iconeModo: this.tema().escuro ? 'M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M5.6 18.4L7 17M17 7l1.4-1.4M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0z' : 'M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z',
+      cor: cor,
+      marca: cor.marca,
+      celular: cel,
+      l: l,
+      raiz: this.raiz,
+      ir: ir,
+    };
+  }
+}
+
+return Component;
+})();
+window.DC_CLASSES["ACabecalho"] = (function () {
+
+class Component extends DCLogic {
+  tema() {
+    const P = this.props;
+    const G = window.__plTema || (window.__plTema = { modo: (() => { try { return sessionStorage.getItem('plModo'); } catch (e) { return null; } })(), ouvintes: new Set() });
+    if (P.cores) return P.cores;
+    G.ouvintes.add(this);
+    const d = (k, v) => (P[k] == null || P[k] === '' ? v : P[k]);
+    const painel = d('modo', 'claro');
+    if (this._painel !== undefined && this._painel !== painel) { G.modo = null; try { sessionStorage.removeItem('plModo'); } catch (e) {} }
+    this._painel = painel;
+    const marca = d('marca', '#151a33'), destaque = d('destaque', '#d71f27');
+    if ((G.modo || painel) === 'escuro') return { escuro: true, marca: marca, destaque: destaque, fundo: d('fundoEscuro', '#181818'), fundo2: d('fundoPaginaEscuro', '#0f0f0f'), secao: d('secaoEscuro', '#222222'), cartao: d('cartaoEscuro', '#2c2c2c'), campo: '#141414', topo: '#0a0a0a', rodape: '#0a0a0a', superficie: d('superficieEscuro', '#363636'), foto: '#e9ecf6', texto: d('textoEscuro', '#f2f2f2'), textoSuave: d('textoSuaveEscuro', '#b3b3b3'), borda: d('bordaEscuro', '#3d3d3d'), marcaTexto: d('marcaNoEscuro', '#d2d6e6'), destaqueTexto: d('destaqueNoEscuro', destaque), promoFundo: '#3a1c1f', promoTexto: '#ff9aa0', promoBorda: '#a3232b', promoChipTexto: '#ff2a2a', cabecalhoC: '#0a0a0a', botaoCarrossel: destaque, depoimentos: '#1b1b1b', logoFundo: '#ffffff', logoPad: '4px 10px' };
+    const fundo = d('fundoClaro', '#ffffff');
+    return { escuro: false, marca: marca, destaque: destaque, fundo: fundo, fundo2: d('fundoPaginaClaro', '#f6f7fb'), secao: fundo, cartao: fundo, campo: fundo, topo: fundo, rodape: fundo, superficie: d('superficieClaro', '#e4e7f3'), foto: '#eef0f7', texto: d('textoClaro', '#151a33'), textoSuave: d('textoSuaveClaro', '#545a70'), borda: d('bordaClaro', '#c9cfe6'), marcaTexto: marca, destaqueTexto: destaque, promoFundo: '#fbe9ea', promoTexto: '#b3141c', promoBorda: '#e3a1a5', promoChipTexto: destaque, cabecalhoC: '#0b0d18', botaoCarrossel: marca, depoimentos: '#eef0f7', logoFundo: 'transparent', logoPad: '4px 10px' };
+  }
+  renderVals() {
+    const cor = this.tema();
+    const ativo = this.props.ativo ?? 'inicio';
+    const cel = this.props.celular === true;
+    const l = cel ? {"inicio":"ACelInicio.dc.html","sobre":"ACelSobre.dc.html","produtos":"ACelProdutos.dc.html","contato":"ACelContato.dc.html"} : {"inicio":"Main.dc.html","sobre":"ASobre.dc.html","produtos":"AProdutos.dc.html","contato":"AContato.dc.html"};
+    const aberto = cel && this.state?.aberto === true;
+    const itens = [['inicio', 'Início'], ['sobre', 'Quem somos'], ['produtos', 'Produtos'], ['contato', 'Contato']];
+    const trocarModo = () => { const G = window.__plTema; if (!G) return; const novo = cor.escuro ? 'claro' : 'escuro'; G.modo = novo; try { sessionStorage.setItem('plModo', novo); } catch (e) {} G.ouvintes.forEach((c) => { try { c.setState({ modoTema: novo }); } catch (e) {} }); };
+    return {
+      cor: cor,
+      trocarModo: trocarModo,
+      rotuloModo: cor.escuro ? 'Modo claro' : 'Modo escuro',
+      iconeModo: cor.escuro ? 'M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M5.6 18.4L7 17M17 7l1.4-1.4M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0z' : 'M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z',
+      marca: cor.marca,
+      l: l,
+      celular: cel,
+      menuLinha: !cel,
+      menuAberto: aberto,
+      expandido: aberto ? 'true' : 'false',
+      iconeMenu: aberto ? 'M6 6l12 12M18 6L6 18' : 'M4 7h16M4 12h16M4 17h16',
+      alternar: () => this.setState({ aberto: !aberto }),
+      textoZap: cel ? 'WhatsApp' : 'Pedir orçamento',
+      links: itens.map(([id, label]) => ({ href: l[id], label: label, current: id === ativo ? 'page' : 'false', ativo: id === ativo,
+        cor: id === ativo ? cor.marcaTexto : cor.textoSuave,
+        sombra: id === ativo ? 'inset 0 -3px 0 #d71f27' : 'none',
+        fundo: id === ativo ? cor.superficie : 'transparent' }))
+    };
+  }
+}
+
+return Component;
+})();
+window.DC_CLASSES["ARodape"] = (function () {
+
+class Component extends DCLogic {
+  tema() {
+    const P = this.props;
+    const G = window.__plTema || (window.__plTema = { modo: (() => { try { return sessionStorage.getItem('plModo'); } catch (e) { return null; } })(), ouvintes: new Set() });
+    if (P.cores) return P.cores;
+    G.ouvintes.add(this);
+    const d = (k, v) => (P[k] == null || P[k] === '' ? v : P[k]);
+    const painel = d('modo', 'claro');
+    if (this._painel !== undefined && this._painel !== painel) { G.modo = null; try { sessionStorage.removeItem('plModo'); } catch (e) {} }
+    this._painel = painel;
+    const marca = d('marca', '#151a33'), destaque = d('destaque', '#d71f27');
+    if ((G.modo || painel) === 'escuro') return { escuro: true, marca: marca, destaque: destaque, fundo: d('fundoEscuro', '#181818'), fundo2: d('fundoPaginaEscuro', '#0f0f0f'), secao: d('secaoEscuro', '#222222'), cartao: d('cartaoEscuro', '#2c2c2c'), campo: '#141414', topo: '#0a0a0a', rodape: '#0a0a0a', superficie: d('superficieEscuro', '#363636'), foto: '#e9ecf6', texto: d('textoEscuro', '#f2f2f2'), textoSuave: d('textoSuaveEscuro', '#b3b3b3'), borda: d('bordaEscuro', '#3d3d3d'), marcaTexto: d('marcaNoEscuro', '#d2d6e6'), destaqueTexto: d('destaqueNoEscuro', destaque), promoFundo: '#3a1c1f', promoTexto: '#ff9aa0', promoBorda: '#a3232b', promoChipTexto: '#ff2a2a', cabecalhoC: '#0a0a0a', botaoCarrossel: destaque, depoimentos: '#1b1b1b', logoFundo: '#ffffff', logoPad: '4px 10px' };
+    const fundo = d('fundoClaro', '#ffffff');
+    return { escuro: false, marca: marca, destaque: destaque, fundo: fundo, fundo2: d('fundoPaginaClaro', '#f6f7fb'), secao: fundo, cartao: fundo, campo: fundo, topo: fundo, rodape: fundo, superficie: d('superficieClaro', '#e4e7f3'), foto: '#eef0f7', texto: d('textoClaro', '#151a33'), textoSuave: d('textoSuaveClaro', '#545a70'), borda: d('bordaClaro', '#c9cfe6'), marcaTexto: marca, destaqueTexto: destaque, promoFundo: '#fbe9ea', promoTexto: '#b3141c', promoBorda: '#e3a1a5', promoChipTexto: destaque, cabecalhoC: '#0b0d18', botaoCarrossel: marca, depoimentos: '#eef0f7', logoFundo: 'transparent', logoPad: '4px 10px' };
+  }
+  renderVals() {
+    const cor = this.tema();
+    const cel = this.props.celular === true;
+    const l = cel ? {"inicio":"ACelInicio.dc.html","sobre":"ACelSobre.dc.html","produtos":"ACelProdutos.dc.html","contato":"ACelContato.dc.html"} : {"inicio":"Main.dc.html","sobre":"ASobre.dc.html","produtos":"AProdutos.dc.html","contato":"AContato.dc.html"};
+    return {
+      cor: cor, l: l };
+  }
+}
+
+return Component;
+})();
+</script>
+</body>
+</html>
