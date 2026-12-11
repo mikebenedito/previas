@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Academia Ritmo Forte</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&amp;family=Barlow:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit}
+.nav{display:flex}
+@container (max-width: 760px){.nav{display:none}}
+.menu-btn{display:none;align-items:center;gap:6px;min-height:44px;box-sizing:border-box;padding:0 12px;border-radius:2px;background:transparent;font:700 15px Barlow,sans-serif;cursor:pointer}
+@container (max-width: 760px){.menu-btn{display:inline-flex}.cta{padding:10px 12px !important}.so-largo{display:none !important}.grupo{gap:8px !important}.grade th,.grade td{padding:12px 10px !important}}
+</style>
+</head>
+<body>
+<div id="dc-raiz"></div>
+<template id="dc-m-LayoutB">
+
+<div data-raiz="{{raiz}}" style="container-type: inline-size; width: 100%; background: {{cor.fundo}}; font-family: Barlow, sans-serif; color: {{cor.texto}}; font-size: 16px; line-height: 1.55">
+
+  <header id="b-topo" style="background: {{cor.cabecalho}}; border-bottom: 1px solid {{cor.borda}}">
+    <div style="max-width: 1180px; margin: 0 auto; padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; gap: 12px">
+      <span style="display: inline-flex; align-items: center; gap: 8px; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 26px; text-transform: uppercase"><svg width="24" height="24" viewBox="0 0 24 24" fill="{{marca}}" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>Ritmo Forte</span>
+      <nav class="nav" style="gap: 28px; font-weight: 600; font-size: 15px">
+        <a href="#b-modalidades" style="text-decoration: none">Modalidades</a>
+        <a href="#b-planos" style="text-decoration: none">Planos</a>
+        <a href="#b-estrutura" style="text-decoration: none">Estrutura</a>
+        <a href="#b-contato" style="text-decoration: none">Contato</a>
+      </nav>
+      <div style="display: flex; align-items: center; gap: 10px">
+        <a href="#" class="so-largo" aria-label="WhatsApp" style="width: 44px; height: 44px; border: 1px solid {{cor.borda}}; border-radius: 2px; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="{{cor.texto}}" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg></a>
+        <a class="cta" href="#b-planos" style="display: inline-flex; align-items: center; min-height: 44px; box-sizing: border-box; padding: 10px 12px; border-radius: 2px; background: {{cor.topo}}; color: #ffffff; font-weight: 700; text-decoration: none; font-size: 15px; white-space: nowrap">Matricule-se</a>
+        <button type="button" class="menu-btn" onClick="{{alternarMenu}}" aria-expanded="{{menuExpandido}}" style="border: 1.5px solid {{cor.texto}}; color: {{cor.texto}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="{{cor.texto}}" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="{{iconeMenu}}"/></svg>Menu</button>
+      </div>
+    </div>
+  <sc-if value="{{menuAberto}}" hint-placeholder-val="{{ false }}">
+    <nav aria-label="Menu" style="padding: 4px 24px 18px; display: flex; flex-direction: column; font-weight: 700; font-size: 18px; border-top: 1px solid {{cor.borda}}">
+      <a href="#b-modalidades" onClick="{{fecharMenu}}" style="display: flex; align-items: center; justify-content: space-between; min-height: 52px; border-bottom: 1px solid {{cor.borda}}; text-decoration: none">Modalidades<span aria-hidden="true" style="color: {{marca}}">→</span></a>
+      <a href="#b-planos" onClick="{{fecharMenu}}" style="display: flex; align-items: center; justify-content: space-between; min-height: 52px; border-bottom: 1px solid {{cor.borda}}; text-decoration: none">Planos<span aria-hidden="true" style="color: {{marca}}">→</span></a>
+      <a href="#b-estrutura" onClick="{{fecharMenu}}" style="display: flex; align-items: center; justify-content: space-between; min-height: 52px; border-bottom: 1px solid {{cor.borda}}; text-decoration: none">Estrutura<span aria-hidden="true" style="color: {{marca}}">→</span></a>
+      <a href="#b-contato" onClick="{{fecharMenu}}" style="display: flex; align-items: center; justify-content: space-between; min-height: 52px; border-bottom: 1px solid {{cor.borda}}; text-decoration: none">Contato<span aria-hidden="true" style="color: {{marca}}">→</span></a>
+    </nav>
+  </sc-if>
+  </header>
+
+  <section style="background: #2a2a2a; color: #ffffff">
+    <div style="max-width: 900px; margin: 0 auto; padding: 96px 24px 104px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 24px">
+      <span style="font-size: 12px; font-weight: 700; color: #9a9792; text-transform: uppercase; letter-spacing: 1.5px">Foto de fundo: alunos treinando (escurecida)</span>
+      <span style="background: #f2c230; color: #121212; font-size: 14px; font-weight: 700; padding: 6px 14px">Matrícula grátis em dezembro</span>
+      <span style="display: flex; flex-direction: column; align-items: center; gap: 4px"><span style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: clamp(28px, 3cqi, 36px); line-height: 1; text-transform: uppercase; color: #f2c230">Academia Ritmo Forte</span><span style="font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #d8d6d2">Centro de Santa Rosa</span></span>
+      <h1 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: clamp(52px, 8.5cqi, 112px); line-height: 0.92; text-transform: uppercase">Treine forte. <span style="color: #f2c230">Sem enrolação.</span></h1>
+      <p style="margin: 0; font-size: 19px; color: #e2e0dc; max-width: 34em">Musculação, funcional, spinning e lutas. Planos a partir de R$ 89,90 por mês.</p>
+      <div style="display: flex; gap: 12px; flex-wrap: wrap; justify-content: center">
+        <a href="#b-contato" style="display: inline-flex; align-items: center; min-height: 52px; box-sizing: border-box; padding: 12px 28px; border-radius: 2px; background: {{marca}}; color: #ffffff; font-weight: 700; text-decoration: none; text-transform: uppercase; letter-spacing: 0.5px">Agendar aula grátis</a>
+        <a href="#b-planos" style="display: inline-flex; align-items: center; min-height: 52px; box-sizing: border-box; padding: 12px 28px; border-radius: 2px; background: {{cor.cartao}}; color: {{cor.texto}}; font-weight: 700; text-decoration: none; text-transform: uppercase; letter-spacing: 0.5px">Ver os planos</a>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="b-modalidades" style="max-width: 1180px; margin: 0 auto; padding: 80px 24px; display: flex; flex-wrap: wrap; gap: 48px">
+    <div style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+      <h2 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: clamp(36px, 4.4cqi, 54px); line-height: 1; text-transform: uppercase">Modalidades</h2>
+      <p style="margin: 0; color: {{cor.textoSuave}}; font-size: 17px">Todas as aulas estão incluídas em qualquer plano.</p>
+      <a href="#" style="align-self: flex-start; font-weight: 700; color: {{cor.texto}}">Ver a grade completa</a>
+    </div>
+    <div style="flex: 999 1 560px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px">
+      <div style="background: {{cor.cartao}}; border: 1px solid {{cor.borda}}; padding: 20px; display: flex; gap: 14px; align-items: flex-start"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="{{marca}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M6 7v10M18 7v10M3 10v4M21 10v4M6 12h12"/></svg><div style="display: flex; flex-direction: column; gap: 2px"><h3 style="margin: 0; font-size: 18px">Musculação</h3><span style="font-size: 14px; color: {{cor.textoSuave}}">Livre, no horário da academia</span></div></div>
+      <div style="background: {{cor.cartao}}; border: 1px solid {{cor.borda}}; padding: 20px; display: flex; gap: 14px; align-items: flex-start"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="{{marca}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><circle cx="6" cy="17" r="3.5"/><circle cx="18" cy="17" r="3.5"/><path d="M6 17l4-8h5l3 8M9 5h3"/></svg><div style="display: flex; flex-direction: column; gap: 2px"><h3 style="margin: 0; font-size: 18px">Spinning</h3><span style="font-size: 14px; color: {{cor.textoSuave}}">Seg, qua e sex · 7h, 12h15 e 19h</span></div></div>
+      <div style="background: {{cor.cartao}}; border: 1px solid {{cor.borda}}; padding: 20px; display: flex; gap: 14px; align-items: flex-start"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="{{marca}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg><div style="display: flex; flex-direction: column; gap: 2px"><h3 style="margin: 0; font-size: 18px">Funcional</h3><span style="font-size: 14px; color: {{cor.textoSuave}}">Ter e qui · 6h30 e 18h30</span></div></div>
+      <div style="background: {{cor.cartao}}; border: 1px solid {{cor.borda}}; padding: 20px; display: flex; gap: 14px; align-items: flex-start"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="{{marca}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg><div style="display: flex; flex-direction: column; gap: 2px"><h3 style="margin: 0; font-size: 18px">Muay thai</h3><span style="font-size: 14px; color: {{cor.textoSuave}}">Seg a qui · 20h</span></div></div>
+      <div style="background: {{cor.cartao}}; border: 1px solid {{cor.borda}}; padding: 20px; display: flex; gap: 14px; align-items: flex-start"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="{{marca}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M12 3v18M5 8c3 2 11 2 14 0M7 21l5-6 5 6"/></svg><div style="display: flex; flex-direction: column; gap: 2px"><h3 style="margin: 0; font-size: 18px">Alongamento</h3><span style="font-size: 14px; color: {{cor.textoSuave}}">Sábado · 9h</span></div></div>
+      <div style="background: {{cor.cartao}}; border: 1px solid {{cor.borda}}; padding: 20px; display: flex; gap: 14px; align-items: flex-start"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="{{marca}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><rect x="5" y="4" width="14" height="17" rx="1"/><path d="M9 4V3h6v1M9 11h6M9 15h4"/></svg><div style="display: flex; flex-direction: column; gap: 2px"><h3 style="margin: 0; font-size: 18px">Avaliação física</h3><span style="font-size: 14px; color: {{cor.textoSuave}}">Na entrada e a cada 3 meses</span></div></div>
+    </div>
+  </section>
+
+  <section id="b-planos" style="background: {{cor.secao}}">
+    <div style="max-width: 1180px; margin: 0 auto; padding: 80px 24px; display: flex; flex-direction: column; gap: 16px">
+      <h2 style="margin: 0 0 12px; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: clamp(36px, 4.4cqi, 54px); line-height: 1; text-transform: uppercase">Planos</h2>
+      <div style="background: {{cor.cartao}}; border: 1px solid {{cor.borda}}; padding: 24px 28px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 32px">
+        <div style="flex: 1 1 200px; display: flex; flex-direction: column"><h3 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 28px; text-transform: uppercase">Mensal</h3><span style="font-size: 15px; color: {{cor.textoSuave}}">Para começar sem compromisso</span></div>
+        <p style="flex: 2 1 280px; margin: 0; font-size: 15px">Sem fidelidade · Musculação e aulas · Avaliação física</p>
+        <p style="margin: 0; white-space: nowrap"><span style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 40px">R$ 119,90</span><span style="color: {{cor.textoSuave}}">/mês</span></p>
+        <a href="#b-contato" style="display: inline-flex; align-items: center; justify-content: center; min-height: 48px; box-sizing: border-box; padding: 10px 22px; border-radius: 2px; border: 2px solid {{cor.texto}}; font-weight: 700; text-decoration: none; text-transform: uppercase">Quero esse</a>
+      </div>
+      <div style="background: {{cor.topo}}; color: #ffffff; border-left: 8px solid {{marca}}; padding: 30px 28px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 32px">
+        <div style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 4px"><span style="align-self: flex-start; background: #f2c230; color: #121212; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; padding: 3px 9px">Mais escolhido</span><h3 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 28px; text-transform: uppercase">Anual</h3><span style="font-size: 15px; color: #bdbab5">O melhor preço para quem vai com tudo</span></div>
+        <p style="flex: 2 1 280px; margin: 0; font-size: 15px">Tudo do mensal · Treino no app · Reavaliação a cada 3 meses · 2 convidados por mês</p>
+        <p style="margin: 0; white-space: nowrap"><span style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 48px; color: #f2c230">R$ 89,90</span><span style="color: #bdbab5">/mês</span></p>
+        <a href="#b-contato" style="display: inline-flex; align-items: center; justify-content: center; min-height: 48px; box-sizing: border-box; padding: 10px 22px; border-radius: 2px; background: {{marca}}; color: #ffffff; font-weight: 700; text-decoration: none; text-transform: uppercase">Quero esse</a>
+      </div>
+      <div style="background: {{cor.cartao}}; border: 1px solid {{cor.borda}}; padding: 24px 28px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 32px">
+        <div style="flex: 1 1 200px; display: flex; flex-direction: column"><h3 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 28px; text-transform: uppercase">Dupla</h3><span style="font-size: 15px; color: {{cor.textoSuave}}">Para treinar com quem te motiva</span></div>
+        <p style="flex: 2 1 280px; margin: 0; font-size: 15px">2 pessoas · Tudo do anual · R$ 79,95 por pessoa</p>
+        <p style="margin: 0; white-space: nowrap"><span style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 40px">R$ 159,90</span><span style="color: {{cor.textoSuave}}">/mês</span></p>
+        <a href="#b-contato" style="display: inline-flex; align-items: center; justify-content: center; min-height: 48px; box-sizing: border-box; padding: 10px 22px; border-radius: 2px; border: 2px solid {{cor.texto}}; font-weight: 700; text-decoration: none; text-transform: uppercase">Quero esse</a>
+      </div>
+      <p style="margin: 4px 0 0; font-size: 14px; color: {{cor.textoSuave}}">Plano anual: cancelamento com multa de 10% do valor restante. <a href="#b-duvidas" style="font-weight: 700">Ver todas as regras</a></p>
+    </div>
+  </section>
+
+  <section id="b-estrutura" style="max-width: 1180px; margin: 0 auto; padding: 80px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 48px">
+    <div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+      <div style="height: 380px; background: {{cor.foto}}; display: flex; align-items: center; justify-content: center; color: {{cor.textoSuave}}; font-weight: 700; font-size: 14px">Foto: área de musculação</div>
+      <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px">
+        <div style="height: 110px; background: {{cor.foto}}; display: flex; align-items: center; justify-content: center; color: {{cor.textoSuave}}; font-weight: 700; font-size: 13px; text-align: center">Foto: spinning</div>
+        <div style="height: 110px; background: {{cor.foto}}; display: flex; align-items: center; justify-content: center; color: {{cor.textoSuave}}; font-weight: 700; font-size: 13px; text-align: center">Foto: lutas</div>
+        <div style="height: 110px; background: {{cor.foto}}; display: flex; align-items: center; justify-content: center; color: {{cor.textoSuave}}; font-weight: 700; font-size: 13px; text-align: center">Foto: vestiário</div>
+      </div>
+    </div>
+    <div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+      <h2 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: clamp(36px, 4.4cqi, 54px); line-height: 1; text-transform: uppercase">Estrutura</h2>
+      <p style="margin: 0; color: {{cor.textoSuave}}; font-size: 17px">800 m² no centro de Santa Rosa, pertinho de tudo.</p>
+      <ul style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px 20px; font-weight: 600">
+        <li style="display: flex; gap: 10px; align-items: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="{{marca}}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Ar-condicionado</li>
+        <li style="display: flex; gap: 10px; align-items: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="{{marca}}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Chuveiro quente</li>
+        <li style="display: flex; gap: 10px; align-items: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="{{marca}}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Aparelhos novos</li>
+        <li style="display: flex; gap: 10px; align-items: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="{{marca}}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Estacionamento grátis</li>
+        <li style="display: flex; gap: 10px; align-items: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="{{marca}}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Professor na sala o dia todo</li>
+        <li style="display: flex; gap: 10px; align-items: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="{{marca}}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Avaliação física grátis</li>
+      </ul>
+    </div>
+  </section>
+
+  <section style="background: {{cor.topo}}; color: #ffffff">
+    <div style="max-width: 1180px; margin: 0 auto; padding: 80px 24px; display: flex; flex-wrap: wrap-reverse; align-items: center; gap: 56px">
+      <div style="flex: 1 1 300px; min-width: 0; display: flex; justify-content: center">
+        <div style="width: 260px; height: 520px; box-sizing: border-box; background: #3a3a3a; border-radius: 38px; padding: 12px">
+          <div style="height: 100%; background: #f6f5f3; color: #121212; border-radius: 28px; overflow: hidden; display: flex; flex-direction: column">
+            <div style="background: {{marca}}; color: #ffffff; padding: 30px 18px 18px; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 12px; font-weight: 600">Olá, aluno!</span><span style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 26px; text-transform: uppercase; line-height: 1.05">Aulas de hoje</span></div>
+            <div style="padding: 14px; display: flex; flex-direction: column; gap: 8px; font-size: 13px">
+              <div style="background: #ffffff; border: 1px solid #dddad5; padding: 10px 12px; display: flex; justify-content: space-between; align-items: center"><span><b>Spinning</b><br>19h · 4 vagas</span><span style="background: #121212; color: #ffffff; padding: 5px 9px; font-weight: 700">Reservar</span></div>
+              <div style="background: #ffffff; border: 1px solid #dddad5; padding: 10px 12px; display: flex; justify-content: space-between; align-items: center"><span><b>Muay thai</b><br>20h · 9 vagas</span><span style="background: #121212; color: #ffffff; padding: 5px 9px; font-weight: 700">Reservar</span></div>
+              <div style="background: #ffffff; border: 1px solid #dddad5; padding: 10px 12px; display: flex; justify-content: space-between; align-items: center"><span><b>Funcional</b><br>18h30 · lotada</span><span style="color: #5c5a57; font-weight: 700">Lista</span></div>
+              <div style="margin-top: 6px; border: 2px solid #121212; text-align: center; padding: 10px; font-weight: 700">Ver meu treino</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+        <span style="align-self: flex-start; font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #f2c230">App da academia</span>
+        <h2 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: clamp(36px, 4.4cqi, 54px); line-height: 1; text-transform: uppercase">Reserve sua aula pelo celular</h2>
+        <p style="margin: 0; font-size: 17px; color: #d8d6d2">Treino do dia montado pelo professor, check-in na entrada, reserva de vaga nas aulas e pagamento da mensalidade. Tudo no mesmo app.</p>
+        <div style="display: flex; gap: 12px; flex-wrap: wrap">
+          <a href="#" style="display: inline-flex; align-items: center; min-height: 48px; box-sizing: border-box; padding: 10px 20px; border-radius: 2px; background: {{cor.cartao}}; color: {{cor.texto}}; font-weight: 700; text-decoration: none">Baixar para Android</a>
+          <a href="#" style="display: inline-flex; align-items: center; min-height: 48px; box-sizing: border-box; padding: 10px 20px; border-radius: 2px; background: {{cor.cartao}}; color: {{cor.texto}}; font-weight: 700; text-decoration: none">Baixar para iPhone</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="max-width: 1180px; margin: 0 auto; padding: 80px 24px; display: flex; flex-wrap: wrap; gap: 20px">
+    <figure style="flex: 3 1 420px; min-width: 0; margin: 0; background: {{cor.cartao}}; border: 1px solid {{cor.borda}}; padding: 36px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px">
+      <svg width="40" height="40" viewBox="0 0 24 24" fill="{{marca}}" aria-hidden="true"><path d="M4 18V12q0-5 5-7l1 2q-3 1-3 4h3v7zm9 0V12q0-5 5-7l1 2q-3 1-3 4h3v7z"/></svg>
+      <blockquote style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: clamp(28px, 3cqi, 38px); line-height: 1.15">“Os professores corrigem o movimento de verdade. Em 4 meses perdi 8 kg.”</blockquote>
+      <figcaption style="font-weight: 700">[Nome do aluno] · aluno há 1 ano</figcaption>
+    </figure>
+    <div style="flex: 2 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+      <figure style="margin: 0; background: {{cor.cartao}}; border: 1px solid {{cor.borda}}; padding: 24px; display: flex; flex-direction: column; gap: 12px"><blockquote style="margin: 0; font-size: 17px">“O horário até as 23h salvou minha rotina. Treino depois do trabalho sem pressa.”</blockquote><figcaption style="font-weight: 700">[Nome do aluno] · aluna há 2 anos</figcaption></figure>
+      <figure style="margin: 0; background: {{cor.cartao}}; border: 1px solid {{cor.borda}}; padding: 24px; display: flex; flex-direction: column; gap: 12px"><blockquote style="margin: 0; font-size: 17px">“O spinning das 19h é o melhor da cidade. A turma é animada demais.”</blockquote><figcaption style="font-weight: 700">[Nome do aluno] · aluno há 6 meses</figcaption></figure>
+    </div>
+    <p style="flex: 1 1 100%; margin: 0; font-size: 14px; color: {{cor.textoSuave}}">Textos de exemplo. No site real, usar depoimentos de alunos de verdade.</p>
+  </section>
+
+  <section id="b-contato" style="background: {{cor.secao}}">
+    <div style="max-width: 1180px; margin: 0 auto; padding: 80px 24px; display: flex; flex-wrap: wrap; gap: 40px">
+      <div id="b-duvidas" style="flex: 3 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+        <h2 style="margin: 0 0 10px; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: clamp(36px, 4.4cqi, 54px); line-height: 1; text-transform: uppercase">Dúvidas e regras</h2>
+        <details open style="background: {{cor.cartao}}; border: 1px solid {{cor.borda}}; padding: 16px 20px"><summary style="font-weight: 700; cursor: pointer">Posso cancelar quando quiser?</summary><p style="margin: 10px 0 0">No plano mensal, sim, sem multa. No anual e no dupla, a multa é de 10% do valor que falta.</p></details>
+        <details style="background: {{cor.cartao}}; border: 1px solid {{cor.borda}}; padding: 16px 20px"><summary style="font-weight: 700; cursor: pointer">Preciso de atestado médico?</summary><p style="margin: 10px 0 0">Pedimos a avaliação física na entrada, feita aqui mesmo e sem custo.</p></details>
+        <details style="background: {{cor.cartao}}; border: 1px solid {{cor.borda}}; padding: 16px 20px"><summary style="font-weight: 700; cursor: pointer">Posso trancar o plano?</summary><p style="margin: 10px 0 0">Sim, por até 30 dias por ano, em caso de viagem ou problema de saúde.</p></details>
+        <details style="background: {{cor.cartao}}; border: 1px solid {{cor.borda}}; padding: 16px 20px"><summary style="font-weight: 700; cursor: pointer">Quais as formas de pagamento?</summary><p style="margin: 10px 0 0">Pix, cartão de crédito ou débito automático.</p></details>
+      </div>
+      <div style="flex: 2 1 320px; min-width: 0; background: {{cor.topo}}; color: #ffffff; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+        <h2 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 34px; line-height: 1; text-transform: uppercase">Venha conhecer</h2>
+        <p style="margin: 0; font-weight: 700; display: flex; gap: 8px; align-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#f2c230" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>[ENDEREÇO] · Centro, Santa Rosa</p>
+        <div style="height: 170px; background: #3a3a3a; display: flex; align-items: center; justify-content: center; color: #bdbab5; font-weight: 700; font-size: 14px">Mapa do Google</div>
+        <p style="margin: 0; font-size: 15px; color: #d8d6d2; display: flex; gap: 8px; align-items: flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f2c230" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Seg a sex 5h30–23h · Sáb 8h–14h · Dom e feriados 8h–12h</span></p>
+        <a href="#" style="display: inline-flex; align-items: center; justify-content: center; min-height: 48px; box-sizing: border-box; padding: 12px 22px; border-radius: 2px; background: {{marca}}; color: #ffffff; font-weight: 700; text-decoration: none; gap: 8px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.5A9 9 0 1 1 21 12z"/></svg>Chamar no WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <footer style="background: {{cor.topo}}; color: #ffffff">
+    <div style="max-width: 1180px; margin: 0 auto; padding: 64px 24px 28px; display: flex; flex-direction: column; gap: 48px">
+      <div style="display: flex; flex-wrap: wrap; gap: 48px">
+        <div style="flex: 2 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+          <span style="display: inline-flex; align-items: center; gap: 8px; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 24px; text-transform: uppercase"><svg width="22" height="22" viewBox="0 0 24 24" fill="{{marca}}" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>Ritmo Forte</span>
+          <p style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: clamp(34px, 4cqi, 46px); line-height: 1; text-transform: uppercase">A 1ª aula é <span style="color: #f2c230">por nossa conta.</span></p>
+          <div style="display: flex; flex-wrap: wrap; gap: 10px">
+            <a href="#b-contato" style="display: inline-flex; align-items: center; min-height: 48px; box-sizing: border-box; padding: 12px 24px; border-radius: 2px; background: {{marca}}; color: #ffffff; font-weight: 700; text-decoration: none; text-transform: uppercase">Agendar aula grátis</a>
+            <a href="#" aria-label="Instagram" style="width: 48px; height: 48px; box-sizing: border-box; border: 1px solid #444444; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg></a>
+            <a href="#" aria-label="YouTube" style="width: 48px; height: 48px; box-sizing: border-box; border: 1px solid #444444; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l5 3-5 3z"/></svg></a>
+          </div>
+        </div>
+        <div style="flex: 3 1 480px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 28px; font-size: 15px">
+          <div style="display: flex; flex-direction: column; gap: 8px"><span style="font-weight: 700; color: #f2c230; text-transform: uppercase; letter-spacing: 1px; font-size: 13px">A academia</span><a href="#b-modalidades" style="text-decoration: none; color: #d8d6d2">Modalidades</a><a href="#b-estrutura" style="text-decoration: none; color: #d8d6d2">Estrutura</a><a href="#" style="text-decoration: none; color: #d8d6d2">App</a><a href="#" style="text-decoration: none; color: #d8d6d2">Trabalhe conosco</a></div>
+          <div style="display: flex; flex-direction: column; gap: 8px"><span style="font-weight: 700; color: #f2c230; text-transform: uppercase; letter-spacing: 1px; font-size: 13px">Planos</span><a href="#b-planos" style="text-decoration: none; color: #d8d6d2">Mensal</a><a href="#b-planos" style="text-decoration: none; color: #d8d6d2">Anual</a><a href="#b-planos" style="text-decoration: none; color: #d8d6d2">Dupla</a><a href="#b-duvidas" style="text-decoration: none; color: #d8d6d2">Regras e contrato</a></div>
+          <div style="display: flex; flex-direction: column; gap: 8px"><span style="font-weight: 700; color: #f2c230; text-transform: uppercase; letter-spacing: 1px; font-size: 13px">Contato</span><span style="color: #d8d6d2"><span style="display: flex; gap: 8px; align-items: flex-start"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#f2c230" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span>(00) 00000-0000</span></span></span><span style="color: #d8d6d2"><span style="display: flex; gap: 8px; align-items: flex-start"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#f2c230" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>[ENDEREÇO]<br>Centro, Santa Rosa</span></span></span><span style="color: #d8d6d2"><span style="display: flex; gap: 8px; align-items: flex-start"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#f2c230" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Seg–sex 5h30–23h<br>Sáb 8h–14h · Dom 8h–12h</span></span></span></div>
+        </div>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; font-size: 13px; color: #9a9792; border-top: 1px solid #333333; padding-top: 20px"><span>© 2026 Academia Ritmo Forte · CNPJ 00.000.000/0001-00 · Política de privacidade</span><a href="#b-topo" style="display: inline-flex; align-items: center; min-height: 44px; color: #ffffff; font-weight: 700; text-decoration: none">Voltar ao topo ↑</a></div>
+    </div>
+  </footer>
+  <!-- Botão flutuante de modo claro/escuro (D54) -->
+  <div style="position: sticky; bottom: 20px; height: 0; z-index: 40; pointer-events: none">
+    <button type="button" onClick="{{trocarModo}}" aria-label="{{rotuloModo}}" title="{{rotuloModo}}" style="position: absolute; left: 16px; bottom: 0; pointer-events: auto; width: 52px; height: 52px; padding: 0; display: inline-flex; align-items: center; justify-content: center; border: 1.5px solid {{cor.borda}}; border-radius: 999px; background: {{cor.cartao}}; color: {{cor.texto}}; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3); cursor: pointer"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{iconeModo}}"/></svg></button>
+  </div>
+  <!-- Botão de voltar ao topo (D46) -->
+  <sc-if value="{{mostrarTopo}}" hint-placeholder-val="{{ false }}">
+    <div style="position: sticky; bottom: 20px; height: 0; z-index: 40; display: flex; justify-content: flex-end; padding: 0 20px; pointer-events: none">
+      <button type="button" onClick="{{irTopo}}" aria-label="Voltar ao topo" style="pointer-events: auto; transform: translateY(-100%); width: 52px; height: 52px; border: 2px solid #ffffff; border-radius: 999px; background: {{cor.botao}}; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3); cursor: pointer; display: inline-flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+    </div>
+  </sc-if>
+</div>
+</template>
+<script>window.DC_CONFIG = {"alvo":"LayoutB","blobs":{},"links":{"LayoutB.dc.html":"index.html"},"padroes":{"LayoutB":{"modo":"claro","marca":"#7c3aed","fundoClaro":"#f6f5f3","secaoClaro":"#e9e7e3","textoClaro":"#121212","textoSuaveClaro":"#5c5a57","bordaClaro":"#dddad5","fundoEscuro":"#181818","secaoEscuro":"#222222","cartaoEscuro":"#2c2c2c","textoEscuro":"#f2f2f2","textoSuaveEscuro":"#b3b3b3","bordaEscuro":"#3d3d3d"}},"nomesProps":{"LayoutB":["modo","marca","fundoClaro","secaoClaro","textoClaro","textoSuaveClaro","bordaClaro","fundoEscuro","secaoEscuro","cartaoEscuro","textoEscuro","textoSuaveEscuro","bordaEscuro"]},"props":{"modo":"claro"},"propCelular":null,"larguraCelular":760};</script>
+<script>
+// dc-solto.js: faz um artboard .dc.html (protótipo do Claude) funcionar como página comum,
+// sem login e sem o editor. Lê os modelos de <template id="dc-m-<Nome>">, as classes de
+// window.DC_CLASSES e as configurações de window.DC_CONFIG (feitos pelo exportar.js).
+// Junta as peças importadas (<dc-import>), como cabeçalho e rodapé.
+(function () {
+  'use strict';
+  var CFG = window.DC_CONFIG || {};
+  var BLOBS = CFG.blobs || {};
+  var LINKS = CFG.links || {};
+
+  function trocaBlobs(s) {
+    if (typeof s !== 'string' || s.indexOf('/_blob/') < 0) return s;
+    return s.replace(/\/_blob\/([0-9a-f]{32})/g, function (m, id) { return BLOBS[id] || m; });
+  }
+  function trocaLink(s) {
+    if (typeof s !== 'string') return s;
+    var i = s.indexOf('#'), base = i < 0 ? s : s.slice(0, i), resto = i < 0 ? '' : s.slice(i);
+    return LINKS[base] ? LINKS[base] + resto : s;
+  }
+
+  window.DCLogic = class DCLogic {
+    constructor(props) { this.props = props || {}; this.state = {}; }
+    setState(o) {
+      var novo = typeof o === 'function' ? o(this.state || {}, this.props) : o;
+      this.state = Object.assign({}, this.state || {}, novo || {});
+      agenda();
+    }
+    forceUpdate() { agenda(); }
+  };
+
+  function procura(escopo, caminho) {
+    caminho = caminho.trim();
+    if (caminho === 'true') return true;
+    if (caminho === 'false') return false;
+    if (caminho === 'null') return null;
+    if (/^-?\d+(\.\d+)?$/.test(caminho)) return Number(caminho);
+    if (/^'.*'$/.test(caminho) || /^".*"$/.test(caminho)) return caminho.slice(1, -1);
+    var v = escopo;
+    var partes = caminho.split('.');
+    for (var i = 0; i < partes.length; i++) { if (v == null) return undefined; v = v[partes[i]]; }
+    return v;
+  }
+  var SO_BURACO = /^\s*\{\{([^}]*)\}\}\s*$/;
+  function texto(str, escopo) {
+    return str.replace(/\{\{([^}]*)\}\}/g, function (m, c) { var v = procura(escopo, c); return v == null ? '' : String(v); });
+  }
+  function valorAtr(v, escopo) {
+    var m = v.match(SO_BURACO);
+    return m ? procura(escopo, m[1]) : (v.indexOf('{{') >= 0 ? texto(v, escopo) : v);
+  }
+
+  function ouvir(el, tipo) {
+    el.__ev = el.__ev || {};
+    el.__tipos = el.__tipos || {};
+    if (el.__tipos[tipo]) return;
+    el.__tipos[tipo] = true;
+    el.addEventListener(tipo, function (e) { var f = el.__ev && el.__ev[tipo]; if (typeof f === 'function') f(e); });
+  }
+
+  // ---- peças (componentes) ----
+  var INST = {};          // instâncias vivas, pela chave do lugar onde aparecem
+  var novosMontados = []; // instâncias criadas neste desenho (para chamar componentDidMount)
+
+  function nomeProp(nome, attr) {
+    var lista = (CFG.nomesProps || {})[nome] || [];
+    var a = attr.toLowerCase(), semTraco = a.replace(/-/g, '');
+    for (var i = 0; i < lista.length; i++) if (lista[i].toLowerCase() === a || lista[i].toLowerCase() === semTraco) return lista[i];
+    return attr.replace(/-([a-z])/g, function (m, c) { return c.toUpperCase(); });
+  }
+
+  function instancia(nome, chave, props) {
+    var inst = INST[chave];
+    if (!inst || inst.__nome !== nome) {
+      var Classe = (window.DC_CLASSES || {})[nome];
+      if (!Classe) throw new Error('peça não exportada: ' + nome);
+      inst = new Classe(props);
+      if (!inst.state) inst.state = {};
+      inst.__nome = nome;
+      INST[chave] = inst;
+      novosMontados.push(inst);
+    } else {
+      inst.props = props;
+    }
+    return inst;
+  }
+
+  function desenhaPeca(inst, chave, saida) {
+    var modelo = document.getElementById('dc-m-' + inst.__nome);
+    var escopo = inst.renderVals ? (inst.renderVals() || {}) : {};
+    var ctx = { chave: chave, cont: 0 };
+    filhos(modelo.content, escopo, saida, ctx);
+  }
+
+  // monta nós novos (soltos) a partir do modelo
+  function monta(no, escopo, saida, ctx) {
+    if (no.nodeType === 3) {
+      var t = no.nodeValue;
+      saida.push(document.createTextNode(t.indexOf('{{') >= 0 ? trocaBlobs(texto(t, escopo)) : t));
+      return;
+    }
+    if (no.nodeType !== 1) return;
+    var nome = no.localName;
+    if (nome === 'sc-for') {
+      var lista = procura(escopo, (no.getAttribute('list') || '').replace(/^\s*\{\{|\}\}\s*$/g, '')) || [];
+      var como = no.getAttribute('as') || 'item';
+      var comoIndice = no.getAttribute('index-as');
+      for (var i = 0; i < lista.length; i++) {
+        var e2 = Object.create(escopo);
+        e2[como] = lista[i];
+        if (comoIndice) e2[comoIndice] = i;
+        filhos(no, e2, saida, ctx);
+      }
+      return;
+    }
+    if (nome === 'sc-if') {
+      var val = procura(escopo, (no.getAttribute('value') || '').replace(/^\s*\{\{|\}\}\s*$/g, ''));
+      if (val) filhos(no, escopo, saida, ctx);
+      return;
+    }
+    if (nome === 'dc-import') {
+      var peca = no.getAttribute('name');
+      var props = Object.assign({}, (CFG.padroes || {})[peca] || {});
+      for (var p = 0; p < no.attributes.length; p++) {
+        var an = no.attributes[p].name;
+        if (an === 'name' || an.indexOf('hint-') === 0) continue;
+        props[nomeProp(peca, an)] = valorAtr(no.attributes[p].value, escopo);
+      }
+      var chave = ctx.chave + '/' + peca + '#' + (ctx.cont++);
+      desenhaPeca(instancia(peca, chave, props), chave, saida);
+      return;
+    }
+    if (nome.indexOf('sc-') === 0) { filhos(no, escopo, saida, ctx); return; }
+    var el = document.createElementNS(no.namespaceURI, no.localName);
+    var atrs = no.attributes;
+    for (var a = 0; a < atrs.length; a++) {
+      var n = atrs[a].name, v = atrs[a].value;
+      if (n.indexOf('hint-') === 0) continue;
+      var m = v.match(SO_BURACO);
+      if (n.indexOf('on') === 0 && n.length > 2) {
+        var f = m ? procura(escopo, m[1]) : null;
+        if (typeof f === 'function') { el.__ev = el.__ev || {}; el.__ev[n.slice(2)] = f; ouvir(el, n.slice(2)); }
+        continue;
+      }
+      var x;
+      if (m) {
+        x = procura(escopo, m[1]);
+        if (x === false || x == null) continue;
+        x = x === true ? '' : String(x);
+      } else {
+        x = v.indexOf('{{') >= 0 ? texto(v, escopo) : v;
+      }
+      x = trocaBlobs(x);
+      if (n === 'href') x = trocaLink(x);
+      el.setAttribute(n, x);
+    }
+    var dentro = [];
+    filhos(no, escopo, dentro, ctx);
+    for (var k = 0; k < dentro.length; k++) el.appendChild(dentro[k]);
+    saida.push(el);
+  }
+  function filhos(no, escopo, saida, ctx) {
+    var c = no.childNodes;
+    for (var i = 0; i < c.length; i++) monta(c[i], escopo, saida, ctx);
+  }
+
+  // atualiza a página viva só onde mudou (não apaga o que a pessoa digitou nos campos)
+  function remenda(pai, novos) {
+    var i;
+    for (i = 0; i < novos.length; i++) {
+      var velho = pai.childNodes[i], novo = novos[i];
+      if (!velho) { pai.appendChild(novo); continue; }
+      if (velho.nodeType !== novo.nodeType || velho.nodeName !== novo.nodeName) { pai.replaceChild(novo, velho); continue; }
+      if (velho.nodeType === 3) { if (velho.nodeValue !== novo.nodeValue) velho.nodeValue = novo.nodeValue; continue; }
+      var va = velho.attributes, j;
+      for (j = va.length - 1; j >= 0; j--) if (!novo.hasAttribute(va[j].name)) velho.removeAttribute(va[j].name);
+      var na = novo.attributes;
+      for (j = 0; j < na.length; j++) if (velho.getAttribute(na[j].name) !== na[j].value) velho.setAttribute(na[j].name, na[j].value);
+      velho.__ev = novo.__ev || {};
+      for (var tipo in velho.__ev) ouvir(velho, tipo);
+      remenda(velho, Array.prototype.slice.call(novo.childNodes));
+    }
+    while (pai.childNodes.length > novos.length) pai.removeChild(pai.lastChild);
+  }
+
+  var raiz, raizInst, pendente = false;
+  function agenda() {
+    if (pendente || !raizInst) return;
+    pendente = true;
+    Promise.resolve().then(function () { pendente = false; desenha(); });
+  }
+  function desenha() {
+    var novos = [];
+    desenhaPeca(raizInst, 'raiz', novos);
+    remenda(raiz, novos);
+    var montar = novosMontados; novosMontados = [];
+    for (var i = 0; i < montar.length; i++) if (typeof montar[i].componentDidMount === 'function') montar[i].componentDidMount();
+  }
+
+  function liga() {
+    raiz = document.getElementById('dc-raiz');
+    var props = Object.assign({}, (CFG.padroes || {})[CFG.alvo] || {}, CFG.props || {});
+    var cel = CFG.propCelular;
+    var mq = cel ? window.matchMedia('(max-width: ' + (CFG.larguraCelular || 760) + 'px)') : null;
+    if (mq) props[cel] = mq.matches;
+    novosMontados = [];
+    raizInst = instancia(CFG.alvo, 'raiz', props);
+    desenha();
+    if (mq) {
+      var muda = function () { raizInst.props = Object.assign({}, raizInst.props); raizInst.props[cel] = mq.matches; agenda(); };
+      if (mq.addEventListener) mq.addEventListener('change', muda); else mq.addListener(muda);
+    }
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', liga); else liga();
+})();
+
+</script>
+<script>
+window.DC_CLASSES = window.DC_CLASSES || {};
+window.DC_CLASSES["LayoutB"] = (function () {
+
+class Component extends DCLogic {
+  tema() {
+    const P = this.props;
+    const G = window.__rfTema || (window.__rfTema = { modo: (() => { try { return sessionStorage.getItem('__rfTema'); } catch (e) { return null; } })(), ouvintes: new Set() });
+    G.ouvintes.add(this);
+    const d = (k, v) => (P[k] == null || P[k] === '' ? v : P[k]);
+    const painel = d('modo', 'claro');
+    if (this._painel !== undefined && this._painel !== painel) { G.modo = null; try { sessionStorage.removeItem('__rfTema'); } catch (e) {} }
+    this._painel = painel;
+    const esc = (G.modo || painel) === 'escuro';
+    const base = esc ? {"botao":["marca","#7c3aed"],"fundo":["fundoEscuro","#181818"],"secao":["secaoEscuro","#222222"],"cartao":["cartaoEscuro","#2c2c2c"],"foto":"#363636","borda":["bordaEscuro","#3d3d3d"],"texto":["textoEscuro","#f2f2f2"],"textoSuave":["textoSuaveEscuro","#b3b3b3"],"topo":"#0a0a0a","cabecalho":"#0a0a0a"} : {"botao":["marca","#7c3aed"],"fundo":["fundoClaro","#f6f5f3"],"secao":["secaoClaro","#e9e7e3"],"cartao":"#ffffff","foto":"#dddad5","borda":["bordaClaro","#dddad5"],"texto":["textoClaro","#121212"],"textoSuave":["textoSuaveClaro","#5c5a57"],"topo":"#121212","cabecalho":"#ffffff"};
+    const cor = { escuro: esc };
+    for (const k in base) { const v = base[k]; cor[k] = Array.isArray(v) ? d(v[0], v[1]) : v; }
+    return cor;
+  }
+  trocarModo() {
+    const G = window.__rfTema; if (!G) return;
+    const novo = this.tema().escuro ? 'claro' : 'escuro';
+    G.modo = novo; try { sessionStorage.setItem('__rfTema', novo); } catch (e) {}
+    G.ouvintes.forEach((c) => { try { c.setState({ modoTema: novo }); } catch (e) {} });
+  }
+  achaRaiz() { try { return document.querySelector('[data-raiz="' + this.raiz + '"]'); } catch (e) { return null; } }
+  vigiar() {
+    this.onRolar = (e) => {
+      try {
+        const t = e.target; let y = 0;
+        if (!t || t === document || t === document.documentElement || t === document.body) { y = window.scrollY || 0; this.rolador = null; }
+        else { const raiz = this.achaRaiz(); if (!raiz || !t.contains || !t.contains(raiz)) return; y = t.scrollTop; this.rolador = t; }
+        const m = y > 600;
+        if (m !== (this.state?.topo === true)) this.setState({ topo: m });
+      } catch (err) {}
+    };
+    try { document.addEventListener('scroll', this.onRolar, true); } catch (e) {}
+  }
+  irTopo() {
+    try { if (this.rolador) this.rolador.scrollTo({ top: 0, behavior: 'smooth' }); else window.scrollTo({ top: 0, behavior: 'smooth' }); } catch (e) {}
+  }
+  componentDidMount() { this.vigiar(); if (this.montou) this.montou(); }
+  componentWillUnmount() { try { document.removeEventListener('scroll', this.onRolar, true); } catch (e) {} if (this.desmontou) this.desmontou(); }
+  renderVals() {
+    if (!this.raiz) this.raiz = '__rfTema' + Math.random().toString(36).slice(2, 9);
+    const cor = this.tema();
+    this.cor = cor;
+    return Object.assign({ marca: cor.botao }, this.renderVals0(), { cor: cor, raiz: this.raiz, marca: cor.botao, trocarModo: () => this.trocarModo(), rotuloModo: cor.escuro ? 'Modo claro' : 'Modo escuro', iconeModo: cor.escuro ? 'M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M5.6 18.4L7 17M17 7l1.4-1.4M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0z' : 'M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z', mostrarTopo: this.state?.topo === true, irTopo: () => this.irTopo() });
+  }
+  renderVals0() {
+    return { menuAberto: this.state?.menu === true, menuExpandido: this.state?.menu === true ? 'true' : 'false', iconeMenu: this.state?.menu === true ? 'M6 6l12 12M18 6L6 18' : 'M4 7h16M4 12h16M4 17h16', alternarMenu: () => this.setState({ menu: !(this.state?.menu === true) }), fecharMenu: () => this.setState({ menu: false }),  marca: this.props.marca ?? '#d4380f' };
+  }
+}
+
+return Component;
+})();
+</script>
+</body>
+</html>

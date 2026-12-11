@@ -1,0 +1,671 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Vila Linho</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+.lj-menu-btn{display:none;align-items:center;gap:6px;min-height:44px;box-sizing:border-box;padding:0 12px;cursor:pointer}
+@container (max-width: 760px){.lj-menu-btn{display:inline-flex}.lj-nav{display:none !important}.lj-topo-a{flex-wrap:wrap;gap:10px !important}.lj-topo-a .lj-busca{order:3;flex-basis:100% !important;max-width:none !important}.lj-topo-a .lj-menu-btn{margin-left:auto}.lj-topo-b{grid-template-columns:minmax(0,1fr) auto !important}.lj-topo-b .lj-busca{grid-column:1/-1;grid-row:2;max-width:none !important}.lj-topo-b .lj-logo{grid-column:1;grid-row:1;justify-self:start}.lj-topo-b .lj-dir{grid-column:2;grid-row:1}}
+</style>
+</head>
+<body>
+<div id="dc-raiz"></div>
+<template id="dc-m-CLoja">
+
+<div id="{{uid}}" style="container-type: inline-size; position: relative; width: 100%; background: {{cor.secao}}; font-family: Inter, sans-serif; color: {{cor.texto}}; font-size: 16px; line-height: 1.55; overflow: hidden">
+
+  <div style="background: #b5532b; color: #ffffff; font-size: 13px; font-weight: 600; text-align: center; padding: 8px 16px">Semana do verão: até 25% off · 5% a mais no Pix</div>
+  <header style="background: {{cor.faixa}}; color: #ffffff">
+    <div style="max-width: 1200px; margin: 0 auto; padding: 12px 20px; display: flex; align-items: center; justify-content: space-between; gap: 12px">
+      <button type="button" onClick="{{irInicio}}" style="border: 0; background: none; padding: 0; min-height: 44px; cursor: pointer; font-family: Manrope, sans-serif; font-weight: 800; font-size: 26px; letter-spacing: -0.5px; color: #ffffff">vila linho<span style="color: #e8d9b0">.</span></button>
+      <div class="lj-dir" style="justify-self: end; display: flex; align-items: center; gap: 8px">
+        <button type="button" class="lj-menu-btn" onClick="{{alternarMenu}}" aria-expanded="{{menuExpandido}}" style="border: 1.5px solid rgba(255, 255, 255, 0.6); border-radius: 999px; background: transparent; font: 700 15px Inter, sans-serif; color: #ffffff"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="{{iconeMenu}}"/></svg>Menu</button>
+        <button type="button" onClick="{{irSacola}}" aria-label="Abrir a sacola, {{contagem}} peças" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border: 0; border-radius: 999px; background: #e8d9b0; color: #1b1d1c; cursor: pointer; font: 700 15px Inter, sans-serif"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="{{cor.texto}}" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 13H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>{{contagem}}</button>
+      </div>
+    </div>
+    <nav aria-label="Categorias" class="lj-nav" style="max-width: 1200px; margin: 0 auto; padding: 0 20px 6px; display: flex; gap: 6px; flex-wrap: wrap">
+      <sc-for list="{{nav}}" as="n" hint-placeholder-count="5">
+        <button type="button" onClick="{{n.ir}}" style="flex: none; min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1px solid {{n.borda}}; background: {{n.fundo}}; cursor: pointer; font: 600 14px Inter, sans-serif; color: {{n.cor}}">{{n.label}}</button>
+      </sc-for>
+    </nav>
+    <sc-if value="{{menuAberto}}" hint-placeholder-val="{{ false }}">
+      <nav aria-label="Categorias" style="padding: 4px 20px 16px; display: flex; flex-direction: column; gap: 6px; border-top: 1px solid rgba(255, 255, 255, 0.25)">
+        <sc-for list="{{nav}}" as="n" hint-placeholder-count="5">
+          <button type="button" onClick="{{n.ir}}" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-height: 50px; padding: 0 16px; border: 0; border-radius: 12px; background: {{n.fundo}}; cursor: pointer; font: 600 17px Inter, sans-serif; text-align: left; color: {{n.cor}}">{{n.label}}<span aria-hidden="true">→</span></button>
+        </sc-for>
+      </nav>
+    </sc-if>
+  </header>
+
+  <sc-if value="{{tInicio}}" hint-placeholder-val="{{ true }}">
+    <section style="background: {{cor.faixa}}; color: #ffffff">
+      <div style="max-width: 1200px; margin: 0 auto; padding: 40px 20px 64px; display: flex; flex-wrap: wrap; align-items: center; gap: 40px">
+        <div style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+          <h1 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 800; font-size: clamp(42px, 6.4cqi, 84px); line-height: 0.98; letter-spacing: -2px">Roupas leves para os <span style="color: #e8d9b0">dias quentes</span></h1>
+          <p style="margin: 0; font-size: 18px; color: #e3e8e4; max-width: 28em">Linho, algodão e básicos que combinam com tudo. Feitos para durar mais de um verão.</p>
+          <div style="display: flex; flex-wrap: wrap; gap: 10px">
+            <button type="button" onClick="{{irLista}}" style="min-height: 52px; padding: 0 28px; border: 0; border-radius: 999px; background: #e8d9b0; color: #1b1d1c; font: 700 16px Inter, sans-serif; cursor: pointer">Ver a coleção</button>
+            <button type="button" onClick="{{irPromo}}" style="min-height: 52px; padding: 0 28px; border: 1.5px solid #ffffff; border-radius: 999px; background: transparent; color: #ffffff; font: 700 16px Inter, sans-serif; cursor: pointer">Promoções</button>
+          </div>
+        </div>
+        <div style="flex: 1 1 380px; min-width: 0; position: relative; height: clamp(360px, 38cqi, 500px)">
+          <div style="position: absolute; top: 0; right: 0; width: 72%; height: 82%; border-radius: 10px; background: #c9b8a3; display: flex; align-items: flex-start; padding: 14px; box-sizing: border-box; color: {{cor.texto}}; font-size: 13px; font-weight: 600">Foto: vestido midi de linho</div>
+          <div style="position: absolute; bottom: 0; left: 0; width: 46%; height: 52%; border-radius: 10px; background: #b9c2b4; border: 6px solid {{cor.marcaTexto}}; display: flex; align-items: flex-end; padding: 12px; box-sizing: border-box; color: {{cor.texto}}; font-size: 13px; font-weight: 600">Foto: detalhe do tecido</div>
+          <button type="button" onClick="{{abrirVestido}}" style="position: absolute; right: 12px; bottom: 12px; display: flex; flex-direction: column; align-items: flex-start; padding: 12px 16px; border: 0; border-radius: 10px; background: {{cor.cartao}}; color: {{cor.texto}}; cursor: pointer; text-align: left; font: 14px Inter, sans-serif; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18)"><span>Vestido midi de linho</span><b style="font-size: 17px">R$ 229,90 →</b></button>
+        </div>
+      </div>
+    </section>
+
+    <section style="max-width: 1200px; margin: 0 auto; padding: 48px 20px 0">
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 12px">
+        <sc-for list="{{catCards}}" as="c" hint-placeholder-count="4">
+          <button type="button" onClick="{{c.ir}}" style="display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 76px; padding: 0 22px; border: 0; border-radius: 10px; background: {{cor.cartao}}; cursor: pointer; font: 800 20px Manrope, sans-serif; color: {{cor.texto}}"><span><span style="color: #b5532b; font-size: 14px; margin-right: 10px">{{c.num}}</span>{{c.label}}</span><span aria-hidden="true" style="width: 36px; height: 36px; border-radius: 50%; background: {{cor.botao}}; color: #ffffff; display: flex; align-items: center; justify-content: center; font-size: 18px">→</span></button>
+        </sc-for>
+      </div>
+    </section>
+
+    <section style="max-width: 1200px; margin: 0 auto; padding: 56px 20px">
+      <div style="background: {{cor.cartao}}; border-radius: 10px; overflow: hidden; display: flex; flex-wrap: wrap">
+        <div style="flex: 1 1 380px; min-width: 0; min-height: 420px; background: #d9d4c7; display: flex; align-items: flex-end; padding: 18px; box-sizing: border-box; color: {{cor.texto}}; font-size: 13px; font-weight: 600">Foto: o look completo no corpo</div>
+        <div style="flex: 1 1 380px; min-width: 0; padding: clamp(24px, 3.4cqi, 40px); display: flex; flex-direction: column; gap: 16px">
+          <span style="font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #b5532b">Look da semana</span>
+          <h2 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 800; font-size: clamp(28px, 3.4cqi, 40px); line-height: 1.05; letter-spacing: -1px">Fim de tarde na praça</h2>
+          <div style="display: flex; flex-direction: column">
+            <sc-for list="{{look}}" as="l" hint-placeholder-count="3">
+              <button type="button" onClick="{{l.abrir}}" style="display: flex; align-items: center; gap: 14px; padding: 10px 0; border: 0; border-bottom: 1px solid {{cor.borda}}; background: none; cursor: pointer; text-align: left; font: inherit; color: inherit"><span style="flex: none; width: 52px; height: 64px; border-radius: 8px; background: {{l.tom}}"></span><span style="flex: 1">{{l.nome}}</span><b style="color: {{l.corPreco}}">{{l.preco}}</b></button>
+            </sc-for>
+          </div>
+          <div style="display: flex; justify-content: space-between; align-items: baseline"><span style="color: {{cor.textoSuave}}">Look completo</span><b style="font-family: Manrope, sans-serif; font-size: 24px">{{lookTotal}}</b></div>
+          <button type="button" onClick="{{comprarLook}}" style="min-height: 54px; border: 0; border-radius: 999px; background: {{cor.botao}}; color: #ffffff; font: 700 16px Inter, sans-serif; cursor: pointer">Colocar o look na sacola (tam. M)</button>
+        </div>
+      </div>
+    </section>
+
+    <section style="max-width: 1200px; margin: 0 auto; padding: 0 20px 56px; display: flex; flex-direction: column; gap: 20px">
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px"><h2 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 800; font-size: clamp(30px, 3.6cqi, 44px); letter-spacing: -1px">Mais vendidos</h2><button type="button" onClick="{{irLista}}" style="border: 0; background: none; min-height: 44px; padding: 0; cursor: pointer; font: 700 15px Inter, sans-serif; color: {{cor.marcaTexto}}">Ver tudo →</button></div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 45%), 1fr)); gap: 14px">
+        <sc-for list="{{destaques}}" as="p" hint-placeholder-count="4">
+          <button type="button" onClick="{{p.abrir}}" style="border: 0; padding: 10px 10px 14px; border-radius: 10px; background: {{cor.cartao}}; cursor: pointer; text-align: left; font: inherit; color: inherit; display: flex; flex-direction: column; gap: 8px"><span style="position: relative; display: block; width: 100%; aspect-ratio: 4 / 5; border-radius: 8px; background: {{p.tom}}; box-shadow: {{p.anel}}"><sc-if value="{{p.ehPromo}}" hint-placeholder-val="{{ false }}"><span style="position: absolute; top: 10px; left: 10px; padding: 3px 9px; border-radius: 999px; background: linear-gradient(135deg, #ff3b2f, #d21f1f); color: #ffffff; border: 2px solid #ffffff; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3); font-size: 12px; font-weight: 800">{{p.selo}}</span><svg width="32" height="32" viewBox="0 0 24 24" aria-hidden="true" style="position: absolute; top: 8px; right: 8px; filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.35))"><path d="M12 2c1 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.2 1-3.7 2.2-4.8.2 1.6 1 2.6 2 3C11 7.5 11.5 4.5 12 2z" fill="#ff4d1a" stroke="#ffffff" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 13c.9 1.2 2 2 2 3.4a2 2 0 0 1-4 0c0-1.2.9-2 2-3.4z" fill="#ffd23f"/></svg></sc-if><sc-if value="{{p.ehNovo}}" hint-placeholder-val="{{ false }}"><span style="position: absolute; top: -10px; right: -8px; padding: 3px 10px; border-radius: 999px; background: linear-gradient(135deg, #ffa23c, #ff5e1a); color: #ffffff; border: 2px solid #ffffff; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3); font-size: 12px; font-weight: 800; letter-spacing: 0.5px">NOVO</span></sc-if></span><span style="font-size: 15px; font-weight: 500">{{p.nome}}</span><span style="display: flex; gap: 8px; align-items: baseline"><b style="font-size: 17px; color: {{p.corPreco}}">{{p.preco}}</b><s style="font-size: 13px; color: {{cor.textoSuave}}">{{p.de}}</s></span></button>
+        </sc-for>
+      </div>
+    </section>
+
+    <section style="background: {{cor.topo}}; color: #ffffff">
+      <div style="max-width: 1200px; margin: 0 auto; padding: 22px 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px">
+        <div style="font-size: 14px"><b style="color: #e8d9b0">Frete grátis</b><br><span style="color: #c4c7c2">em Santa Rosa ou retirando na loja</span></div>
+        <div style="font-size: 14px"><b style="color: #e8d9b0">5% off no Pix</b><br><span style="color: #c4c7c2">em qualquer compra</span></div>
+        <div style="font-size: 14px"><b style="color: #e8d9b0">6x sem juros</b><br><span style="color: #c4c7c2">no cartão de crédito</span></div>
+        <div style="font-size: 14px"><b style="color: #e8d9b0">Troca em 30 dias</b><br><span style="color: #c4c7c2">com a etiqueta na peça</span></div>
+      </div>
+    </section>
+
+    <section style="max-width: 1200px; margin: 0 auto; padding: 56px 20px; display: flex; flex-wrap: wrap; gap: 16px">
+      <div style="flex: 1 1 340px; min-width: 0; background: {{cor.cartao}}; border-top: 4px solid #b5532b; border-radius: 10px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
+        <h2 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 800; font-size: 28px; letter-spacing: -0.5px">Passa na loja!</h2>
+        <p style="margin: 0"><b>[ENDEREÇO]</b> · Centro, Santa Rosa</p>
+        <p style="margin: 0; color: {{cor.textoSuave}}">Seg a sex, 9h às 19h · Sáb, 9h às 13h. Prove, troque ou retire sua compra do site.</p>
+        <a href="#" style="align-self: flex-start; margin-top: 6px; display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 999px; background: {{cor.botao}}; color: #ffffff; font-weight: 700; text-decoration: none; gap: 8px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.5A9 9 0 1 1 21 12z"/></svg>Chamar no WhatsApp</a>
+      </div>
+      <div style="flex: 1 1 340px; min-width: 0; min-height: 240px; border-radius: 10px; background: #dcd9cf; display: flex; align-items: center; justify-content: center; color: {{cor.texto}}; font-size: 14px; font-weight: 600">Mapa do Google</div>
+    </section>
+  </sc-if>
+
+  <sc-if value="{{tLista}}" hint-placeholder-val="{{ false }}">
+    <section style="background: {{cor.faixa}}; color: #ffffff">
+      <div style="max-width: 1200px; margin: 0 auto; padding: 32px 20px 36px; display: flex; flex-direction: column; gap: 16px">
+        <span style="font-size: 14px; color: #e3e8e4"><button type="button" onClick="{{irInicio}}" style="border: 0; background: none; padding: 0; cursor: pointer; font: inherit; color: #e3e8e4; text-decoration: underline">Início</button> / {{catTitulo}}</span>
+        <h1 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 800; font-size: clamp(36px, 5cqi, 60px); line-height: 1; letter-spacing: -1.5px">{{catTitulo}} <span style="font-size: 0.45em; color: #e8d9b0; letter-spacing: 0">{{qtdLista}} peças</span></h1>
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px">
+          <div style="display: flex; flex-wrap: wrap; gap: 8px; max-width: 100%">
+            <sc-for list="{{chips}}" as="c" hint-placeholder-count="5">
+              <button type="button" onClick="{{c.ir}}" style="flex: none; min-height: 40px; padding: 0 16px; border-radius: 999px; border: 1px solid {{c.borda}}; background: {{c.fundo}}; color: {{c.cor}}; font: 600 14px Inter, sans-serif; cursor: pointer">{{c.label}}</button>
+            </sc-for>
+          </div>
+          <label style="display: flex; align-items: center; gap: 8px; font-size: 14px; color: #e3e8e4">Ordenar<select value="{{ordem}}" onChange="{{mudarOrdem}}" style="min-height: 40px; padding: 0 10px; border: 0; border-radius: 999px; background: {{cor.cartao}}; font: inherit; color: {{cor.texto}}"><option value="destaques">Destaques</option><option value="menor">Menor preço</option><option value="maior">Maior preço</option></select></label>
+        </div>
+      </div>
+    </section>
+    <section style="max-width: 1200px; margin: 0 auto; padding: 28px 20px 64px">
+      <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(240px, 45%), 1fr)); gap: 14px">
+        <sc-for list="{{lista}}" as="p" hint-placeholder-count="8">
+          <button type="button" onClick="{{p.abrir}}" style="border: 0; padding: 10px 10px 14px; border-radius: 10px; background: {{cor.cartao}}; cursor: pointer; text-align: left; font: inherit; color: inherit; display: flex; flex-direction: column; gap: 8px"><span style="position: relative; display: block; width: 100%; aspect-ratio: 4 / 5; border-radius: 8px; background: {{p.tom}}; box-shadow: {{p.anel}}"><sc-if value="{{p.ehPromo}}" hint-placeholder-val="{{ false }}"><span style="position: absolute; top: 10px; left: 10px; padding: 3px 9px; border-radius: 999px; background: linear-gradient(135deg, #ff3b2f, #d21f1f); color: #ffffff; border: 2px solid #ffffff; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3); font-size: 12px; font-weight: 800">{{p.selo}}</span><svg width="32" height="32" viewBox="0 0 24 24" aria-hidden="true" style="position: absolute; top: 8px; right: 8px; filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.35))"><path d="M12 2c1 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.2 1-3.7 2.2-4.8.2 1.6 1 2.6 2 3C11 7.5 11.5 4.5 12 2z" fill="#ff4d1a" stroke="#ffffff" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 13c.9 1.2 2 2 2 3.4a2 2 0 0 1-4 0c0-1.2.9-2 2-3.4z" fill="#ffd23f"/></svg></sc-if><sc-if value="{{p.ehNovo}}" hint-placeholder-val="{{ false }}"><span style="position: absolute; top: -10px; right: -8px; padding: 3px 10px; border-radius: 999px; background: linear-gradient(135deg, #ffa23c, #ff5e1a); color: #ffffff; border: 2px solid #ffffff; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3); font-size: 12px; font-weight: 800; letter-spacing: 0.5px">NOVO</span></sc-if></span><span style="font-size: 15px; font-weight: 500">{{p.nome}}</span><span style="display: flex; gap: 8px; align-items: baseline"><b style="font-size: 17px; color: {{p.corPreco}}">{{p.preco}}</b><s style="font-size: 13px; color: {{cor.textoSuave}}">{{p.de}}</s></span><span style="font-size: 13px; color: {{cor.textoSuave}}">{{p.pix}} no Pix</span></button>
+        </sc-for>
+      </div>
+    </section>
+  </sc-if>
+
+  <sc-if value="{{tProduto}}" hint-placeholder-val="{{ false }}">
+    <section style="max-width: 1200px; margin: 0 auto; padding: 24px 20px 48px; display: flex; flex-direction: column; gap: 16px">
+      <span style="font-size: 14px; color: {{cor.textoSuave}}"><button type="button" onClick="{{irInicio}}" style="border: 0; background: none; padding: 0; cursor: pointer; font: inherit; color: {{cor.textoSuave}}; text-decoration: underline">Início</button> / <button type="button" onClick="{{irCatProduto}}" style="border: 0; background: none; padding: 0; cursor: pointer; font: inherit; color: {{cor.textoSuave}}; text-decoration: underline">{{p.catLabel}}</button></span>
+      <div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
+        <div style="flex: 1 1 420px; min-width: 0; display: flex; gap: 10px">
+          <div style="flex: none; width: 72px; display: flex; flex-direction: column; gap: 10px">
+            <sc-for list="{{fotos}}" as="f" hint-placeholder-count="3">
+              <button type="button" onClick="{{f.ver}}" aria-label="Ver foto {{f.n}}" style="width: 72px; height: 90px; border-radius: 8px; border: 2px solid {{f.borda}}; background: {{p.tom}}; cursor: pointer; opacity: {{f.opac}}"></button>
+            </sc-for>
+          </div>
+          <div style="flex: 1; min-width: 0; aspect-ratio: 4 / 5; max-height: 620px; border-radius: 10px; background: {{p.tom}}; display: flex; align-items: flex-end; padding: 16px; box-sizing: border-box; color: {{cor.texto}}; font-size: 14px; font-weight: 600">Foto {{fotoAtual}} de 3</div>
+        </div>
+        <div style="flex: 1 1 340px; min-width: 0; background: {{cor.cartao}}; border-radius: 10px; padding: clamp(22px, 3cqi, 32px); display: flex; flex-direction: column; gap: 16px">
+          <sc-if value="{{p.temSelo}}" hint-placeholder-val="{{ false }}"><span style="align-self: flex-start; padding: 3px 12px; border-radius: 999px; background: #b5532b; color: #ffffff; font-size: 13px; font-weight: 700">{{p.selo}}</span></sc-if>
+          <h1 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 800; font-size: clamp(28px, 3.4cqi, 40px); line-height: 1.05; letter-spacing: -1px">{{p.nome}}</h1>
+          <div style="display: flex; flex-direction: column; gap: 2px"><span style="display: flex; gap: 10px; align-items: baseline"><b style="font-size: 30px; font-family: Manrope, sans-serif; color: {{p.corPreco}}">{{p.preco}}</b><s style="color: {{cor.textoSuave}}">{{p.de}}</s></span><span style="font-size: 15px"><b>{{p.pix}}</b> no Pix · ou 6x de {{p.parcela}}</span></div>
+          <div style="display: flex; flex-direction: column; gap: 8px">
+            <div style="display: flex; justify-content: space-between; align-items: center"><span style="font-weight: 700; font-size: 15px">Tamanho{{tamTexto}}</span><button type="button" onClick="{{irAjuda}}" style="border: 0; background: none; min-height: 44px; padding: 0; cursor: pointer; font: 600 14px Inter, sans-serif; color: {{cor.marcaTexto}}; text-decoration: underline">Tabela de medidas</button></div>
+            <div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px">
+              <sc-for list="{{tamanhos}}" as="t" hint-placeholder-count="4">
+                <button type="button" onClick="{{t.pick}}" aria-pressed="{{t.ativo}}" style="height: 50px; border-radius: 10px; border: 1.5px solid {{t.borda}}; background: {{t.fundo}}; color: {{t.cor}}; font: 700 16px Inter, sans-serif; cursor: pointer">{{t.t}}</button>
+              </sc-for>
+            </div>
+            <sc-if value="{{aviso}}" hint-placeholder-val="{{ false }}"><span role="alert" style="font-size: 14px; font-weight: 700; color: #b5532b">Escolha um tamanho para continuar.</span></sc-if>
+          </div>
+          <button type="button" onClick="{{adicionar}}" style="min-height: 56px; border: 0; border-radius: 999px; background: {{cor.botao}}; color: #ffffff; font: 700 17px Inter, sans-serif; cursor: pointer">Adicionar à sacola</button>
+          <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; font-size: 13px">
+            <span style="background: {{cor.secao}}; border-radius: 8px; padding: 10px 12px"><b>Frete zero</b><br>em Santa Rosa</span>
+            <span style="background: {{cor.secao}}; border-radius: 8px; padding: 10px 12px"><b>Troca em 30 dias</b><br>promoção: só troca</span>
+          </div>
+          <p style="margin: 0; color: {{cor.textoSuave}}; font-size: 15px">{{p.desc}}</p>
+        </div>
+      </div>
+    </section>
+    <section style="max-width: 1200px; margin: 0 auto; padding: 0 20px 56px; display: flex; flex-direction: column; gap: 18px">
+      <h2 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 800; font-size: 30px; letter-spacing: -1px">Combina com</h2>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 45%), 1fr)); gap: 14px">
+        <sc-for list="{{combina}}" as="c" hint-placeholder-count="4">
+          <button type="button" onClick="{{c.abrir}}" style="border: 0; padding: 10px 10px 14px; border-radius: 10px; background: {{cor.cartao}}; cursor: pointer; text-align: left; font: inherit; color: inherit; display: flex; flex-direction: column; gap: 8px"><span style="display: block; width: 100%; aspect-ratio: 4 / 5; border-radius: 8px; background: {{c.tom}}"></span><span style="font-size: 15px; font-weight: 500">{{c.nome}}</span><b style="font-size: 17px; color: {{c.corPreco}}">{{c.preco}}</b></button>
+        </sc-for>
+      </div>
+    </section>
+  </sc-if>
+
+  <sc-if value="{{tPedido}}" hint-placeholder-val="{{ false }}">
+    <section style="max-width: 640px; margin: 0 auto; padding: 72px 20px; display: flex; flex-direction: column; align-items: center; gap: 16px; text-align: center">
+      <span style="width: 80px; height: 80px; border-radius: 50%; background: {{cor.botao}}; display: flex; align-items: center; justify-content: center"><svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#e8d9b0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span>
+      <h1 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 800; font-size: 40px; letter-spacing: -1px">Pedido recebido!</h1>
+      <p style="margin: 0; color: {{cor.textoSuave}}">No site de verdade, este é o momento do pagamento (Pix ou cartão). Depois, a cliente recebe a confirmação no WhatsApp e no e-mail.</p>
+      <button type="button" onClick="{{voltarLoja}}" style="min-height: 52px; padding: 0 28px; border: 0; border-radius: 999px; background: {{cor.botao}}; color: #ffffff; font: 700 16px Inter, sans-serif; cursor: pointer">Voltar para a loja</button>
+    </section>
+  </sc-if>
+
+  <sc-if value="{{tAjuda}}" hint-placeholder-val="{{ false }}">
+    <section style="max-width: 1200px; margin: 0 auto; padding: 40px 20px 64px; display: flex; flex-direction: column; gap: 20px">
+      <h1 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 800; font-size: clamp(36px, 5cqi, 60px); letter-spacing: -1.5px">Ajuda e regras</h1>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 14px">
+        <div style="background: {{cor.cartao}}; border-top: 4px solid #b5532b; border-radius: 10px; padding: 22px"><h2 style="margin: 0 0 6px; font-family: Manrope, sans-serif; font-size: 20px">Trocas e devoluções</h2><p style="margin: 0; color: {{cor.textoSuave}}">Troca em até 30 dias, com a etiqueta, na loja ou pelos Correios. Devolução do dinheiro em até 7 dias. Peças em promoção: só troca.</p></div>
+        <div style="background: {{cor.cartao}}; border-top: 4px solid #b5532b; border-radius: 10px; padding: 22px"><h2 style="margin: 0 0 6px; font-family: Manrope, sans-serif; font-size: 20px">Frete e prazos</h2><p style="margin: 0; color: {{cor.textoSuave}}">Grátis em Santa Rosa (até 2 dias úteis) ou retirada na loja. Resto do RS: calculado pelo CEP.</p></div>
+        <div style="background: {{cor.cartao}}; border-top: 4px solid #b5532b; border-radius: 10px; padding: 22px"><h2 style="margin: 0 0 6px; font-family: Manrope, sans-serif; font-size: 20px">Pagamento</h2><p style="margin: 0; color: {{cor.textoSuave}}">Pix com 5% de desconto, ou cartão em até 6x sem juros.</p></div>
+        <div style="background: {{cor.cartao}}; border-top: 4px solid #b5532b; border-radius: 10px; padding: 22px"><h2 style="margin: 0 0 6px; font-family: Manrope, sans-serif; font-size: 20px">Medidas</h2><p style="margin: 0; color: {{cor.textoSuave}}">P, M, G e GG: busto, cintura e quadril em cm [medidas da loja]. Calças: do 36 ao 46.</p></div>
+      </div>
+      <a href="#" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 50px; padding: 0 24px; border-radius: 999px; background: {{cor.botao}}; color: #ffffff; font-weight: 700; text-decoration: none">Ainda com dúvida? Chame no WhatsApp</a>
+    </section>
+  </sc-if>
+
+  <footer style="background: {{cor.faixa}}; color: #ffffff; font-size: 15px">
+    <div style="max-width: 1200px; margin: 0 auto; padding: 48px 20px 24px; display: flex; flex-direction: column; gap: 32px">
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 32px">
+        <div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: Manrope, sans-serif; font-weight: 800; font-size: clamp(36px, 5cqi, 56px); line-height: 1; letter-spacing: -1.5px">vila linho<span style="color: #e8d9b0">.</span></span><span style="color: #e3e8e4">Roupas leves, feitas para durar.</span></div>
+        <div style="flex: 2 1 420px; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 24px">
+          <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 2px"><span style="font-size: 13px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: #e8d9b0">Loja</span><sc-for list="{{rodapeLoja}}" as="r" hint-placeholder-count="5"><button type="button" onClick="{{r.ir}}" style="border: 0; background: none; padding: 0; min-height: 32px; cursor: pointer; font: 15px Inter, sans-serif; color: #ffffff">{{r.label}}</button></sc-for></div>
+          <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 2px"><span style="font-size: 13px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: #e8d9b0">Ajuda</span><button type="button" onClick="{{irAjuda}}" style="border: 0; background: none; padding: 0; min-height: 32px; cursor: pointer; font: 15px Inter, sans-serif; color: #ffffff">Trocas e devoluções</button><button type="button" onClick="{{irAjuda}}" style="border: 0; background: none; padding: 0; min-height: 32px; cursor: pointer; font: 15px Inter, sans-serif; color: #ffffff">Frete e prazos</button><button type="button" onClick="{{irAjuda}}" style="border: 0; background: none; padding: 0; min-height: 32px; cursor: pointer; font: 15px Inter, sans-serif; color: #ffffff">Medidas</button></div>
+          <div style="display: flex; flex-direction: column; gap: 6px; color: #e3e8e4"><span style="font-size: 13px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: #e8d9b0">Contato</span><span>[ENDEREÇO], Centro</span><span>WhatsApp (00) 00000-0000</span><span>Seg a sex 9h–19h · Sáb 9h–13h</span></div>
+        </div>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; border-top: 1px solid rgba(255, 255, 255, 0.25); padding-top: 18px; font-size: 13px; color: #e3e8e4"><span>© 2026 Vila Linho · CNPJ 00.000.000/0001-00</span><span>Pix · Visa · Mastercard · Elo</span></div>
+    </div>
+  </footer>
+
+  <sc-if value="{{gaveta}}" hint-placeholder-val="{{ false }}">
+    <div style="position: absolute; inset: 0; background: rgba(27, 29, 28, 0.5)">
+      <button type="button" onClick="{{fecharGaveta}}" aria-label="Fechar a sacola" style="position: absolute; inset: 0; width: 100%; border: 0; background: transparent; cursor: pointer"></button>
+      <aside aria-label="Sacola" style="position: absolute; top: 0; right: 0; width: min(420px, 100%); min-height: 100%; box-sizing: border-box; background: {{cor.cartao}}; padding: 22px; display: flex; flex-direction: column; gap: 16px">
+        <div style="display: flex; justify-content: space-between; align-items: center"><h2 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 800; font-size: 26px; letter-spacing: -0.5px">Sua sacola ({{contagem}})</h2><button type="button" onClick="{{fecharGaveta}}" aria-label="Fechar" style="width: 44px; height: 44px; border: 0; border-radius: 50%; background: {{cor.secao}}; cursor: pointer; font-size: 20px; color: {{cor.texto}}">×</button></div>
+        <sc-if value="{{sacolaVazia}}" hint-placeholder-val="{{ false }}">
+          <div style="display: flex; flex-direction: column; gap: 12px; padding: 24px 0"><p style="margin: 0">Sua sacola está vazia.</p><button type="button" onClick="{{irLista}}" style="min-height: 50px; border: 0; border-radius: 999px; background: {{cor.botao}}; color: #ffffff; font: 700 16px Inter, sans-serif; cursor: pointer">Ver produtos</button></div>
+        </sc-if>
+        <sc-if value="{{sacolaCheia}}" hint-placeholder-val="{{ true }}">
+          <div style="display: flex; flex-direction: column">
+            <sc-for list="{{itens}}" as="i" hint-placeholder-count="2">
+              <div style="display: flex; gap: 12px; padding: 12px 0; border-bottom: 1px solid {{cor.borda}}">
+                <button type="button" onClick="{{i.abrir}}" aria-label="Ver {{i.nome}}" style="flex: none; width: 64px; height: 80px; border: 0; border-radius: 8px; background: {{i.tom}}; cursor: pointer"></button>
+                <div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px">
+                  <div style="display: flex; justify-content: space-between; gap: 8px; font-size: 15px"><span style="font-weight: 600">{{i.nome}}</span><b style="white-space: nowrap">{{i.total}}</b></div>
+                  <span style="font-size: 13px; color: {{cor.textoSuave}}">Tamanho {{i.tam}}</span>
+                  <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px"><div style="display: inline-flex; align-items: center; background: {{cor.secao}}; border-radius: 999px"><button type="button" onClick="{{i.menos}}" aria-label="Diminuir" style="width: 40px; height: 40px; border: 0; background: none; cursor: pointer; font-size: 18px; color: {{cor.texto}}">−</button><span style="min-width: 20px; text-align: center; font-weight: 700">{{i.qtd}}</span><button type="button" onClick="{{i.mais}}" aria-label="Aumentar" style="width: 40px; height: 40px; border: 0; background: none; cursor: pointer; font-size: 18px; color: {{cor.texto}}">+</button></div><button type="button" onClick="{{i.remover}}" style="min-height: 40px; border: 0; background: none; padding: 0; cursor: pointer; font: 500 13px Inter, sans-serif; color: {{cor.textoSuave}}; text-decoration: underline">Remover</button></div>
+                </div>
+              </div>
+            </sc-for>
+          </div>
+          <div style="display: flex; justify-content: space-between"><span>Subtotal</span><span>{{subtotal}}</span></div>
+          <div style="display: flex; justify-content: space-between"><span>Frete</span><span style="color: {{cor.textoSuave}}">Grátis em Santa Rosa</span></div>
+          <div style="display: flex; justify-content: space-between; align-items: baseline; border-top: 1px solid {{cor.borda}}; padding-top: 12px"><b style="font-size: 18px">Total</b><b style="font-family: Manrope, sans-serif; font-size: 24px">{{subtotal}}</b></div>
+          <span style="font-size: 14px; color: {{cor.textoSuave}}">ou <b style="color: {{cor.texto}}">{{totalPix}}</b> no Pix · 6x de {{totalParcela}}</span>
+          <button type="button" onClick="{{finalizar}}" style="min-height: 56px; border: 0; border-radius: 999px; background: {{cor.botao}}; color: #ffffff; font: 700 17px Inter, sans-serif; cursor: pointer">Finalizar compra</button>
+          <button type="button" onClick="{{fecharGaveta}}" style="min-height: 44px; border: 0; background: none; cursor: pointer; font: 700 15px Inter, sans-serif; color: {{cor.marcaTexto}}">Continuar comprando</button>
+          <p style="margin: 0; font-size: 13px; color: {{cor.textoSuave}}; background: {{cor.secao}}; border-radius: 8px; padding: 10px 12px">Troca em até 30 dias. Peças em promoção: só troca, sem devolução.</p>
+        </sc-if>
+      </aside>
+    </div>
+  </sc-if>
+  <!-- Botão flutuante de modo claro/escuro (D54) -->
+  <div style="position: sticky; bottom: 20px; height: 0; z-index: 40; pointer-events: none">
+    <button type="button" onClick="{{trocarModo}}" aria-label="{{rotuloModo}}" title="{{rotuloModo}}" style="position: absolute; left: 16px; bottom: 0; pointer-events: auto; width: 52px; height: 52px; padding: 0; display: inline-flex; align-items: center; justify-content: center; border: 1.5px solid {{cor.borda}}; border-radius: 999px; background: {{cor.cartao}}; color: {{cor.texto}}; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3); cursor: pointer"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{iconeModo}}"/></svg></button>
+  </div>
+  <!-- Botão de voltar ao topo (D46) -->
+  <sc-if value="{{mostrarTopo}}" hint-placeholder-val="{{ false }}">
+    <div style="position: sticky; bottom: 20px; height: 0; z-index: 40; display: flex; justify-content: flex-end; padding: 0 20px; pointer-events: none">
+      <button type="button" onClick="{{irTopo}}" aria-label="Voltar ao topo" style="pointer-events: auto; transform: translateY(-100%); width: 52px; height: 52px; border: 2px solid #ffffff; border-radius: 999px; background: {{cor.botao}}; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3); cursor: pointer; display: inline-flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+    </div>
+  </sc-if>
+</div>
+</template>
+<script>window.DC_CONFIG = {"alvo":"CLoja","blobs":{},"links":{"CLoja.dc.html":"index.html"},"padroes":{"CLoja":{"tela":"inicio","marca":"#2f4a3e","modo":"claro","fundoClaro":"#fafaf7","secaoClaro":"#f0eee8","textoClaro":"#1b1d1c","textoSuaveClaro":"#5e625f","bordaClaro":"#e0ddd4","fundoEscuro":"#181818","secaoEscuro":"#222222","cartaoEscuro":"#2c2c2c","textoEscuro":"#f2f2f2","textoSuaveEscuro":"#b3b3b3","bordaEscuro":"#3d3d3d","marcaNoEscuro":"#a9c7b6"}},"nomesProps":{"CLoja":["tela","marca","modo","fundoClaro","secaoClaro","textoClaro","textoSuaveClaro","bordaClaro","fundoEscuro","secaoEscuro","cartaoEscuro","textoEscuro","textoSuaveEscuro","bordaEscuro","marcaNoEscuro"]},"props":{"modo":"claro"},"propCelular":null,"larguraCelular":760};</script>
+<script>
+// dc-solto.js: faz um artboard .dc.html (protótipo do Claude) funcionar como página comum,
+// sem login e sem o editor. Lê os modelos de <template id="dc-m-<Nome>">, as classes de
+// window.DC_CLASSES e as configurações de window.DC_CONFIG (feitos pelo exportar.js).
+// Junta as peças importadas (<dc-import>), como cabeçalho e rodapé.
+(function () {
+  'use strict';
+  var CFG = window.DC_CONFIG || {};
+  var BLOBS = CFG.blobs || {};
+  var LINKS = CFG.links || {};
+
+  function trocaBlobs(s) {
+    if (typeof s !== 'string' || s.indexOf('/_blob/') < 0) return s;
+    return s.replace(/\/_blob\/([0-9a-f]{32})/g, function (m, id) { return BLOBS[id] || m; });
+  }
+  function trocaLink(s) {
+    if (typeof s !== 'string') return s;
+    var i = s.indexOf('#'), base = i < 0 ? s : s.slice(0, i), resto = i < 0 ? '' : s.slice(i);
+    return LINKS[base] ? LINKS[base] + resto : s;
+  }
+
+  window.DCLogic = class DCLogic {
+    constructor(props) { this.props = props || {}; this.state = {}; }
+    setState(o) {
+      var novo = typeof o === 'function' ? o(this.state || {}, this.props) : o;
+      this.state = Object.assign({}, this.state || {}, novo || {});
+      agenda();
+    }
+    forceUpdate() { agenda(); }
+  };
+
+  function procura(escopo, caminho) {
+    caminho = caminho.trim();
+    if (caminho === 'true') return true;
+    if (caminho === 'false') return false;
+    if (caminho === 'null') return null;
+    if (/^-?\d+(\.\d+)?$/.test(caminho)) return Number(caminho);
+    if (/^'.*'$/.test(caminho) || /^".*"$/.test(caminho)) return caminho.slice(1, -1);
+    var v = escopo;
+    var partes = caminho.split('.');
+    for (var i = 0; i < partes.length; i++) { if (v == null) return undefined; v = v[partes[i]]; }
+    return v;
+  }
+  var SO_BURACO = /^\s*\{\{([^}]*)\}\}\s*$/;
+  function texto(str, escopo) {
+    return str.replace(/\{\{([^}]*)\}\}/g, function (m, c) { var v = procura(escopo, c); return v == null ? '' : String(v); });
+  }
+  function valorAtr(v, escopo) {
+    var m = v.match(SO_BURACO);
+    return m ? procura(escopo, m[1]) : (v.indexOf('{{') >= 0 ? texto(v, escopo) : v);
+  }
+
+  function ouvir(el, tipo) {
+    el.__ev = el.__ev || {};
+    el.__tipos = el.__tipos || {};
+    if (el.__tipos[tipo]) return;
+    el.__tipos[tipo] = true;
+    el.addEventListener(tipo, function (e) { var f = el.__ev && el.__ev[tipo]; if (typeof f === 'function') f(e); });
+  }
+
+  // ---- peças (componentes) ----
+  var INST = {};          // instâncias vivas, pela chave do lugar onde aparecem
+  var novosMontados = []; // instâncias criadas neste desenho (para chamar componentDidMount)
+
+  function nomeProp(nome, attr) {
+    var lista = (CFG.nomesProps || {})[nome] || [];
+    var a = attr.toLowerCase(), semTraco = a.replace(/-/g, '');
+    for (var i = 0; i < lista.length; i++) if (lista[i].toLowerCase() === a || lista[i].toLowerCase() === semTraco) return lista[i];
+    return attr.replace(/-([a-z])/g, function (m, c) { return c.toUpperCase(); });
+  }
+
+  function instancia(nome, chave, props) {
+    var inst = INST[chave];
+    if (!inst || inst.__nome !== nome) {
+      var Classe = (window.DC_CLASSES || {})[nome];
+      if (!Classe) throw new Error('peça não exportada: ' + nome);
+      inst = new Classe(props);
+      if (!inst.state) inst.state = {};
+      inst.__nome = nome;
+      INST[chave] = inst;
+      novosMontados.push(inst);
+    } else {
+      inst.props = props;
+    }
+    return inst;
+  }
+
+  function desenhaPeca(inst, chave, saida) {
+    var modelo = document.getElementById('dc-m-' + inst.__nome);
+    var escopo = inst.renderVals ? (inst.renderVals() || {}) : {};
+    var ctx = { chave: chave, cont: 0 };
+    filhos(modelo.content, escopo, saida, ctx);
+  }
+
+  // monta nós novos (soltos) a partir do modelo
+  function monta(no, escopo, saida, ctx) {
+    if (no.nodeType === 3) {
+      var t = no.nodeValue;
+      saida.push(document.createTextNode(t.indexOf('{{') >= 0 ? trocaBlobs(texto(t, escopo)) : t));
+      return;
+    }
+    if (no.nodeType !== 1) return;
+    var nome = no.localName;
+    if (nome === 'sc-for') {
+      var lista = procura(escopo, (no.getAttribute('list') || '').replace(/^\s*\{\{|\}\}\s*$/g, '')) || [];
+      var como = no.getAttribute('as') || 'item';
+      var comoIndice = no.getAttribute('index-as');
+      for (var i = 0; i < lista.length; i++) {
+        var e2 = Object.create(escopo);
+        e2[como] = lista[i];
+        if (comoIndice) e2[comoIndice] = i;
+        filhos(no, e2, saida, ctx);
+      }
+      return;
+    }
+    if (nome === 'sc-if') {
+      var val = procura(escopo, (no.getAttribute('value') || '').replace(/^\s*\{\{|\}\}\s*$/g, ''));
+      if (val) filhos(no, escopo, saida, ctx);
+      return;
+    }
+    if (nome === 'dc-import') {
+      var peca = no.getAttribute('name');
+      var props = Object.assign({}, (CFG.padroes || {})[peca] || {});
+      for (var p = 0; p < no.attributes.length; p++) {
+        var an = no.attributes[p].name;
+        if (an === 'name' || an.indexOf('hint-') === 0) continue;
+        props[nomeProp(peca, an)] = valorAtr(no.attributes[p].value, escopo);
+      }
+      var chave = ctx.chave + '/' + peca + '#' + (ctx.cont++);
+      desenhaPeca(instancia(peca, chave, props), chave, saida);
+      return;
+    }
+    if (nome.indexOf('sc-') === 0) { filhos(no, escopo, saida, ctx); return; }
+    var el = document.createElementNS(no.namespaceURI, no.localName);
+    var atrs = no.attributes;
+    for (var a = 0; a < atrs.length; a++) {
+      var n = atrs[a].name, v = atrs[a].value;
+      if (n.indexOf('hint-') === 0) continue;
+      var m = v.match(SO_BURACO);
+      if (n.indexOf('on') === 0 && n.length > 2) {
+        var f = m ? procura(escopo, m[1]) : null;
+        if (typeof f === 'function') { el.__ev = el.__ev || {}; el.__ev[n.slice(2)] = f; ouvir(el, n.slice(2)); }
+        continue;
+      }
+      var x;
+      if (m) {
+        x = procura(escopo, m[1]);
+        if (x === false || x == null) continue;
+        x = x === true ? '' : String(x);
+      } else {
+        x = v.indexOf('{{') >= 0 ? texto(v, escopo) : v;
+      }
+      x = trocaBlobs(x);
+      if (n === 'href') x = trocaLink(x);
+      el.setAttribute(n, x);
+    }
+    var dentro = [];
+    filhos(no, escopo, dentro, ctx);
+    for (var k = 0; k < dentro.length; k++) el.appendChild(dentro[k]);
+    saida.push(el);
+  }
+  function filhos(no, escopo, saida, ctx) {
+    var c = no.childNodes;
+    for (var i = 0; i < c.length; i++) monta(c[i], escopo, saida, ctx);
+  }
+
+  // atualiza a página viva só onde mudou (não apaga o que a pessoa digitou nos campos)
+  function remenda(pai, novos) {
+    var i;
+    for (i = 0; i < novos.length; i++) {
+      var velho = pai.childNodes[i], novo = novos[i];
+      if (!velho) { pai.appendChild(novo); continue; }
+      if (velho.nodeType !== novo.nodeType || velho.nodeName !== novo.nodeName) { pai.replaceChild(novo, velho); continue; }
+      if (velho.nodeType === 3) { if (velho.nodeValue !== novo.nodeValue) velho.nodeValue = novo.nodeValue; continue; }
+      var va = velho.attributes, j;
+      for (j = va.length - 1; j >= 0; j--) if (!novo.hasAttribute(va[j].name)) velho.removeAttribute(va[j].name);
+      var na = novo.attributes;
+      for (j = 0; j < na.length; j++) if (velho.getAttribute(na[j].name) !== na[j].value) velho.setAttribute(na[j].name, na[j].value);
+      velho.__ev = novo.__ev || {};
+      for (var tipo in velho.__ev) ouvir(velho, tipo);
+      remenda(velho, Array.prototype.slice.call(novo.childNodes));
+    }
+    while (pai.childNodes.length > novos.length) pai.removeChild(pai.lastChild);
+  }
+
+  var raiz, raizInst, pendente = false;
+  function agenda() {
+    if (pendente || !raizInst) return;
+    pendente = true;
+    Promise.resolve().then(function () { pendente = false; desenha(); });
+  }
+  function desenha() {
+    var novos = [];
+    desenhaPeca(raizInst, 'raiz', novos);
+    remenda(raiz, novos);
+    var montar = novosMontados; novosMontados = [];
+    for (var i = 0; i < montar.length; i++) if (typeof montar[i].componentDidMount === 'function') montar[i].componentDidMount();
+  }
+
+  function liga() {
+    raiz = document.getElementById('dc-raiz');
+    var props = Object.assign({}, (CFG.padroes || {})[CFG.alvo] || {}, CFG.props || {});
+    var cel = CFG.propCelular;
+    var mq = cel ? window.matchMedia('(max-width: ' + (CFG.larguraCelular || 760) + 'px)') : null;
+    if (mq) props[cel] = mq.matches;
+    novosMontados = [];
+    raizInst = instancia(CFG.alvo, 'raiz', props);
+    desenha();
+    if (mq) {
+      var muda = function () { raizInst.props = Object.assign({}, raizInst.props); raizInst.props[cel] = mq.matches; agenda(); };
+      if (mq.addEventListener) mq.addEventListener('change', muda); else mq.addListener(muda);
+    }
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', liga); else liga();
+})();
+
+</script>
+<script>
+window.DC_CLASSES = window.DC_CLASSES || {};
+window.DC_CLASSES["CLoja"] = (function () {
+
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    const pedida = props.tela ?? 'inicio';
+    const tela = pedida === 'sacola' ? 'produto' : pedida;
+    this.state = {
+      gaveta: pedida === 'sacola',
+      tela: tela, cat: 'todos', prod: 'p2', tam: null, aviso: false, adicionado: false, ordem: 'destaques', foto: 1,
+      sacola: pedida === 'sacola' ? [{ id: 'p2', tam: 'M', qtd: 1 }, { id: 'p4', tam: 'G', qtd: 2 }] : []
+    };
+    this.uid = 'vl' + Math.random().toString(36).slice(2, 8);
+  }
+  produtos() {
+    return [
+      { id: 'p1', nome: 'Camisa de linho manga longa', cat: 'masculino', basico: false, preco: 189.9, de: 0, novo: true, tom: '#d9d4c7', desc: 'Linho puro, caimento solto e botões de coco. Fresca para o calor e boa para ocasiões mais arrumadas.' },
+      { id: 'p2', nome: 'Vestido midi de linho', cat: 'feminino', basico: false, preco: 229.9, de: 0, novo: true, tom: '#c9b8a3', desc: 'Vestido midi com alças largas e amarração na cintura. Tecido leve que não marca o corpo.' },
+      { id: 'p3', nome: 'Calça pantalona', cat: 'feminino', basico: false, preco: 199.9, de: 249.9, novo: false, tom: '#b9c2b4', desc: 'Cintura alta com elástico atrás e pernas largas. Confortável do trabalho ao fim de semana.' },
+      { id: 'p4', nome: 'Camiseta básica de algodão', cat: 'masculino', basico: true, preco: 69.9, de: 0, novo: false, tom: '#e3e0d8', desc: 'Algodão penteado, gola que não laceia. Aquela que você quer em todas as cores.' },
+      { id: 'p5', nome: 'Bermuda de sarja', cat: 'masculino', basico: false, preco: 129.9, de: 159.9, novo: false, tom: '#cfc6b0', desc: 'Sarja com elastano, bolsos fundos e barra italiana.' },
+      { id: 'p6', nome: 'Blusa de tricô leve', cat: 'feminino', basico: false, preco: 159.9, de: 0, novo: true, tom: '#e0cfc0', desc: 'Tricô de fio fino, para as noites mais frescas do verão.' },
+      { id: 'p7', nome: 'Saia midi plissada', cat: 'feminino', basico: false, preco: 149.9, de: 0, novo: false, tom: '#c4cbc9', desc: 'Plissado que balança ao andar, com forro e cós de elástico.' },
+      { id: 'p8', nome: 'Regata básica canelada', cat: 'feminino', basico: true, preco: 59.9, de: 79.9, novo: false, tom: '#ede6da', desc: 'Malha canelada macia, combina com saias, calças e shorts.' }
+    ];
+  }
+  subir() {
+    try {
+      const el = document.getElementById(this.uid);
+      let p = el ? el.parentElement : null;
+      while (p) {
+        const o = getComputedStyle(p).overflowY;
+        if ((o === 'auto' || o === 'scroll') && p.scrollHeight > p.clientHeight) { p.scrollTop = 0; return; }
+        p = p.parentElement;
+      }
+      window.scrollTo(0, 0);
+    } catch (e) {}
+  }
+  ir(tela, extra) {
+    this.setState(Object.assign({ tela: tela, menu: false, aviso: false, adicionado: false, gaveta: false }, extra || {}));
+    this.subir();
+  }
+  tema() {
+    const P = this.props;
+    const G = window.__vlTema || (window.__vlTema = { modo: (() => { try { return sessionStorage.getItem('__vlTema'); } catch (e) { return null; } })(), ouvintes: new Set() });
+    G.ouvintes.add(this);
+    const d = (k, v) => (P[k] == null || P[k] === '' ? v : P[k]);
+    const painel = d('modo', 'claro');
+    if (this._painel !== undefined && this._painel !== painel) { G.modo = null; try { sessionStorage.removeItem('__vlTema'); } catch (e) {} }
+    this._painel = painel;
+    const esc = (G.modo || painel) === 'escuro';
+    const base = esc ? {"faixa":["marca","#2f4a3e"],"botao":"#b5532b","marcaTexto":["marcaNoEscuro","#a9c7b6"],"fundo":["fundoEscuro","#181818"],"secao":["secaoEscuro","#222222"],"cartao":["cartaoEscuro","#2c2c2c"],"foto":"#363636","borda":["bordaEscuro","#3d3d3d"],"bordaForte":"#6b6b6b","texto":["textoEscuro","#f2f2f2"],"textoSuave":["textoSuaveEscuro","#b3b3b3"],"topo":"#0a0a0a","campo":"#141414"} : {"faixa":["marca","#2f4a3e"],"botao":["marca","#2f4a3e"],"marcaTexto":["marca","#2f4a3e"],"fundo":["fundoClaro","#fafaf7"],"secao":["secaoClaro","#f0eee8"],"cartao":"#ffffff","foto":"#e7e4dc","borda":["bordaClaro","#e0ddd4"],"bordaForte":"#c9c6bc","texto":["textoClaro","#1b1d1c"],"textoSuave":["textoSuaveClaro","#5e625f"],"topo":"#1b1d1c","campo":"#ffffff"};
+    const cor = { escuro: esc };
+    for (const k in base) { const v = base[k]; cor[k] = Array.isArray(v) ? d(v[0], v[1]) : v; }
+    return cor;
+  }
+  trocarModo() {
+    const G = window.__vlTema; if (!G) return;
+    const novo = this.tema().escuro ? 'claro' : 'escuro';
+    G.modo = novo; try { sessionStorage.setItem('__vlTema', novo); } catch (e) {}
+    G.ouvintes.forEach((c) => { try { c.setState({ modoTema: novo }); } catch (e) {} });
+  }
+  achaRaiz() { try { return document.querySelector('[data-raiz="' + this.raiz + '"]'); } catch (e) { return null; } }
+  vigiar() {
+    this.onRolar = (e) => {
+      try {
+        const t = e.target; let y = 0;
+        if (!t || t === document || t === document.documentElement || t === document.body) { y = window.scrollY || 0; this.rolador = null; }
+        else { const raiz = this.achaRaiz(); if (!raiz || !t.contains || !t.contains(raiz)) return; y = t.scrollTop; this.rolador = t; }
+        const m = y > 600;
+        if (m !== (this.state?.topo === true)) this.setState({ topo: m });
+      } catch (err) {}
+    };
+    try { document.addEventListener('scroll', this.onRolar, true); } catch (e) {}
+  }
+  irTopo() {
+    try { if (this.rolador) this.rolador.scrollTo({ top: 0, behavior: 'smooth' }); else window.scrollTo({ top: 0, behavior: 'smooth' }); } catch (e) {}
+  }
+  componentDidMount() { this.vigiar(); if (this.montou) this.montou(); }
+  componentWillUnmount() { try { document.removeEventListener('scroll', this.onRolar, true); } catch (e) {} if (this.desmontou) this.desmontou(); }
+  renderVals() {
+    if (!this.raiz) this.raiz = '__vlTema' + Math.random().toString(36).slice(2, 9);
+    const cor = this.tema();
+    this.cor = cor;
+    return Object.assign({ marca: cor.botao }, this.renderVals0(), { cor: cor, raiz: this.raiz, marca: cor.botao, trocarModo: () => this.trocarModo(), rotuloModo: cor.escuro ? 'Modo claro' : 'Modo escuro', iconeModo: cor.escuro ? 'M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M5.6 18.4L7 17M17 7l1.4-1.4M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0z' : 'M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z', modo: this._painel, mostrarTopo: this.state?.topo === true, irTopo: () => this.irTopo() });
+  }
+  renderVals0() {
+    const marca = this.cor.botao;
+    const s = this.state;
+    const fmt = (v) => 'R$ ' + v.toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    const todos = this.produtos();
+    const achar = (id) => todos.find((x) => x.id === id) || todos[0];
+    const cartao = (x) => ({
+      id: x.id, nome: x.nome, tom: x.tom, preco: fmt(x.preco), de: x.de ? fmt(x.de) : '', pix: fmt(x.preco * 0.95),
+      corPreco: x.de ? '#b5532b' : this.cor.texto,
+      temSelo: x.de > 0 || x.novo, ehPromo: x.de > 0, ehNovo: !!x.novo && !(x.de > 0), anel: x.de > 0 ? '0 0 0 2.5px #e0241b' : 'none', selo: x.de ? '−' + Math.round((1 - x.preco / x.de) * 100) + '%' : 'Novo',
+      abrir: () => this.ir('produto', { prod: x.id, tam: null, foto: 1 })
+    });
+    const cats = [
+      { id: 'todos', label: 'Todos', titulo: 'Todos os produtos', nav: 'Novidades', tom: '#d9d4c7' },
+      { id: 'feminino', label: 'Feminino', titulo: 'Feminino', nav: 'Feminino', tom: '#c9b8a3' },
+      { id: 'masculino', label: 'Masculino', titulo: 'Masculino', nav: 'Masculino', tom: '#b9c2b4' },
+      { id: 'basicos', label: 'Básicos', titulo: 'Básicos', nav: 'Básicos', tom: '#e3e0d8' },
+      { id: 'promocoes', label: 'Promoções', titulo: 'Promoções', nav: 'Promoções', tom: '#e0cfc0' }
+    ];
+    const filtro = (x) => s.cat === 'todos' || (s.cat === 'basicos' ? x.basico : s.cat === 'promocoes' ? x.de > 0 : x.cat === s.cat);
+    let lista = todos.filter(filtro);
+    if (s.ordem === 'menor') lista = lista.slice().sort((a, b) => a.preco - b.preco);
+    if (s.ordem === 'maior') lista = lista.slice().sort((a, b) => b.preco - a.preco);
+    const p = achar(s.prod);
+    const catDoProd = p.cat;
+    const itens = s.sacola.map((it, k) => {
+      const x = achar(it.id);
+      const muda = (d) => {
+        const nova = s.sacola.map((y, j) => (j === k ? Object.assign({}, y, { qtd: y.qtd + d }) : y)).filter((y) => y.qtd > 0);
+        this.setState({ sacola: nova });
+      };
+      return {
+        nome: x.nome, tom: x.tom, tam: it.tam, qtd: it.qtd, preco: fmt(x.preco), total: fmt(x.preco * it.qtd),
+        mais: () => muda(1), menos: () => muda(-1),
+        remover: () => this.setState({ sacola: s.sacola.filter((y, j) => j !== k) }),
+        abrir: () => this.ir('produto', { prod: x.id, tam: null, foto: 1 })
+      };
+    });
+    const contagem = s.sacola.reduce((a, y) => a + y.qtd, 0);
+    const subtotal = s.sacola.reduce((a, y) => a + achar(y.id).preco * y.qtd, 0);
+    const navAtivo = (c) => s.tela === 'lista' && s.cat === c;
+    return {
+      uid: this.uid, marca: marca,
+      tInicio: s.tela === 'inicio', tLista: s.tela === 'lista', tProduto: s.tela === 'produto',
+      tSacola: s.tela === 'sacola', tPedido: s.tela === 'pedido', tAjuda: s.tela === 'ajuda',
+      contagem: contagem,
+      irInicio: () => this.ir('inicio'),
+      irLista: () => this.ir('lista', { cat: 'todos' }),
+      irPromo: () => this.ir('lista', { cat: 'promocoes' }),
+      irSacola: () => { this.setState({ gaveta: true }); this.subir(); },
+      gaveta: s.gaveta, fecharGaveta: () => this.setState({ gaveta: false }),
+      abrirVestido: () => this.ir('produto', { prod: 'p2', tam: null, foto: 1 }),
+      look: ['p1', 'p5', 'p4'].map((id) => cartao(achar(id))),
+      lookTotal: fmt(['p1', 'p5', 'p4'].reduce((a, id) => a + achar(id).preco, 0)),
+      comprarLook: () => {
+        let nova = s.sacola.slice();
+        ['p1', 'p5', 'p4'].forEach((id) => {
+          const k = nova.findIndex((y) => y.id === id && y.tam === 'M');
+          nova = k >= 0 ? nova.map((y, j) => (j === k ? Object.assign({}, y, { qtd: y.qtd + 1 }) : y)) : nova.concat([{ id: id, tam: 'M', qtd: 1 }]);
+        });
+        this.setState({ sacola: nova, gaveta: true });
+        this.subir();
+      },
+      irAjuda: () => this.ir('ajuda'),
+      irCatProduto: () => this.ir('lista', { cat: catDoProd }),
+      menuAberto: this.state?.menu === true, menuExpandido: this.state?.menu === true ? 'true' : 'false', iconeMenu: this.state?.menu === true ? 'M6 6l12 12M18 6L6 18' : 'M4 7h16M4 12h16M4 17h16', alternarMenu: () => this.setState({ menu: !(this.state?.menu === true) }), fecharMenu: () => this.setState({ menu: false }), 
+      nav: cats.map((c) => ({ label: c.nav, ir: () => this.ir('lista', { cat: c.id }), cor: navAtivo(c.id) ? this.cor.texto : '#ffffff', fundo: navAtivo(c.id) ? '#e8d9b0' : 'transparent', borda: navAtivo(c.id) ? '#e8d9b0' : 'rgba(255, 255, 255, 0.4)' })),
+      catCards: cats.slice(1).map((c, k) => ({ num: '01234'.slice(0, 1) + (k + 1), label: c.label, tom: c.tom, ir: () => this.ir('lista', { cat: c.id }) })),
+      rodapeLoja: cats.map((c) => ({ label: c.nav, ir: () => this.ir('lista', { cat: c.id }) })),
+      chips: cats.map((c) => ({ label: c.label, ir: () => this.setState({ cat: c.id }), fundo: s.cat === c.id ? '#e8d9b0' : 'transparent', cor: s.cat === c.id ? this.cor.texto : '#ffffff', borda: s.cat === c.id ? '#e8d9b0' : 'rgba(255, 255, 255, 0.5)' })),
+      catTitulo: (cats.find((c) => c.id === s.cat) || cats[0]).titulo,
+      destaques: ['p2', 'p1', 'p3', 'p6'].map((id) => cartao(achar(id))),
+      lista: lista.map(cartao), qtdLista: lista.length,
+      ordem: s.ordem, mudarOrdem: (e) => this.setState({ ordem: e.target.value }),
+      p: Object.assign(cartao(p), { parcela: fmt(p.preco / 6), desc: p.desc, catLabel: (cats.find((c) => c.id === p.cat) || cats[0]).label }),
+      fotoAtual: s.foto,
+      fotos: [1, 2, 3].map((n) => ({ n: n, ver: () => this.setState({ foto: n }), borda: s.foto === n ? marca : 'transparent', opac: s.foto === n ? 1 : 0.7 })),
+      tam: s.tam, tamTexto: s.tam ? ': ' + s.tam : '',
+      tamanhos: ['P', 'M', 'G', 'GG'].map((t) => ({ t: t, ativo: s.tam === t ? 'true' : 'false', pick: () => this.setState({ tam: t, aviso: false, adicionado: false }), fundo: s.tam === t ? marca : this.cor.cartao, cor: s.tam === t ? '#ffffff' : this.cor.texto, borda: s.tam === t ? marca : this.cor.bordaForte })),
+      aviso: s.aviso, adicionado: s.adicionado,
+      adicionar: () => {
+        if (!s.tam) { this.setState({ aviso: true, adicionado: false }); return; }
+        const k = s.sacola.findIndex((y) => y.id === p.id && y.tam === s.tam);
+        const nova = k >= 0 ? s.sacola.map((y, j) => (j === k ? Object.assign({}, y, { qtd: y.qtd + 1 }) : y)) : s.sacola.concat([{ id: p.id, tam: s.tam, qtd: 1 }]);
+        this.setState({ sacola: nova, adicionado: true, aviso: false, gaveta: true });
+        this.subir();
+      },
+      combina: todos.filter((x) => x.id !== p.id).slice(0, 4).map(cartao),
+      itens: itens, sacolaVazia: s.sacola.length === 0, sacolaCheia: s.sacola.length > 0,
+      subtotal: fmt(subtotal), totalPix: fmt(subtotal * 0.95), totalParcela: fmt(subtotal / 6),
+      finalizar: () => this.ir('pedido'),
+      voltarLoja: () => this.ir('inicio', { sacola: [] })
+    };
+  }
+}
+
+return Component;
+})();
+</script>
+</body>
+</html>
