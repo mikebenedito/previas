@@ -15,6 +15,19 @@ body{margin:0}
 <template id="dc-m-CSobre">
 
 <div data-topo="{{idTopo}}" style="container-type: inline-size; width: 100%; background: {{cor.fundo2}}; font-family: Inter, sans-serif; color: {{cor.texto}}; font-size: 17px; line-height: 1.6">
+  <!-- Foto ampliada (D65, D69): toque na foto abre, dedo para o lado passa -->
+  <div style="position: sticky; top: 0; height: 0; z-index: 80">
+    <sc-if value="{{zoomAberto}}" hint-placeholder-val="{{ false }}">
+      <div role="dialog" aria-modal="true" aria-label="Foto ampliada" onClick="{{fecharZoom}}" onKeyDown="{{teclaZoom}}" onTouchStart="{{tocou}}" onTouchEnd="{{soltouZoom}}" style="position: absolute; top: 0; left: 0; right: 0; height: 100vh; background: rgba(8, 10, 20, 0.95); display: flex; align-items: center; justify-content: center; padding: 72px 12px 84px; box-sizing: border-box">
+        <img src="{{zoomFoto}}" alt="{{zoomAlt}}" draggable="false" style="width: 100%; height: 100%; object-fit: contain; display: block">
+        <button type="button" data-fechar="" onClick="{{fecharZoom}}" aria-label="Fechar foto" style="position: absolute; top: 12px; right: 12px; width: 48px; height: 48px; border: 0; border-radius: 999px; background: #ffffff; color: #151a33; cursor: pointer; display: inline-flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+        <sc-if value="{{zoomVarias}}" hint-placeholder-val="{{ false }}">
+          <div style="position: absolute; bottom: 18px; left: 0; right: 0; display: flex; align-items: center; justify-content: center; gap: 18px; color: #ffffff; font-size: 16px; font-weight: 600"><button type="button" onClick="{{zoomVoltar}}" aria-label="Foto anterior" style="width: 48px; height: 48px; border: 0; border-radius: 999px; background: #ffffff; color: #151a33; cursor: pointer; display: inline-flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button><span aria-live="polite" style="white-space: nowrap">{{zoomContador}}</span><button type="button" onClick="{{zoomAvancar}}" aria-label="Próxima foto" style="width: 48px; height: 48px; border: 0; border-radius: 999px; background: #ffffff; color: #151a33; cursor: pointer; display: inline-flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
+        </sc-if>
+      </div>
+    </sc-if>
+  </div>
+
   <dc-import name="CCabecalho" cores="{{cor}}" ativo="sobre" celular="{{celular}}" hint-size="100%,124px"></dc-import>
 
   <section style="background: {{cor.marca}}; color: #ffffff">
@@ -49,9 +62,9 @@ body{margin:0}
 
   <section style="max-width: 1180px; margin: 0 auto; padding: 80px 24px; display: flex; flex-direction: column; gap: 28px">
     <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 12px"><h2 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 800; font-size: clamp(32px, 4cqi, 48px); line-height: 1.1">Venha conhecer a loja</h2><a href="{{l.contato}}" style="font-weight: 700; color: {{cor.marcaTexto}}">Endereço e horário</a></div>
-    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px">
-      <img src="img/f4a9dd35-f4a9dd3540e9e43a12cb8c78e2493563.jpg" alt="Fachada da loja na Av. Brasil" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px">
-      <img src="img/83a48f58-83a48f58fe3b3f65b14bb842b3dc8c5b.jpg" alt="A loja por dentro, com araras, cabides e espelhos" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px">
+    <div data-galeria="" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px">
+      <button type="button" data-foto="" onClick="{{abrirFoto}}" aria-label="Ampliar foto: Fachada da loja na Av. Brasil" style="border: 0; padding: 0; margin: 0; background: none; display: block; width: 100%; min-width: 0; cursor: zoom-in; font: inherit; text-align: left"><img src="img/f4a9dd35-f4a9dd3540e9e43a12cb8c78e2493563.jpg" alt="Fachada da loja na Av. Brasil" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px"></button>
+      <button type="button" data-foto="" onClick="{{abrirFoto}}" aria-label="Ampliar foto: A loja por dentro, com araras, cabides e espelhos" style="border: 0; padding: 0; margin: 0; background: none; display: block; width: 100%; min-width: 0; cursor: zoom-in; font: inherit; text-align: left"><img src="img/83a48f58-83a48f58fe3b3f65b14bb842b3dc8c5b.jpg" alt="A loja por dentro, com araras, cabides e espelhos" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px"></button>
     </div>
   </section>
 
@@ -372,11 +385,52 @@ class Component extends DCLogic {
     try { reduz = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
     try { if (this.roladorTopo) this.roladorTopo.scrollTo({ top: 0, behavior: reduz ? 'auto' : 'smooth' }); else window.scrollTo({ top: 0, behavior: reduz ? 'auto' : 'smooth' }); } catch (e) {}
   }
+  tocou(e) { try { const t = e.touches; this.dedo = t && t.length === 1 ? { x: t[0].clientX, y: t[0].clientY } : null; } catch (err) { this.dedo = null; } }
+  arrasto(e) {
+    try {
+      const t = e.changedTouches && e.changedTouches[0]; const d = this.dedo; this.dedo = null;
+      if (!t || !d || (window.visualViewport && window.visualViewport.scale > 1.05)) return 0;
+      const dx = t.clientX - d.x, dy = t.clientY - d.y;
+      if (Math.abs(dx) < 40 || Math.abs(dx) < Math.abs(dy)) return 0;
+      this.arrastouEm = Date.now(); return dx < 0 ? 1 : -1;
+    } catch (err) { return 0; }
+  }
+  arrastouAgora() { return Date.now() - (this.arrastouEm || 0) < 400; }
+  abrirLista(lista, i, origem) {
+    if (this.arrastouAgora()) return;
+    this.origemZoom = origem || null;
+    this.setState({ zoom: { lista: lista, i: i } });
+    setTimeout(() => { try { const r = document.querySelector('[data-topo="' + this.idTopo + '"] [data-fechar]'); if (r) r.focus({ preventScroll: true }); } catch (e) {} }, 60);
+  }
+  valsFoto() {
+    const z = this.state?.zoom || null;
+    const total = z ? z.lista.length : 0;
+    const vai = (s) => { if (z && total > 1) this.setState({ zoom: { lista: z.lista, i: (z.i + s + total) % total } }); };
+    const para = (e) => { if (e && e.stopPropagation) e.stopPropagation(); };
+    const fechar = () => { this.setState({ zoom: null }); const o = this.origemZoom; this.origemZoom = null; try { if (o) o.focus({ preventScroll: true }); } catch (e) {} };
+    return {
+      abrirFoto: (e) => {
+        const b = e.currentTarget; const g = b.closest('[data-galeria], article');
+        let bs = g ? Array.from(g.querySelectorAll('[data-foto]')) : []; if (!bs.length) bs = [b];
+        this.abrirLista(bs.map((x) => { const m = x.querySelector('img'); return { foto: m.getAttribute('src'), alt: m.getAttribute('alt') || '' }; }), Math.max(0, bs.indexOf(b)), b);
+      },
+      tocou: (e) => this.tocou(e),
+      soltouZoom: (e) => { const s = this.arrasto(e); if (s) vai(s); },
+      teclaZoom: (e) => { if (e.key === 'Escape') fechar(); else if (e.key === 'ArrowRight') vai(1); else if (e.key === 'ArrowLeft') vai(-1); },
+      fecharZoom: (e) => { para(e); if (!this.arrastouAgora()) fechar(); },
+      zoomVoltar: (e) => { para(e); vai(-1); },
+      zoomAvancar: (e) => { para(e); vai(1); },
+      zoomAberto: !!z, zoomVarias: total > 1,
+      zoomFoto: z ? z.lista[z.i].foto : '', zoomAlt: z ? z.lista[z.i].alt : '',
+      zoomContador: z ? (z.i + 1) + ' de ' + total : ''
+    };
+  }
   renderVals() {
     const cor = this.tema();
     const cel = this.props.celular === true;
     const p = cel ? 'CCel' : 'C';
     return {
+      ...this.valsFoto(),
       idTopo: this.idTopo || (this.idTopo = 't' + Math.random().toString(36).slice(2)),
       mostrarTopo: this.state?.topo === true,
       irTopo: () => this.irTopo(),
