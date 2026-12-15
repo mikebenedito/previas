@@ -1,0 +1,657 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Planeta do Lojista · Catálogo de espelhos (exemplo)</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit}
+.so-cel{display:none !important}
+@container (max-width: 760px){.so-pc{display:none !important}.so-cel{display:flex !important}.ce-filtros{display:grid !important;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px !important}.ce-filtros>label{min-width:0}.ce-filtros select{width:100%}.ce-forma{grid-column:1/-1}.ce-hero{padding-top:28px !important}.ce-modal{padding:0 !important}.ce-modal-caixa{border-radius:0 !important;min-height:100%}}
+@media (max-width: 359px){.ce-topo{padding-left:16px !important;padding-right:16px !important}}
+.ce-folha{container-type:inline-size}
+@page{size:A4;margin:0}
+@media print{.ce-fora{display:none !important}[data-raiz]{overflow:visible !important;min-height:0 !important;background:#ffffff !important}.ce-folhas{max-width:none !important;gap:0 !important;padding:0 !important;margin:0 !important}.ce-folha{width:210mm !important;max-width:none !important;height:297mm;box-shadow:none !important;border:0 !important;border-radius:0 !important;break-after:page;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<div id="dc-raiz"></div>
+<template id="dc-m-Main">
+
+<div data-raiz="ce" style="container-type: inline-size; position: relative; min-height: 100vh; background: {{cor.fundo}}; color: {{cor.texto}}; font-family: Inter, sans-serif; font-size: 16px; line-height: 1.55; overflow: clip">
+
+  <header id="ce-topo" class="ce-fora" style="background: #151a33; color: #ffffff; border-bottom: 3px solid #d71f27; position: relative; z-index: 3">
+    <div class="ce-topo" style="max-width: 1180px; margin: 0 auto; padding: 12px 24px; display: flex; align-items: center; justify-content: space-between; gap: 10px">
+      <button type="button" onClick="{{irCatalogo}}" aria-label="Planeta do Lojista, catálogo de espelhos" style="display: inline-flex; align-items: center; gap: 12px; border: 0; background: none; padding: 0; cursor: pointer; color: #ffffff">
+        <span style="display: inline-flex; background: #ffffff; border-radius: 10px; padding: 4px 10px"><img src="img/2b51620a-logo.png" alt="Planeta do Lojista" style="height: 56px; width: auto; display: block"></span>
+        <span class="so-pc" style="font-family: Manrope, sans-serif; font-weight: 800; font-size: 18px; letter-spacing: 0.5px">Espelhos</span>
+      </button>
+      <div style="display: flex; align-items: center; gap: 8px">
+        <button type="button" onClick="{{irImprimir}}" aria-label="{{rotuloImprimir}}" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; box-sizing: border-box; padding: 10px 14px; border: 1.5px solid #c9cfe6; border-radius: 10px; background: transparent; color: #ffffff; font: 700 15px Inter, sans-serif; cursor: pointer; white-space: nowrap"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2M6 14h12v7H6z"/></svg><span class="so-pc">Imprimir</span><span style="min-width: 22px; height: 22px; padding: 0 6px; box-sizing: border-box; border-radius: 999px; background: #d71f27; color: #ffffff; font-size: 13px; display: inline-flex; align-items: center; justify-content: center">{{qtdSel}}</span></button>
+        <a href="{{zap}}" target="_blank" rel="noopener" aria-label="Pedir orçamento no WhatsApp" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; box-sizing: border-box; padding: 10px 14px; border-radius: 10px; background: #d71f27; color: #ffffff; font-weight: 700; font-size: 15px; text-decoration: none; white-space: nowrap"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20.5l1.6-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg><span class="so-pc">WhatsApp</span></a>
+      </div>
+    </div>
+  </header>
+
+  <sc-if value="{{telaCatalogo}}" hint-placeholder-val="{{ true }}">
+    <section style="background: #151a33; color: #ffffff">
+      <div class="ce-hero" style="max-width: 1180px; margin: 0 auto; padding: 48px 24px 56px; display: flex; flex-wrap: wrap; align-items: center; gap: 32px 48px">
+        <div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+          <span style="font-size: 13px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #c9cfe6">Planeta do Lojista · Franca</span>
+          <h1 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 800; font-size: clamp(40px, 6cqi, 68px); line-height: 1.02; letter-spacing: -1.5px">Espelhos</h1>
+          <p style="margin: 0; font-size: 18px; color: #e3e6f2; max-width: 460px">Orgânicos, com LED, capela, gota e corpo inteiro.</p>
+          <div style="display: flex; flex-wrap: wrap; gap: 10px; padding-top: 6px">
+            <a href="#ce-lista" style="display: inline-flex; align-items: center; min-height: 48px; box-sizing: border-box; padding: 12px 20px; border-radius: 10px; background: #d71f27; color: #ffffff; font-weight: 700; text-decoration: none">Ver os espelhos</a>
+            <button type="button" onClick="{{irImprimir}}" style="display: inline-flex; align-items: center; min-height: 48px; box-sizing: border-box; padding: 12px 20px; border-radius: 10px; border: 1.5px solid #c9cfe6; background: transparent; color: #ffffff; font: 700 16px Inter, sans-serif; cursor: pointer">Montar catálogo para imprimir</button>
+          </div>
+          <span style="font-size: 13px; color: #c9cfe6">Exemplo: modelos, medidas e preços ilustrativos.</span>
+        </div>
+        <button type="button" onClick="{{abrirFoto0}}" aria-label="Ampliar foto da parede de espelhos da loja" style="flex: 1 1 380px; min-width: 0; border: 0; padding: 0; background: none; cursor: zoom-in; border-radius: 10px; overflow: hidden; aspect-ratio: 16 / 10"><img src="img/a0397279-loja-espelhos.jpg" alt="Parede de espelhos com LED na loja do Planeta do Lojista" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 8%; display: block"></button>
+      </div>
+    </section>
+
+    <section id="ce-lista" style="max-width: 1180px; margin: 0 auto; padding: 40px 24px 56px; display: flex; flex-direction: column; gap: 22px">
+      <div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px">
+        <h2 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 800; font-size: clamp(28px, 3.4cqi, 38px); letter-spacing: -0.5px">Modelos</h2>
+        <span style="font-size: 15px; color: {{cor.suave}}">{{qtdLista}}</span>
+      </div>
+      <div class="ce-filtros" style="display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px 20px">
+        <div class="so-pc" role="group" aria-label="Formato" style="display: flex; flex-wrap: wrap; gap: 8px; flex: 1 1 auto">
+          <sc-for list="{{formas}}" as="f" hint-placeholder-count="6">
+            <button type="button" onClick="{{f.ir}}" aria-pressed="{{f.ativo}}" style="min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1.5px solid {{f.borda}}; background: {{f.fundo}}; color: {{f.cor}}; font: 600 14px Inter, sans-serif; cursor: pointer">{{f.label}}</button>
+          </sc-for>
+        </div>
+        <label class="so-cel ce-forma" style="flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600; color: {{cor.suave}}">Formato<select value="{{forma}}" onChange="{{mudarForma}}" style="min-height: 44px; padding: 0 10px; border: 1px solid {{cor.bordaForte}}; border-radius: 10px; background: {{cor.cartao}}; color: {{cor.texto}}; font: 500 15px Inter, sans-serif; color-scheme: {{esquema}}"><sc-for list="{{formas}}" as="f" hint-placeholder-count="6"><option value="{{f.id}}">{{f.label}}</option></sc-for></select></label>
+        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600; color: {{cor.suave}}">Iluminação<select value="{{led}}" onChange="{{mudarLed}}" style="min-height: 44px; padding: 0 10px; border: 1px solid {{cor.bordaForte}}; border-radius: 10px; background: {{cor.cartao}}; color: {{cor.texto}}; font: 500 15px Inter, sans-serif; color-scheme: {{esquema}}"><option value="todos">Com e sem LED</option><option value="com">Com LED</option><option value="sem">Sem LED</option></select></label>
+        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600; color: {{cor.suave}}">Tamanho<select value="{{tam}}" onChange="{{mudarTam}}" style="min-height: 44px; padding: 0 10px; border: 1px solid {{cor.bordaForte}}; border-radius: 10px; background: {{cor.cartao}}; color: {{cor.texto}}; font: 500 15px Inter, sans-serif; color-scheme: {{esquema}}"><option value="todos">Todos</option><option value="pequeno">Pequeno</option><option value="medio">Médio</option><option value="corpo">Corpo inteiro</option></select></label>
+      </div>
+
+      <sc-if value="{{vazio}}" hint-placeholder-val="{{ false }}">
+        <div style="padding: 40px 20px; border: 1px dashed {{cor.bordaForte}}; border-radius: 10px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 12px"><span style="font-weight: 600">Nenhum espelho com esses filtros.</span><button type="button" onClick="{{limpar}}" style="min-height: 44px; padding: 0 18px; border-radius: 10px; border: 1.5px solid {{cor.bordaForte}}; background: transparent; color: {{cor.texto}}; font: 600 15px Inter, sans-serif; cursor: pointer">Limpar filtros</button></div>
+      </sc-if>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(250px, 45%), 1fr)); gap: 24px 14px">
+        <sc-for list="{{lista}}" as="p" hint-placeholder-count="8">
+          <article style="display: flex; flex-direction: column; background: {{cor.cartao}}; border: 1px solid {{cor.borda}}; border-radius: 10px; overflow: hidden">
+            <button type="button" onClick="{{p.abrir}}" aria-label="Ver detalhes: {{p.nome}}" style="position: relative; border: 0; padding: 0; background: {{cor.vitrine}}; cursor: pointer; aspect-ratio: 1 / 1; display: block">
+              <svg viewBox="0 0 120 120" style="width: 100%; height: 100%; display: block" role="img" aria-label="Desenho do {{p.nome}}">
+                <sc-if value="{{p.led}}" hint-placeholder-val="{{ true }}"><path d="{{p.d}}" fill="none" stroke="#f6b73c" stroke-width="11" opacity="0.14"/><path d="{{p.d}}" fill="none" stroke="#f6b73c" stroke-width="6" opacity="0.3"/></sc-if>
+                <path d="{{p.d}}" fill="{{cor.vidro}}" stroke="{{p.borda}}" stroke-width="{{p.bordaW}}"/>
+                <path d="{{p.reflexo}}" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" opacity="0.75"/>
+              </svg>
+              <sc-if value="{{p.led}}" hint-placeholder-val="{{ true }}"><span style="position: absolute; top: 10px; left: 10px; padding: 3px 10px; border-radius: 999px; background: #151a33; color: #ffffff; font-size: 12px; font-weight: 700; letter-spacing: 1px">LED</span></sc-if>
+            </button>
+            <div style="padding: 14px 14px 16px; display: flex; flex-direction: column; gap: 4px; flex: 1; row-gap: 4px">
+              <h3 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 700; font-size: 16px; line-height: 1.3">{{p.nome}}</h3>
+              <span style="display: flex; flex-wrap: wrap; gap: 0 8px; font-size: 14px; color: {{cor.suave}}"><span style="white-space: nowrap">{{p.medidas}}</span><span style="white-space: nowrap">{{p.codigo}}</span></span>
+              <b style="font-size: 18px; padding-top: 4px">{{p.preco}}</b>
+              <button type="button" onClick="{{p.marcar}}" aria-pressed="{{p.selAria}}" style="margin-top: auto; display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; border-radius: 10px; border: 1.5px solid {{p.selBorda}}; background: {{p.selFundo}}; color: {{p.selCor}}; font: 600 14px Inter, sans-serif; cursor: pointer"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="{{p.selCor}}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{p.selIcone}}"/></svg>{{p.selTxt}}</button>
+            </div>
+          </article>
+        </sc-for>
+      </div>
+    </section>
+
+    <section style="background: {{cor.secao}}; border-top: 1px solid {{cor.borda}}; border-bottom: 1px solid {{cor.borda}}">
+      <div style="max-width: 1180px; margin: 0 auto; padding: 44px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 40px">
+        <div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 8px">
+          <h2 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 800; font-size: clamp(24px, 3cqi, 32px)">Catálogo impresso</h2>
+          <p style="margin: 0; color: {{cor.suave}}; max-width: 560px">Marque os modelos e imprima só o que o cliente precisa ver, com ou sem preços.</p>
+        </div>
+        <button type="button" onClick="{{irImprimir}}" style="display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 12px 20px; border-radius: 10px; border: 0; background: #151a33; color: #ffffff; font: 700 16px Inter, sans-serif; cursor: pointer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2M6 14h12v7H6z"/></svg>Montar catálogo</button>
+      </div>
+    </section>
+
+    <section style="max-width: 1180px; margin: 0 auto; padding: 48px 24px 56px; display: flex; flex-direction: column; gap: 20px">
+      <div style="display: flex; flex-direction: column; gap: 6px">
+        <h2 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 800; font-size: clamp(28px, 3.4cqi, 38px); letter-spacing: -0.5px">Na loja</h2>
+        <p style="margin: 0; color: {{cor.suave}}">Todos os modelos expostos e acesos, na Av. Brasil, 2263, em Franca.</p>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 14px">
+        <button type="button" onClick="{{abrirFoto0}}" aria-label="Ampliar foto: parede de espelhos com LED" style="border: 0; padding: 0; background: none; cursor: zoom-in; border-radius: 10px; overflow: hidden; aspect-ratio: 4 / 3"><img src="img/a0397279-loja-espelhos.jpg" alt="Parede de espelhos com LED" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 8%; display: block"></button>
+        <button type="button" onClick="{{abrirFoto1}}" aria-label="Ampliar foto: espelhos orgânicos expostos" style="border: 0; padding: 0; background: none; cursor: zoom-in; border-radius: 10px; overflow: hidden; aspect-ratio: 4 / 3"><img src="img/2875a01a-loja-espelhos-2.jpg" alt="Espelhos orgânicos e com LED expostos na loja" style="width: 100%; height: 100%; object-fit: cover; display: block"></button>
+      </div>
+    </section>
+  </sc-if>
+
+  <sc-if value="{{telaImprimir}}" hint-placeholder-val="{{ false }}">
+    <section class="ce-fora" style="max-width: 1180px; margin: 0 auto; padding: 32px 24px 24px; display: flex; flex-direction: column; gap: 20px">
+      <span style="font-size: 14px; color: {{cor.suave}}"><button type="button" onClick="{{irCatalogo}}" style="border: 0; background: none; padding: 0; min-height: 44px; font: inherit; color: {{cor.suave}}; text-decoration: underline; cursor: pointer">Espelhos</button> / Catálogo para imprimir</span>
+      <h1 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 800; font-size: clamp(30px, 4cqi, 44px); letter-spacing: -1px">Catálogo para imprimir</h1>
+      <sc-if value="{{semSel}}" hint-placeholder-val="{{ false }}">
+        <div style="padding: 28px 20px; border: 1px dashed {{cor.bordaForte}}; border-radius: 10px; display: flex; flex-direction: column; align-items: flex-start; gap: 12px">
+          <b>Nenhum modelo marcado ainda.</b>
+          <div style="display: flex; flex-wrap: wrap; gap: 10px">
+            <button type="button" onClick="{{irCatalogo}}" style="min-height: 44px; padding: 0 18px; border-radius: 10px; border: 0; background: #151a33; color: #ffffff; font: 700 15px Inter, sans-serif; cursor: pointer">Escolher modelos</button>
+            <button type="button" onClick="{{usarTodos}}" style="min-height: 44px; padding: 0 18px; border-radius: 10px; border: 1.5px solid {{cor.bordaForte}}; background: transparent; color: {{cor.texto}}; font: 600 15px Inter, sans-serif; cursor: pointer">Usar todos os modelos</button>
+          </div>
+        </div>
+      </sc-if>
+      <sc-if value="{{temSel}}" hint-placeholder-val="{{ true }}">
+        <div style="display: flex; flex-wrap: wrap; align-items: flex-end; gap: 16px 28px; padding: 18px; background: {{cor.cartao}}; border: 1px solid {{cor.borda}}; border-radius: 10px">
+          <div role="group" aria-label="Modelos por folha" style="display: flex; flex-direction: column; gap: 6px"><span style="font-size: 13px; font-weight: 600; color: {{cor.suave}}">Modelos por folha</span><div style="display: flex; gap: 6px"><sc-for list="{{opFolha}}" as="o" hint-placeholder-count="2"><button type="button" onClick="{{o.ir}}" aria-pressed="{{o.ativo}}" style="min-height: 44px; padding: 0 16px; border-radius: 10px; border: 1.5px solid {{o.borda}}; background: {{o.fundo}}; color: {{o.cor}}; font: 600 14px Inter, sans-serif; cursor: pointer">{{o.label}}</button></sc-for></div></div>
+          <div role="group" aria-label="Preços" style="display: flex; flex-direction: column; gap: 6px"><span style="font-size: 13px; font-weight: 600; color: {{cor.suave}}">Preços</span><div style="display: flex; gap: 6px"><sc-for list="{{opPreco}}" as="o" hint-placeholder-count="2"><button type="button" onClick="{{o.ir}}" aria-pressed="{{o.ativo}}" style="min-height: 44px; padding: 0 16px; border-radius: 10px; border: 1.5px solid {{o.borda}}; background: {{o.fundo}}; color: {{o.cor}}; font: 600 14px Inter, sans-serif; cursor: pointer">{{o.label}}</button></sc-for></div></div>
+          <button type="button" onClick="{{imprimir}}" style="margin-left: auto; display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 12px 20px; border-radius: 10px; border: 0; background: #d71f27; color: #ffffff; font: 700 16px Inter, sans-serif; cursor: pointer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2M6 14h12v7H6z"/></svg>Imprimir ou salvar PDF</button>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px">
+          <span style="font-size: 14px; color: {{cor.suave}}; padding-right: 4px">{{resumoSel}}</span>
+          <sc-for list="{{selLista}}" as="s" hint-placeholder-count="3">
+            <button type="button" onClick="{{s.tirar}}" aria-label="Tirar {{s.nome}} do catálogo" style="display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid {{cor.bordaForte}}; background: {{cor.cartao}}; color: {{cor.texto}}; font: 500 13px Inter, sans-serif; cursor: pointer">{{s.nome}}<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="{{cor.texto}}" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+          </sc-for>
+        </div>
+      </sc-if>
+    </section>
+
+    <sc-if value="{{temSel}}" hint-placeholder-val="{{ true }}">
+      <p class="ce-fora so-cel" style="max-width: 1180px; margin: 0 auto; padding: 0 24px 12px; font-size: 14px; color: {{cor.suave}}">Prévia das folhas em tamanho reduzido. No papel sai em A4.</p>
+      <div class="ce-folhas" style="max-width: 1180px; margin: 0 auto; padding: 8px 24px 64px; display: flex; flex-direction: column; align-items: center; gap: 28px">
+        <sc-for list="{{folhas}}" as="fl" hint-placeholder-count="2">
+          <div class="ce-folha" style="width: 100%; max-width: 794px; aspect-ratio: 210 / 297; box-sizing: border-box; background: #ffffff; color: #151a33; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18); border: 1px solid #dfe3ee; display: flex; flex-direction: column; overflow: hidden">
+            <sc-if value="{{fl.capa}}" hint-placeholder-val="{{ true }}">
+              <div style="flex: 1; display: flex; flex-direction: column">
+                <div style="background: #151a33; color: #ffffff; padding: 6cqw 7cqw 5cqw; display: flex; flex-direction: column; gap: 2cqw; border-bottom: 0.8cqw solid #d71f27">
+                  <span style="display: inline-flex; align-self: flex-start; background: #ffffff; border-radius: 1.4cqw; padding: 0.8cqw 1.8cqw"><img src="img/2b51620a-logo.png" alt="Planeta do Lojista" style="height: 11cqw; width: auto; display: block"></span>
+                  <span style="font-family: Manrope, sans-serif; font-weight: 800; font-size: 9cqw; line-height: 1; letter-spacing: -0.2cqw; padding-top: 2cqw">Espelhos</span>
+                  <span style="font-size: 2.6cqw; color: #e3e6f2">Catálogo · {{dataHoje}}</span>
+                </div>
+                <img src="img/a0397279-loja-espelhos.jpg" alt="Parede de espelhos da loja" style="width: 100%; height: 34cqw; object-fit: cover; object-position: 50% 4%; display: block">
+                <div style="flex: 1; min-height: 0; padding: 4.5cqw 7cqw 0; display: flex; flex-direction: column; gap: 1.2cqw"><span style="font-size: 1.9cqw; font-weight: 700; letter-spacing: 0.3cqw; text-transform: uppercase; color: #545a70">Neste catálogo</span><sc-for list="{{capaLista}}" as="s" hint-placeholder-count="3"><span style="display: flex; justify-content: space-between; gap: 3cqw; padding: 1cqw 0; border-bottom: 0.2cqw solid #eef0f7; font-size: 2.3cqw"><b>{{s.nome}}</b><span style="color: #545a70; white-space: nowrap">{{s.medidas}} · {{s.codigo}}</span></span></sc-for><sc-if value="{{capaMais}}" hint-placeholder-val="{{ false }}"><span style="font-size: 2.3cqw; color: #545a70; padding-top: 0.6cqw">{{capaMaisTxt}}</span></sc-if></div>
+              </div>
+            </sc-if>
+            <sc-if value="{{fl.um}}" hint-placeholder-val="{{ false }}">
+              <div style="flex: 1; display: flex; flex-direction: column; padding: 7cqw 7cqw 0; gap: 4cqw">
+                <div style="flex: 1; min-height: 0; background: #eef0f7; border-radius: 1.4cqw; display: flex; align-items: center; justify-content: center; position: relative">
+                  <svg viewBox="0 0 120 120" style="height: 100%; max-height: 100%; aspect-ratio: 1 / 1; display: block" role="img" aria-label="Desenho do {{fl.p.nome}}"><sc-if value="{{fl.p.led}}" hint-placeholder-val="{{ true }}"><path d="{{fl.p.d}}" fill="none" stroke="#f6b73c" stroke-width="11" opacity="0.14"/><path d="{{fl.p.d}}" fill="none" stroke="#f6b73c" stroke-width="6" opacity="0.3"/></sc-if><path d="{{fl.p.d}}" fill="#dfe5ee" stroke="{{fl.p.borda}}" stroke-width="{{fl.p.bordaW}}"/><path d="{{fl.p.reflexo}}" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" opacity="0.75"/></svg>
+                  <sc-if value="{{fl.p.led}}" hint-placeholder-val="{{ true }}"><span style="position: absolute; top: 2.4cqw; left: 2.4cqw; padding: 0.5cqw 1.6cqw; border-radius: 99cqw; background: #151a33; color: #ffffff; font-size: 1.8cqw; font-weight: 700; letter-spacing: 0.2cqw">LED</span></sc-if>
+                </div>
+                <div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 4cqw">
+                  <div style="display: flex; flex-direction: column; gap: 1cqw"><span style="font-size: 1.9cqw; font-weight: 700; letter-spacing: 0.3cqw; color: #545a70">{{fl.p.codigo}}</span><span style="font-family: Manrope, sans-serif; font-weight: 800; font-size: 4.6cqw; line-height: 1.1">{{fl.p.nome}}</span></div>
+                  <sc-if value="{{precos}}" hint-placeholder-val="{{ true }}"><b style="font-size: 4.2cqw; white-space: nowrap">{{fl.p.preco}}</b></sc-if>
+                </div>
+                <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 0.2cqw solid #dfe3ee; border-bottom: 0.2cqw solid #dfe3ee">
+                  <div style="padding: 2cqw 0; display: flex; flex-direction: column; gap: 0.6cqw"><span style="font-size: 1.8cqw; color: #545a70">Formato</span><b style="font-size: 2.4cqw">{{fl.p.formaNome}}</b></div>
+                  <div style="padding: 2cqw 0; display: flex; flex-direction: column; gap: 0.6cqw"><span style="font-size: 1.8cqw; color: #545a70">Medidas</span><b style="font-size: 2.4cqw">{{fl.p.medidas}}</b></div>
+                  <div style="padding: 2cqw 0; display: flex; flex-direction: column; gap: 0.6cqw"><span style="font-size: 1.8cqw; color: #545a70">Iluminação</span><b style="font-size: 2.4cqw">{{fl.p.ledNome}}</b></div>
+                </div>
+              </div>
+            </sc-if>
+            <sc-if value="{{fl.quatro}}" hint-placeholder-val="{{ false }}">
+              <div style="flex: 1; min-height: 0; padding: 6cqw 6cqw 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(2, minmax(0, 1fr)); gap: 4cqw">
+                <sc-for list="{{fl.itens}}" as="q" hint-placeholder-count="4">
+                  <div style="min-height: 0; display: flex; flex-direction: column; gap: 1.6cqw">
+                    <div style="flex: 1; min-height: 0; background: #eef0f7; border-radius: 1.4cqw; display: flex; align-items: center; justify-content: center; position: relative"><svg viewBox="0 0 120 120" style="height: 100%; aspect-ratio: 1 / 1; display: block" role="img" aria-label="Desenho do {{q.nome}}"><sc-if value="{{q.led}}" hint-placeholder-val="{{ true }}"><path d="{{q.d}}" fill="none" stroke="#f6b73c" stroke-width="11" opacity="0.14"/><path d="{{q.d}}" fill="none" stroke="#f6b73c" stroke-width="6" opacity="0.3"/></sc-if><path d="{{q.d}}" fill="#dfe5ee" stroke="{{q.borda}}" stroke-width="{{q.bordaW}}"/><path d="{{q.reflexo}}" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" opacity="0.75"/></svg><sc-if value="{{q.led}}" hint-placeholder-val="{{ true }}"><span style="position: absolute; top: 1.6cqw; left: 1.6cqw; padding: 0.4cqw 1.2cqw; border-radius: 99cqw; background: #151a33; color: #ffffff; font-size: 1.5cqw; font-weight: 700">LED</span></sc-if></div>
+                    <div style="display: flex; justify-content: space-between; gap: 2cqw; align-items: baseline"><b style="font-family: Manrope, sans-serif; font-size: 2.5cqw; line-height: 1.2">{{q.nome}}</b><sc-if value="{{precos}}" hint-placeholder-val="{{ true }}"><b style="font-size: 2.4cqw; white-space: nowrap">{{q.preco}}</b></sc-if></div>
+                    <span style="font-size: 1.9cqw; color: #545a70">{{q.medidas}} · {{q.ledNome}} · {{q.codigo}}</span>
+                  </div>
+                </sc-for>
+              </div>
+            </sc-if>
+            <div style="margin: 0 7cqw; padding: 2.6cqw 0 3.4cqw; margin-top: 4cqw; border-top: 0.2cqw solid #dfe3ee; display: flex; justify-content: space-between; align-items: center; gap: 3cqw; font-size: 1.8cqw; color: #545a70">
+              <span style="display: inline-flex; flex-wrap: wrap; gap: 0.6cqw 3cqw"><span style="display: inline-flex; align-items: center; gap: 0.8cqw"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#d71f27" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width: 1.9cqw; height: 1.9cqw"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20.5l1.6-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>(16) 99325-0601</span><span style="display: inline-flex; align-items: center; gap: 0.8cqw"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#d71f27" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width: 1.9cqw; height: 1.9cqw"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Av. Brasil, 2263 · Franca</span><span style="display: inline-flex; align-items: center; gap: 0.8cqw"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#d71f27" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width: 1.9cqw; height: 1.9cqw"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h0"/></svg>@planetado_lojista</span></span>
+              <span style="white-space: nowrap">{{fl.pagina}}</span>
+            </div>
+          </div>
+        </sc-for>
+      </div>
+    </sc-if>
+  </sc-if>
+
+  <footer class="ce-fora" style="background: #151a33; color: #e3e6f2; border-top: 3px solid #d71f27">
+    <div style="max-width: 1180px; margin: 0 auto; padding: 40px 24px 28px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 28px 48px">
+      <div style="display: flex; flex-direction: column; gap: 12px; flex: 0 1 260px">
+        <span style="display: inline-flex; align-self: flex-start; background: #ffffff; border-radius: 10px; padding: 4px 10px"><img src="img/2b51620a-logo.png" alt="Planeta do Lojista" style="height: 56px; width: auto; display: block"></span>
+        <span style="font-size: 15px">Tudo para a sua loja,<br>em um lugar só.</span>
+      </div>
+      <ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; font-size: 15px">
+        <li style="display: flex; gap: 10px; align-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20.5l1.6-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg><a href="{{zap}}" target="_blank" rel="noopener" style="color: #ffffff; display: inline-flex; align-items: center; min-height: 44px">WhatsApp: (16) 99325-0601</a></li>
+        <li style="display: flex; gap: 10px; align-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Telefone: (16) 3432-4404</li>
+        <li style="display: flex; gap: 10px; align-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Av. Brasil, 2263, Vila Aparecida, Franca · SP</li>
+        <li style="display: flex; gap: 10px; align-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h0"/></svg><a href="https://www.instagram.com/planetado_lojista/" target="_blank" rel="noopener" style="color: #ffffff; display: inline-flex; align-items: center; min-height: 44px">@planetado_lojista</a></li>
+        <li style="display: flex; gap: 10px; align-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Seg a sex, 9h às 18h · Sábado, 9h às 13h</li>
+      </ul>
+    </div>
+    <div style="max-width: 1180px; margin: 0 auto; padding: 16px 24px 24px; border-top: 1px solid #2f3b7a; font-size: 13px; color: #c9cfe6">© 2026 Planeta do Lojista · CNPJ [CNPJ]</div>
+  </footer>
+
+  <sc-if value="{{temModal}}" hint-placeholder-val="{{ false }}">
+    <div class="ce-modal" role="dialog" aria-modal="true" aria-label="{{m.nome}}" onClick="{{fechar}}" style="position: fixed; inset: 0; z-index: 60; background: rgba(10, 12, 24, 0.72); display: flex; align-items: center; justify-content: center; padding: 24px; overflow-y: auto">
+      <div class="ce-modal-caixa" onClick="{{parar}}" onTouchStart="{{toqueIni}}" onTouchEnd="{{toqueFim}}" style="position: relative; width: 100%; max-width: 920px; background: {{cor.cartao}}; color: {{cor.texto}}; border-radius: 12px; display: flex; flex-wrap: wrap; overflow: hidden">
+        <div style="flex: 1 1 380px; min-width: 0; background: {{cor.vitrine}}; position: relative; aspect-ratio: 1 / 1">
+          <svg viewBox="0 0 120 120" style="width: 100%; height: 100%; display: block" role="img" aria-label="Desenho do {{m.nome}}"><sc-if value="{{m.led}}" hint-placeholder-val="{{ true }}"><path d="{{m.d}}" fill="none" stroke="#f6b73c" stroke-width="11" opacity="0.14"/><path d="{{m.d}}" fill="none" stroke="#f6b73c" stroke-width="6" opacity="0.3"/></sc-if><path d="{{m.d}}" fill="{{cor.vidro}}" stroke="{{m.borda}}" stroke-width="{{m.bordaW}}"/><path d="{{m.reflexo}}" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" opacity="0.75"/></svg>
+          <button type="button" onClick="{{anterior}}" aria-label="Modelo anterior" style="position: absolute; left: 10px; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; border-radius: 50%; border: 0; background: rgba(21, 26, 51, 0.82); color: #ffffff; cursor: pointer; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+          <button type="button" onClick="{{proximo}}" aria-label="Próximo modelo" style="position: absolute; right: 10px; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; border-radius: 50%; border: 0; background: rgba(21, 26, 51, 0.82); color: #ffffff; cursor: pointer; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+          <span style="position: absolute; bottom: 12px; left: 50%; transform: translateX(-50%); padding: 4px 12px; border-radius: 999px; background: rgba(21, 26, 51, 0.82); color: #ffffff; font-size: 13px; font-weight: 600; white-space: nowrap">{{m.posicao}}</span>
+        </div>
+        <div style="flex: 1 1 320px; min-width: 0; padding: 28px 24px 24px; display: flex; flex-direction: column; gap: 14px">
+          <span style="font-size: 13px; font-weight: 700; letter-spacing: 1.5px; color: {{cor.suave}}">{{m.codigo}}</span>
+          <h2 style="margin: 0; padding-right: 40px; font-family: Manrope, sans-serif; font-weight: 800; font-size: 28px; line-height: 1.15">{{m.nome}}</h2>
+          <b style="font-size: 24px">{{m.preco}}</b>
+          <dl style="margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 8px 18px; font-size: 15px; padding: 14px 0; border-top: 1px solid {{cor.borda}}; border-bottom: 1px solid {{cor.borda}}"><dt style="color: {{cor.suave}}">Formato</dt><dd style="margin: 0; font-weight: 600">{{m.formaNome}}</dd><dt style="color: {{cor.suave}}">Medidas</dt><dd style="margin: 0; font-weight: 600">{{m.medidas}}</dd><dt style="color: {{cor.suave}}">Iluminação</dt><dd style="margin: 0; font-weight: 600">{{m.ledNome}}</dd></dl>
+          <a href="{{m.zap}}" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; border-radius: 10px; background: #d71f27; color: #ffffff; font-weight: 700; text-decoration: none"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20.5l1.6-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>Pedir orçamento no WhatsApp</a>
+          <button type="button" onClick="{{m.marcar}}" aria-pressed="{{m.selAria}}" style="display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; border-radius: 10px; border: 1.5px solid {{m.selBorda}}; background: {{m.selFundo}}; color: {{m.selCor}}; font: 600 15px Inter, sans-serif; cursor: pointer"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="{{m.selCor}}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{m.selIcone}}"/></svg>{{m.selTxt}}</button>
+        </div>
+        <button type="button" onClick="{{fechar}}" aria-label="Fechar" style="position: absolute; top: 10px; right: 10px; width: 44px; height: 44px; border-radius: 50%; border: 0; background: rgba(21, 26, 51, 0.82); color: #ffffff; cursor: pointer; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      </div>
+    </div>
+  </sc-if>
+
+  <sc-if value="{{temFoto}}" hint-placeholder-val="{{ false }}">
+    <div role="dialog" aria-modal="true" aria-label="Foto ampliada" onClick="{{fecharFoto}}" onTouchStart="{{toqueIni}}" onTouchEnd="{{toqueFimFoto}}" style="position: fixed; inset: 0; z-index: 61; background: rgba(0, 0, 0, 0.9); display: flex; align-items: center; justify-content: center">
+      <img src="{{fotoSrc}}" alt="{{fotoAlt}}" style="max-width: 96%; max-height: 86%; object-fit: contain; display: block">
+      <button type="button" onClick="{{fotoAnt}}" aria-label="Foto anterior" style="position: absolute; left: 12px; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; border-radius: 50%; border: 0; background: rgba(255, 255, 255, 0.18); cursor: pointer; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+      <button type="button" onClick="{{fotoProx}}" aria-label="Próxima foto" style="position: absolute; right: 12px; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; border-radius: 50%; border: 0; background: rgba(255, 255, 255, 0.18); cursor: pointer; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+      <button type="button" onClick="{{fecharFoto}}" aria-label="Fechar" style="position: absolute; top: 12px; right: 12px; width: 44px; height: 44px; border-radius: 50%; border: 0; background: rgba(255, 255, 255, 0.18); cursor: pointer; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      <span style="position: absolute; bottom: 16px; left: 50%; transform: translateX(-50%); color: #ffffff; font-size: 14px; white-space: nowrap">{{fotoPos}}</span>
+    </div>
+  </sc-if>
+
+  <div class="ce-fora" style="position: sticky; bottom: 20px; height: 0; z-index: 40; pointer-events: none">
+    <button type="button" onClick="{{trocarModo}}" aria-label="{{rotuloModo}}" style="position: absolute; left: 16px; bottom: 0; width: 52px; height: 52px; border-radius: 50%; border: 1px solid #dfe3ee; background: #ffffff; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25); cursor: pointer; pointer-events: auto; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#151a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{iconeModo}}"/></svg></button>
+    <sc-if value="{{mostrarTopo}}" hint-placeholder-val="{{ false }}">
+      <button type="button" onClick="{{subir}}" aria-label="Voltar ao topo" style="position: absolute; right: 16px; bottom: 0; width: 52px; height: 52px; border-radius: 50%; border: 0; background: #d71f27; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25); cursor: pointer; pointer-events: auto; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+    </sc-if>
+  </div>
+</div>
+</template>
+<script>window.DC_CONFIG = {"alvo":"Main","blobs":{"2b51620aec681cd370f5a34b2f69de15":"img/2b51620a-logo.png","a03972790398d907aec3a7a56b2276c9":"img/a0397279-loja-espelhos.jpg","2875a01ad846e478e370ab2faa950c29":"img/2875a01a-loja-espelhos-2.jpg"},"links":{"Main.dc.html":"index.html"},"padroes":{"Main":{"modo":"claro","celular":false}},"nomesProps":{"Main":["modo","celular"]},"props":{"modo":"claro"},"propCelular":"celular","larguraCelular":760};</script>
+<script>
+// dc-solto.js: faz um artboard .dc.html (protótipo do Claude) funcionar como página comum,
+// sem login e sem o editor. Lê os modelos de <template id="dc-m-<Nome>">, as classes de
+// window.DC_CLASSES e as configurações de window.DC_CONFIG (feitos pelo exportar.js).
+// Junta as peças importadas (<dc-import>), como cabeçalho e rodapé.
+(function () {
+  'use strict';
+  var CFG = window.DC_CONFIG || {};
+  var BLOBS = CFG.blobs || {};
+  var LINKS = CFG.links || {};
+
+  function trocaBlobs(s) {
+    if (typeof s !== 'string' || s.indexOf('/_blob/') < 0) return s;
+    return s.replace(/\/_blob\/([0-9a-f]{32})/g, function (m, id) { return BLOBS[id] || m; });
+  }
+  function trocaLink(s) {
+    if (typeof s !== 'string') return s;
+    var i = s.indexOf('#'), base = i < 0 ? s : s.slice(0, i), resto = i < 0 ? '' : s.slice(i);
+    return LINKS[base] ? LINKS[base] + resto : s;
+  }
+
+  window.DCLogic = class DCLogic {
+    constructor(props) { this.props = props || {}; this.state = {}; }
+    setState(o) {
+      var novo = typeof o === 'function' ? o(this.state || {}, this.props) : o;
+      this.state = Object.assign({}, this.state || {}, novo || {});
+      agenda();
+    }
+    forceUpdate() { agenda(); }
+  };
+
+  function procura(escopo, caminho) {
+    caminho = caminho.trim();
+    if (caminho === 'true') return true;
+    if (caminho === 'false') return false;
+    if (caminho === 'null') return null;
+    if (/^-?\d+(\.\d+)?$/.test(caminho)) return Number(caminho);
+    if (/^'.*'$/.test(caminho) || /^".*"$/.test(caminho)) return caminho.slice(1, -1);
+    var v = escopo;
+    var partes = caminho.split('.');
+    for (var i = 0; i < partes.length; i++) { if (v == null) return undefined; v = v[partes[i]]; }
+    return v;
+  }
+  var SO_BURACO = /^\s*\{\{([^}]*)\}\}\s*$/;
+  function texto(str, escopo) {
+    return str.replace(/\{\{([^}]*)\}\}/g, function (m, c) { var v = procura(escopo, c); return v == null ? '' : String(v); });
+  }
+  function valorAtr(v, escopo) {
+    var m = v.match(SO_BURACO);
+    return m ? procura(escopo, m[1]) : (v.indexOf('{{') >= 0 ? texto(v, escopo) : v);
+  }
+
+  function ouvir(el, tipo) {
+    el.__ev = el.__ev || {};
+    el.__tipos = el.__tipos || {};
+    if (el.__tipos[tipo]) return;
+    el.__tipos[tipo] = true;
+    el.addEventListener(tipo, function (e) { var f = el.__ev && el.__ev[tipo]; if (typeof f === 'function') f(e); });
+  }
+
+  // ---- peças (componentes) ----
+  var INST = {};          // instâncias vivas, pela chave do lugar onde aparecem
+  var novosMontados = []; // instâncias criadas neste desenho (para chamar componentDidMount)
+
+  function nomeProp(nome, attr) {
+    var lista = (CFG.nomesProps || {})[nome] || [];
+    var a = attr.toLowerCase(), semTraco = a.replace(/-/g, '');
+    for (var i = 0; i < lista.length; i++) if (lista[i].toLowerCase() === a || lista[i].toLowerCase() === semTraco) return lista[i];
+    return attr.replace(/-([a-z])/g, function (m, c) { return c.toUpperCase(); });
+  }
+
+  function instancia(nome, chave, props) {
+    var inst = INST[chave];
+    if (!inst || inst.__nome !== nome) {
+      var Classe = (window.DC_CLASSES || {})[nome];
+      if (!Classe) throw new Error('peça não exportada: ' + nome);
+      inst = new Classe(props);
+      if (!inst.state) inst.state = {};
+      inst.__nome = nome;
+      INST[chave] = inst;
+      novosMontados.push(inst);
+    } else {
+      inst.props = props;
+    }
+    return inst;
+  }
+
+  function desenhaPeca(inst, chave, saida) {
+    var modelo = document.getElementById('dc-m-' + inst.__nome);
+    var escopo = inst.renderVals ? (inst.renderVals() || {}) : {};
+    var ctx = { chave: chave, cont: 0 };
+    filhos(modelo.content, escopo, saida, ctx);
+  }
+
+  // o que o campo mostra acompanha o protótipo (texto, lista de opções e caixinha de marcar)
+  function valores(el) {
+    var n = el.localName;
+    if (n !== 'input' && n !== 'textarea' && n !== 'select') return;
+    var tipo = el.getAttribute('type');
+    if (n === 'input' && (tipo === 'checkbox' || tipo === 'radio')) { if (el.__ev && el.__ev.change) el.checked = el.hasAttribute('checked'); return; }
+    if (tipo === 'file' || !el.hasAttribute('value')) return;
+    if (el.__ev && (el.__ev.input || el.__ev.change) && el.value !== el.getAttribute('value')) el.value = el.getAttribute('value');
+  }
+
+  // monta nós novos (soltos) a partir do modelo
+  function monta(no, escopo, saida, ctx) {
+    if (no.nodeType === 3) {
+      var t = no.nodeValue;
+      saida.push(document.createTextNode(t.indexOf('{{') >= 0 ? trocaBlobs(texto(t, escopo)) : t));
+      return;
+    }
+    if (no.nodeType !== 1) return;
+    var nome = no.localName;
+    if (nome === 'sc-for') {
+      var lista = procura(escopo, (no.getAttribute('list') || '').replace(/^\s*\{\{|\}\}\s*$/g, '')) || [];
+      var como = no.getAttribute('as') || 'item';
+      var comoIndice = no.getAttribute('index-as');
+      for (var i = 0; i < lista.length; i++) {
+        var e2 = Object.create(escopo);
+        e2[como] = lista[i];
+        if (comoIndice) e2[comoIndice] = i;
+        filhos(no, e2, saida, ctx);
+      }
+      return;
+    }
+    if (nome === 'sc-if') {
+      var val = procura(escopo, (no.getAttribute('value') || '').replace(/^\s*\{\{|\}\}\s*$/g, ''));
+      if (val) filhos(no, escopo, saida, ctx);
+      return;
+    }
+    if (nome === 'dc-import') {
+      var peca = no.getAttribute('name');
+      var props = Object.assign({}, (CFG.padroes || {})[peca] || {});
+      for (var p = 0; p < no.attributes.length; p++) {
+        var an = no.attributes[p].name;
+        if (an === 'name' || an.indexOf('hint-') === 0) continue;
+        props[nomeProp(peca, an)] = valorAtr(no.attributes[p].value, escopo);
+      }
+      var chave = ctx.chave + '/' + peca + '#' + (ctx.cont++);
+      desenhaPeca(instancia(peca, chave, props), chave, saida);
+      return;
+    }
+    if (nome.indexOf('sc-') === 0) { filhos(no, escopo, saida, ctx); return; }
+    var el = document.createElementNS(no.namespaceURI, no.localName);
+    var atrs = no.attributes;
+    for (var a = 0; a < atrs.length; a++) {
+      var n = atrs[a].name, v = atrs[a].value;
+      if (n.indexOf('hint-') === 0) continue;
+      var m = v.match(SO_BURACO);
+      if (n.indexOf('on') === 0 && n.length > 2) {
+        var f = m ? procura(escopo, m[1]) : null;
+        if (typeof f === 'function') {
+          var ev = n.slice(2);
+          // campo de texto: onChange reage a cada letra, igual ao protótipo no Claude
+          if (ev === 'change' && (el.localName === 'textarea' || (el.localName === 'input' && !/^(checkbox|radio|file|color|range)$/.test(no.getAttribute('type') || '')))) ev = 'input';
+          el.__ev = el.__ev || {}; el.__ev[ev] = f; ouvir(el, ev);
+        }
+        continue;
+      }
+      var x;
+      if (m) {
+        x = procura(escopo, m[1]);
+        if (x === false || x == null) continue;
+        x = x === true ? '' : String(x);
+      } else {
+        x = v.indexOf('{{') >= 0 ? texto(v, escopo) : v;
+      }
+      x = trocaBlobs(x);
+      if (n === 'href') x = trocaLink(x);
+      el.setAttribute(n, x);
+    }
+    var dentro = [];
+    filhos(no, escopo, dentro, ctx);
+    for (var k = 0; k < dentro.length; k++) el.appendChild(dentro[k]);
+    valores(el);
+    saida.push(el);
+  }
+  function filhos(no, escopo, saida, ctx) {
+    var c = no.childNodes;
+    for (var i = 0; i < c.length; i++) monta(c[i], escopo, saida, ctx);
+  }
+
+  // atualiza a página viva só onde mudou (não apaga o que a pessoa digitou nos campos)
+  function remenda(pai, novos) {
+    var i;
+    for (i = 0; i < novos.length; i++) {
+      var velho = pai.childNodes[i], novo = novos[i];
+      if (!velho) { pai.appendChild(novo); continue; }
+      if (velho.nodeType !== novo.nodeType || velho.nodeName !== novo.nodeName) { pai.replaceChild(novo, velho); continue; }
+      if (velho.nodeType === 3) { if (velho.nodeValue !== novo.nodeValue) velho.nodeValue = novo.nodeValue; continue; }
+      var va = velho.attributes, j;
+      for (j = va.length - 1; j >= 0; j--) if (!novo.hasAttribute(va[j].name)) velho.removeAttribute(va[j].name);
+      var na = novo.attributes;
+      for (j = 0; j < na.length; j++) if (velho.getAttribute(na[j].name) !== na[j].value) velho.setAttribute(na[j].name, na[j].value);
+      velho.__ev = novo.__ev || {};
+      for (var tipo in velho.__ev) ouvir(velho, tipo);
+      remenda(velho, Array.prototype.slice.call(novo.childNodes));
+      valores(velho);
+    }
+    while (pai.childNodes.length > novos.length) pai.removeChild(pai.lastChild);
+  }
+
+  var raiz, raizInst, pendente = false;
+  function agenda() {
+    if (pendente || !raizInst) return;
+    pendente = true;
+    Promise.resolve().then(function () { pendente = false; desenha(); });
+  }
+  function desenha() {
+    var novos = [];
+    desenhaPeca(raizInst, 'raiz', novos);
+    remenda(raiz, novos);
+    var montar = novosMontados; novosMontados = [];
+    for (var i = 0; i < montar.length; i++) if (typeof montar[i].componentDidMount === 'function') montar[i].componentDidMount();
+  }
+
+  function liga() {
+    raiz = document.getElementById('dc-raiz');
+    var props = Object.assign({}, (CFG.padroes || {})[CFG.alvo] || {}, CFG.props || {});
+    var cel = CFG.propCelular;
+    var mq = cel ? window.matchMedia('(max-width: ' + (CFG.larguraCelular || 760) + 'px)') : null;
+    if (mq) props[cel] = mq.matches;
+    novosMontados = [];
+    raizInst = instancia(CFG.alvo, 'raiz', props);
+    desenha();
+    if (mq) {
+      var muda = function () { raizInst.props = Object.assign({}, raizInst.props); raizInst.props[cel] = mq.matches; agenda(); };
+      if (mq.addEventListener) mq.addEventListener('change', muda); else mq.addListener(muda);
+    }
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', liga); else liga();
+})();
+
+</script>
+<script>
+window.DC_CLASSES = window.DC_CLASSES || {};
+window.DC_CLASSES["Main"] = (function () {
+
+class Component extends DCLogic {
+  componentDidMount() {
+    this.onRolar = (e) => {
+      const t = e && e.target;
+      let y = window.scrollY || 0;
+      if (t && t !== document && t.scrollTop !== undefined && t !== document.documentElement && t !== document.body) { y = t.scrollTop; this.rolador = t; }
+      const m = y > 600;
+      if (m !== (this.state?.topo === true)) this.setState({ topo: m });
+    };
+    document.addEventListener('scroll', this.onRolar, true);
+  }
+  componentWillUnmount() { document.removeEventListener('scroll', this.onRolar, true); }
+  subirTela() {
+    try { window.scrollTo({ top: 0, behavior: 'smooth' }); } catch (e) {}
+    if (this.rolador) try { this.rolador.scrollTo({ top: 0, behavior: 'smooth' }); } catch (e) {}
+  }
+  forma(p) {
+    const s = 86 / Math.max(p.w, p.h), W = p.w * s, H = p.h * s, x = (120 - W) / 2, y = (120 - H) / 2, cx = 60, cy = 60, k = 0.5523;
+    const f = (n) => Math.round(n * 10) / 10;
+    const P = (a, b) => f(x + W * a) + ' ' + f(y + H * b);
+    let d;
+    if (p.forma === 'oval' || p.forma === 'redondo') {
+      const rx = W / 2, ry = H / 2;
+      d = 'M' + f(cx) + ' ' + f(y) + ' C' + f(cx + rx * k) + ' ' + f(y) + ' ' + f(x + W) + ' ' + f(cy - ry * k) + ' ' + f(x + W) + ' ' + f(cy) + ' C' + f(x + W) + ' ' + f(cy + ry * k) + ' ' + f(cx + rx * k) + ' ' + f(y + H) + ' ' + f(cx) + ' ' + f(y + H) + ' C' + f(cx - rx * k) + ' ' + f(y + H) + ' ' + f(x) + ' ' + f(cy + ry * k) + ' ' + f(x) + ' ' + f(cy) + ' C' + f(x) + ' ' + f(cy - ry * k) + ' ' + f(cx - rx * k) + ' ' + f(y) + ' ' + f(cx) + ' ' + f(y) + ' Z';
+    } else if (p.forma === 'capela') {
+      const r = W / 2;
+      d = 'M' + f(x) + ' ' + f(y + H) + ' L' + f(x) + ' ' + f(y + r) + ' C' + f(x) + ' ' + f(y + r - r * k) + ' ' + f(cx - r * k) + ' ' + f(y) + ' ' + f(cx) + ' ' + f(y) + ' C' + f(cx + r * k) + ' ' + f(y) + ' ' + f(x + W) + ' ' + f(y + r - r * k) + ' ' + f(x + W) + ' ' + f(y + r) + ' L' + f(x + W) + ' ' + f(y + H) + ' Z';
+    } else if (p.forma === 'gota') {
+      const r = W / 2, by = y + H - r;
+      d = 'M' + f(cx) + ' ' + f(y) + ' C' + f(cx + W * 0.12) + ' ' + f(y + H * 0.22) + ' ' + f(x + W) + ' ' + f(by - r * 1.1) + ' ' + f(x + W) + ' ' + f(by) + ' C' + f(x + W) + ' ' + f(by + r * k) + ' ' + f(cx + r * k) + ' ' + f(y + H) + ' ' + f(cx) + ' ' + f(y + H) + ' C' + f(cx - r * k) + ' ' + f(y + H) + ' ' + f(x) + ' ' + f(by + r * k) + ' ' + f(x) + ' ' + f(by) + ' C' + f(x) + ' ' + f(by - r * 1.1) + ' ' + f(cx - W * 0.12) + ' ' + f(y + H * 0.22) + ' ' + f(cx) + ' ' + f(y) + ' Z';
+    } else if (p.forma === 'retangular') {
+      const r = 3;
+      d = 'M' + f(x + r) + ' ' + f(y) + ' H' + f(x + W - r) + ' Q' + f(x + W) + ' ' + f(y) + ' ' + f(x + W) + ' ' + f(y + r) + ' V' + f(y + H - r) + ' Q' + f(x + W) + ' ' + f(y + H) + ' ' + f(x + W - r) + ' ' + f(y + H) + ' H' + f(x + r) + ' Q' + f(x) + ' ' + f(y + H) + ' ' + f(x) + ' ' + f(y + H - r) + ' V' + f(y + r) + ' Q' + f(x) + ' ' + f(y) + ' ' + f(x + r) + ' ' + f(y) + ' Z';
+    } else {
+      d = 'M' + P(0.52, 0) + ' C' + P(0.86, 0) + ' ' + P(1, 0.12) + ' ' + P(0.95, 0.3) + ' C' + P(0.9, 0.47) + ' ' + P(1, 0.6) + ' ' + P(0.97, 0.79) + ' C' + P(0.93, 0.97) + ' ' + P(0.72, 1) + ' ' + P(0.5, 1) + ' C' + P(0.24, 1) + ' ' + P(0.03, 0.95) + ' ' + P(0.05, 0.73) + ' C' + P(0.07, 0.56) + ' ' + P(0, 0.45) + ' ' + P(0.04, 0.27) + ' C' + P(0.08, 0.07) + ' ' + P(0.27, 0) + ' ' + P(0.52, 0) + ' Z';
+    }
+    const reflexo = 'M' + P(0.3, 0.36) + ' L' + P(0.5, 0.24) + ' M' + P(0.32, 0.5) + ' L' + P(0.62, 0.32);
+    return { d: d, reflexo: reflexo };
+  }
+  tema() {
+    const esc = (this.state?.modo ?? this.props.modo ?? 'claro') === 'escuro';
+    return esc
+      ? { escuro: true, fundo: '#181818', secao: '#222222', cartao: '#2c2c2c', vitrine: '#333333', vidro: '#c9d0da', borda: '#3d3d3d', bordaForte: '#6b6b6b', texto: '#f2f2f2', suave: '#b3b3b3', ativoFundo: '#ffffff', ativoTexto: '#151a33' }
+      : { escuro: false, fundo: '#f6f7fb', secao: '#eef0f7', cartao: '#ffffff', vitrine: '#eef0f7', vidro: '#dfe5ee', borda: '#dfe3ee', bordaForte: '#9aa1b8', texto: '#151a33', suave: '#545a70', ativoFundo: '#151a33', ativoTexto: '#ffffff' };
+  }
+  renderVals() {
+    const s = this.state || {};
+    const cor = this.tema();
+    const zapBase = 'https://wa.me/5516993250601?text=';
+    const zap = zapBase + encodeURIComponent('Olá! Vi o catálogo de espelhos e quero um orçamento.');
+    const nomesForma = { organico: 'Orgânico', oval: 'Oval', redondo: 'Redondo', capela: 'Capela', gota: 'Gota', retangular: 'Retangular' };
+    const base = [
+      { id: 'p1', nome: 'Orgânico com LED', forma: 'organico', w: 60, h: 80, led: true, tam: 'medio', preco: 'R$ 239,90' },
+      { id: 'p2', nome: 'Gota com LED', forma: 'gota', w: 50, h: 90, led: true, tam: 'medio', preco: 'R$ 259,90' },
+      { id: 'p3', nome: 'Oval com LED', forma: 'oval', w: 50, h: 90, led: true, tam: 'medio', preco: 'R$ 259,90' },
+      { id: 'p4', nome: 'Capela com LED', forma: 'capela', w: 60, h: 100, led: true, tam: 'medio', preco: 'R$ 279,90' },
+      { id: 'p5', nome: 'Retangular com LED', forma: 'retangular', w: 80, h: 60, led: true, tam: 'medio', preco: 'R$ 279,90' },
+      { id: 'p6', nome: 'Redondo com LED', forma: 'redondo', w: 60, h: 60, led: true, tam: 'medio', preco: 'R$ 239,90' },
+      { id: 'p7', nome: 'Orgânico corpo inteiro com LED', forma: 'organico', w: 60, h: 160, led: true, tam: 'corpo', preco: 'R$ 519,90' },
+      { id: 'p8', nome: 'Gota corpo inteiro com LED', forma: 'gota', w: 60, h: 150, led: true, tam: 'corpo', preco: 'R$ 429,90' },
+      { id: 'p9', nome: 'Capela corpo inteiro com moldura', forma: 'capela', w: 55, h: 160, led: false, tam: 'corpo', preco: 'R$ 430,00', moldura: true },
+      { id: 'p10', nome: 'Retangular corpo inteiro', forma: 'retangular', w: 50, h: 150, led: false, tam: 'corpo', preco: 'R$ 329,90' },
+      { id: 'p11', nome: 'Orgânico pequeno', forma: 'organico', w: 45, h: 60, led: false, tam: 'pequeno', preco: 'R$ 110,00' },
+      { id: 'p12', nome: 'Oval pequeno', forma: 'oval', w: 40, h: 60, led: false, tam: 'pequeno', preco: 'R$ 99,90' }
+    ];
+    const sel = s.sel || [];
+    const forma = s.forma || 'todos', led = s.led || 'todos', tam = s.tam || 'todos';
+    const marcar = (id) => { const a = (this.state?.sel || []).slice(); const i = a.indexOf(id); if (i >= 0) a.splice(i, 1); else a.push(id); this.setState({ sel: a }); };
+    const todos = base.map((p, i) => {
+      const g = this.forma(p), noSel = sel.indexOf(p.id) >= 0;
+      return Object.assign({}, p, g, {
+        codigo: 'EP-' + String(i + 1).padStart(3, '0'),
+        medidas: p.w + ' × ' + p.h + ' cm',
+        formaNome: nomesForma[p.forma],
+        ledNome: p.led ? 'Com LED' : 'Sem LED',
+        borda: p.moldura ? '#8a5a35' : (p.led ? '#f6b73c' : '#9aa1b8'),
+        bordaW: p.moldura ? 4 : (p.led ? 1.6 : 1.2),
+        selAria: noSel ? 'true' : 'false',
+        selTxt: noSel ? 'Vai imprimir' : 'Imprimir',
+        selIcone: noSel ? 'M5 12l5 5L20 7' : 'M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2M6 14h12v7H6z',
+        selFundo: noSel ? cor.ativoFundo : 'transparent',
+        selCor: noSel ? cor.ativoTexto : cor.texto,
+        selBorda: noSel ? cor.ativoFundo : cor.bordaForte,
+        zap: zapBase + encodeURIComponent('Olá! Quero um orçamento do espelho ' + p.nome + ' (' + p.w + ' × ' + p.h + ' cm).'),
+        marcar: () => marcar(p.id),
+        abrir: () => this.setState({ aberto: p.id })
+      });
+    });
+    const lista = todos.filter((p) => (forma === 'todos' || p.forma === forma || (forma === 'oval' && p.forma === 'redondo')) && (led === 'todos' || (led === 'com') === p.led) && (tam === 'todos' || p.tam === tam));
+    const formas = [['todos', 'Todos'], ['organico', 'Orgânico'], ['oval', 'Oval e redondo'], ['capela', 'Capela'], ['gota', 'Gota'], ['retangular', 'Retangular']].map(([id, label]) => ({
+      id: id, label: label, ativo: forma === id ? 'true' : 'false',
+      fundo: forma === id ? cor.ativoFundo : cor.cartao, cor: forma === id ? cor.ativoTexto : cor.texto, borda: forma === id ? cor.ativoFundo : cor.bordaForte,
+      ir: () => this.setState({ forma: id })
+    }));
+    const aberto = s.aberto ? lista.find((p) => p.id === s.aberto) || todos.find((p) => p.id === s.aberto) : null;
+    const listaNav = aberto && lista.indexOf(aberto) >= 0 ? lista : todos;
+    const iA = aberto ? listaNav.indexOf(aberto) : -1;
+    const passo = (n) => { const l = listaNav; const j = (iA + n + l.length) % l.length; this.setState({ aberto: l[j].id }); };
+    const fotos = [
+      { src: '/_blob/a03972790398d907aec3a7a56b2276c9', alt: 'Parede de espelhos com LED na loja' },
+      { src: '/_blob/2875a01ad846e478e370ab2faa950c29', alt: 'Espelhos orgânicos e com LED expostos na loja' }
+    ];
+    const iF = s.foto ?? -1;
+    const passoFoto = (n) => this.setState({ foto: (iF + n + fotos.length) % fotos.length });
+    const escolhidos = sel.map((id) => todos.find((p) => p.id === id)).filter(Boolean);
+    const porFolha = s.porFolha || 1, precos = s.precos !== false;
+    const folhas = [{ capa: true, um: false, quatro: false, p: null, itens: [] }];
+    if (porFolha === 1) escolhidos.forEach((p) => folhas.push({ capa: false, um: true, quatro: false, p: p, itens: [] }));
+    else for (let i = 0; i < escolhidos.length; i += 4) folhas.push({ capa: false, um: false, quatro: true, p: null, itens: escolhidos.slice(i, i + 4) });
+    folhas.forEach((fl, i) => { fl.pagina = (i + 1) + ' de ' + folhas.length; });
+    const op = (lista2, atual, chave) => lista2.map(([v, label]) => ({ label: label, ativo: atual === v ? 'true' : 'false', fundo: atual === v ? cor.ativoFundo : 'transparent', cor: atual === v ? cor.ativoTexto : cor.texto, borda: atual === v ? cor.ativoFundo : cor.bordaForte, ir: () => this.setState({ [chave]: v }) }));
+    const tela = s.tela || 'catalogo';
+    const irTela = (t) => { this.setState({ tela: t, aberto: null }); this.subirTela(); };
+    const hoje = new Date();
+    const meses = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'];
+    const n = sel.length;
+    return {
+      cor: cor, esquema: cor.escuro ? 'dark' : 'light', zap: zap,
+      telaCatalogo: tela === 'catalogo', telaImprimir: tela === 'imprimir',
+      irCatalogo: () => irTela('catalogo'), irImprimir: () => irTela('imprimir'),
+      qtdSel: n, rotuloImprimir: 'Catálogo para imprimir, ' + n + (n === 1 ? ' modelo marcado' : ' modelos marcados'),
+      formas: formas, forma: forma, led: led, tam: tam,
+      mudarForma: (e) => this.setState({ forma: e.target.value }),
+      mudarLed: (e) => this.setState({ led: e.target.value }),
+      mudarTam: (e) => this.setState({ tam: e.target.value }),
+      limpar: () => this.setState({ forma: 'todos', led: 'todos', tam: 'todos' }),
+      lista: lista, vazio: lista.length === 0, qtdLista: lista.length + (lista.length === 1 ? ' modelo' : ' modelos'),
+      temModal: !!aberto, m: aberto ? Object.assign({}, aberto, { posicao: (iA + 1) + ' de ' + listaNav.length }) : {},
+      fechar: () => this.setState({ aberto: null }), parar: (e) => e.stopPropagation(),
+      anterior: (e) => { e && e.stopPropagation(); passo(-1); }, proximo: (e) => { e && e.stopPropagation(); passo(1); },
+      toqueIni: (e) => { this.x0 = e.touches && e.touches[0] ? e.touches[0].clientX : null; },
+      toqueFim: (e) => { if (this.x0 == null) return; const dx = (e.changedTouches[0].clientX - this.x0); this.x0 = null; if (Math.abs(dx) > 50) passo(dx < 0 ? 1 : -1); },
+      toqueFimFoto: (e) => { if (this.x0 == null) return; const dx = (e.changedTouches[0].clientX - this.x0); this.x0 = null; if (Math.abs(dx) > 50) passoFoto(dx < 0 ? 1 : -1); },
+      temFoto: iF >= 0, fotoSrc: iF >= 0 ? fotos[iF].src : '', fotoAlt: iF >= 0 ? fotos[iF].alt : '', fotoPos: (iF + 1) + ' de ' + fotos.length,
+      abrirFoto0: () => this.setState({ foto: 0 }), abrirFoto1: () => this.setState({ foto: 1 }),
+      fecharFoto: () => this.setState({ foto: -1 }),
+      fotoAnt: (e) => { e.stopPropagation(); passoFoto(-1); }, fotoProx: (e) => { e.stopPropagation(); passoFoto(1); },
+      semSel: n === 0, temSel: n > 0,
+      usarTodos: () => this.setState({ sel: base.map((p) => p.id) }),
+      selLista: escolhidos.map((p) => ({ nome: p.nome, medidas: p.medidas, codigo: p.codigo, tirar: () => marcar(p.id) })),
+      capaLista: escolhidos.slice(0, 5).map((p) => ({ nome: p.nome, medidas: p.medidas, codigo: p.codigo })), capaMais: n > 5, capaMaisTxt: 'e mais ' + (n - 5) + (n - 5 === 1 ? ' modelo' : ' modelos'),
+      resumoSel: n + (n === 1 ? ' modelo:' : ' modelos:'),
+      opFolha: op([[1, '1 modelo'], [4, '4 modelos']], porFolha, 'porFolha'),
+      opPreco: op([[true, 'Mostrar'], [false, 'Esconder']], precos, 'precos'),
+      precos: precos, folhas: folhas,
+      dataHoje: meses[hoje.getMonth()] + ' de ' + hoje.getFullYear(),
+      imprimir: () => { try { window.print(); } catch (e) {} },
+      mostrarTopo: s.topo === true, subir: () => this.subirTela(),
+      trocarModo: () => this.setState({ modo: cor.escuro ? 'claro' : 'escuro' }),
+      rotuloModo: cor.escuro ? 'Modo claro' : 'Modo escuro',
+      iconeModo: cor.escuro ? 'M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M5.6 18.4L7 17M17 7l1.4-1.4M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z' : 'M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z'
+    };
+  }
+}
+
+return Component;
+})();
+</script>
+</body>
+</html>
