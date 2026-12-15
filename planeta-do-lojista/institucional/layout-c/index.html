@@ -23,6 +23,11 @@ body{margin:0}
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 <style>
 body{margin:0}
+@media (max-width: 359px){.pl-topo{padding-left:16px !important;padding-right:16px !important}.pl-zap-txt{display:none}.pl-zap{padding:10px 12px !important}}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
 </style>
 </head>
 <body>
@@ -147,10 +152,10 @@ body{margin:0}
 <template id="dc-m-CCabecalho">
 
 <header style="width: 100%; font-family: Inter, sans-serif; background: {{cor.cabecalhoC}}; color: #ffffff; border-bottom: 3px solid {{cor.destaque}}; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35); position: relative; z-index: 2">
-  <div style="max-width: 1180px; margin: 0 auto; padding: 12px 24px {{espacoBaixo}}; display: flex; align-items: center; justify-content: space-between; gap: 10px">
+  <div class="pl-topo" style="max-width: 1180px; margin: 0 auto; padding: 12px 24px {{espacoBaixo}}; display: flex; align-items: center; justify-content: space-between; gap: 10px">
     <a href="{{inicio}}" aria-label="Planeta do Lojista, página inicial" style="display: inline-flex; align-items: center; background: #ffffff; border-radius: 10px; padding: 4px 10px; text-decoration: none"><img src="img/39855d1a-11b7529c04441ab1f81db163871b308c.png" alt="Planeta do Lojista" style="height: 64px; width: auto; display: block"></a>
     <div style="display: flex; align-items: center; gap: 8px">
-      <a href="https://wa.me/5516993250601?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; box-sizing: border-box; padding: 10px 14px; border-radius: 10px; background: {{cor.destaque}}; color: #ffffff; font-weight: 700; text-decoration: none; font-size: 15px; white-space: nowrap"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.5A9 9 0 1 1 21 12z"/></svg>WhatsApp</a>
+      <a href="https://wa.me/5516993250601?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener" aria-label="WhatsApp" class="pl-zap" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; box-sizing: border-box; padding: 10px 14px; border-radius: 10px; background: {{cor.destaque}}; color: #ffffff; font-weight: 700; text-decoration: none; font-size: 15px; white-space: nowrap"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.5A9 9 0 1 1 21 12z"/></svg><span class="pl-zap-txt">WhatsApp</span></a>
       <sc-if value="{{celular}}" hint-placeholder-val="{{ false }}">
         <button type="button" onClick="{{alternar}}" aria-expanded="{{expandido}}" style="display: inline-flex; align-items: center; gap: 6px; min-height: 44px; box-sizing: border-box; padding: 10px 12px; border: 1.5px solid #c9cfe6; border-radius: 10px; background: transparent; color: #ffffff; font: 700 15px Inter, sans-serif; cursor: pointer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="{{iconeMenu}}"/></svg>Menu</button>
       </sc-if>
