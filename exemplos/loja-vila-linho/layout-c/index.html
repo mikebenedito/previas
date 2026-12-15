@@ -53,8 +53,8 @@ body{margin:0}
           </div>
         </div>
         <div style="flex: 1 1 380px; min-width: 0; position: relative; height: clamp(360px, 38cqi, 500px)">
-          <div style="position: absolute; top: 0; right: 0; width: 72%; height: 82%; border-radius: 10px; background: #c9b8a3; display: flex; align-items: flex-start; padding: 14px; box-sizing: border-box; color: {{cor.texto}}; font-size: 13px; font-weight: 600">Foto: vestido midi de linho</div>
-          <div style="position: absolute; bottom: 0; left: 0; width: 46%; height: 52%; border-radius: 10px; background: #b9c2b4; border: 6px solid {{cor.marcaTexto}}; display: flex; align-items: flex-end; padding: 12px; box-sizing: border-box; color: {{cor.texto}}; font-size: 13px; font-weight: 600">Foto: detalhe do tecido</div>
+          <div style="position: absolute; top: 0; right: 0; width: 72%; height: 82%; border-radius: 10px; background: url(img/518f200d-vestido-linho.jpg) center / cover no-repeat, #c9b8a3; display: flex; align-items: flex-start; padding: 14px; box-sizing: border-box; color: {{cor.texto}}; font-size: 13px; font-weight: 600" role="img" aria-label="Modelo com vestido de linho"></div>
+          <div style="position: absolute; bottom: 0; left: 0; width: 46%; height: 52%; border-radius: 10px; background: url(img/0aa99b25-tecido.jpg) center / cover no-repeat, #b9c2b4; border: 6px solid {{cor.marcaTexto}}; display: flex; align-items: flex-end; padding: 12px; box-sizing: border-box; color: {{cor.texto}}; font-size: 13px; font-weight: 600" role="img" aria-label="Detalhe do tecido de linho"></div>
           <button type="button" onClick="{{abrirVestido}}" style="position: absolute; right: 12px; bottom: 12px; display: flex; flex-direction: column; align-items: flex-start; padding: 12px 16px; border: 0; border-radius: 10px; background: {{cor.cartao}}; color: {{cor.texto}}; cursor: pointer; text-align: left; font: 14px Inter, sans-serif; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18)"><span>Vestido midi de linho</span><b style="font-size: 17px">R$ 229,90 →</b></button>
         </div>
       </div>
@@ -70,7 +70,7 @@ body{margin:0}
 
     <section style="max-width: 1200px; margin: 0 auto; padding: 56px 20px">
       <div style="background: {{cor.cartao}}; border-radius: 10px; overflow: hidden; display: flex; flex-wrap: wrap">
-        <div style="flex: 1 1 380px; min-width: 0; min-height: 420px; background: #d9d4c7; display: flex; align-items: flex-end; padding: 18px; box-sizing: border-box; color: {{cor.texto}}; font-size: 13px; font-weight: 600">Foto: o look completo no corpo</div>
+        <div style="flex: 1 1 380px; min-width: 0; min-height: 420px; background: url(img/fa2a9d3e-vestido-ar-livre.jpg) center / cover no-repeat, #d9d4c7; display: flex; align-items: flex-end; padding: 18px; box-sizing: border-box; color: {{cor.texto}}; font-size: 13px; font-weight: 600" role="img" aria-label="Modelo de vestido claro num campo de flores"></div>
         <div style="flex: 1 1 380px; min-width: 0; padding: clamp(24px, 3.4cqi, 40px); display: flex; flex-direction: column; gap: 16px">
           <span style="font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #b5532b">Look da semana</span>
           <h2 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 800; font-size: clamp(28px, 3.4cqi, 40px); line-height: 1.05; letter-spacing: -1px">Fim de tarde na praça</h2>
@@ -148,7 +148,7 @@ body{margin:0}
               <button type="button" onClick="{{f.ver}}" aria-label="Ver foto {{f.n}}" style="width: 72px; height: 90px; border-radius: 8px; border: 2px solid {{f.borda}}; background: {{p.tom}}; cursor: pointer; opacity: {{f.opac}}"></button>
             </sc-for>
           </div>
-          <div style="flex: 1; min-width: 0; aspect-ratio: 4 / 5; max-height: 620px; border-radius: 10px; background: {{p.tom}}; display: flex; align-items: flex-end; padding: 16px; box-sizing: border-box; color: {{cor.texto}}; font-size: 14px; font-weight: 600">Foto {{fotoAtual}} de 3</div>
+          <div style="flex: 1; min-width: 0; aspect-ratio: 4 / 5; max-height: 620px; border-radius: 10px; background: {{p.tom}}; display: flex; align-items: flex-end; padding: 16px; box-sizing: border-box; color: {{cor.texto}}; font-size: 14px; font-weight: 600"><span style="background: rgba(255,255,255,0.92); color: #1f1f1f; padding: 4px 10px; border-radius: 999px; font-size: 13px; font-weight: 600">Foto {{fotoAtual}} de 3</span></div>
         </div>
         <div style="flex: 1 1 340px; min-width: 0; background: {{cor.cartao}}; border-radius: 10px; padding: clamp(22px, 3cqi, 32px); display: flex; flex-direction: column; gap: 16px">
           <sc-if value="{{p.temSelo}}" hint-placeholder-val="{{ false }}"><span style="align-self: flex-start; padding: 3px 12px; border-radius: 999px; background: #b5532b; color: #ffffff; font-size: 13px; font-weight: 700">{{p.selo}}</span></sc-if>
@@ -262,7 +262,7 @@ body{margin:0}
   </sc-if>
 </div>
 </template>
-<script>window.DC_CONFIG = {"alvo":"CLoja","blobs":{},"links":{"CLoja.dc.html":"index.html"},"padroes":{"CLoja":{"tela":"inicio","marca":"#2f4a3e","modo":"claro","fundoClaro":"#fafaf7","secaoClaro":"#f0eee8","textoClaro":"#1b1d1c","textoSuaveClaro":"#5e625f","bordaClaro":"#e0ddd4","fundoEscuro":"#181818","secaoEscuro":"#222222","cartaoEscuro":"#2c2c2c","textoEscuro":"#f2f2f2","textoSuaveEscuro":"#b3b3b3","bordaEscuro":"#3d3d3d","marcaNoEscuro":"#a9c7b6"}},"nomesProps":{"CLoja":["tela","marca","modo","fundoClaro","secaoClaro","textoClaro","textoSuaveClaro","bordaClaro","fundoEscuro","secaoEscuro","cartaoEscuro","textoEscuro","textoSuaveEscuro","bordaEscuro","marcaNoEscuro"]},"props":{"modo":"claro"},"propCelular":null,"larguraCelular":760};</script>
+<script>window.DC_CONFIG = {"alvo":"CLoja","blobs":{"40fa8afa2c9001e4ab6cb54ec34a36e9":"img/40fa8afa-bermuda.jpg","41dec046b56c37f984bee24fb7cc70b3":"img/41dec046-camisa-linho.jpg","a2d389c4d006a10b48a3821dc91d8a15":"img/a2d389c4-camiseta.jpg","14b59322513a3e4674ef55aee620ea3b":"img/14b59322-pantalona.jpg","d234fecbc08ec13c712473e137fe4f72":"img/d234fecb-regata.jpg","211efa42556ca423d11b7f1520c31cc2":"img/211efa42-saia.jpg","0aa99b25690b3dbbddbba6058dad3f2b":"img/0aa99b25-tecido.jpg","d4a5e86c64e16928844c71d9f386da5f":"img/d4a5e86c-trico.jpg","fa2a9d3e4ba0dacc82f34e0d29fd4913":"img/fa2a9d3e-vestido-ar-livre.jpg","518f200da6ce77c8e2a3b1094ca0ac72":"img/518f200d-vestido-linho.jpg"},"links":{"CLoja.dc.html":"index.html"},"padroes":{"CLoja":{"tela":"inicio","marca":"#2f4a3e","modo":"claro","fundoClaro":"#fafaf7","secaoClaro":"#f0eee8","textoClaro":"#1b1d1c","textoSuaveClaro":"#5e625f","bordaClaro":"#e0ddd4","fundoEscuro":"#181818","secaoEscuro":"#222222","cartaoEscuro":"#2c2c2c","textoEscuro":"#f2f2f2","textoSuaveEscuro":"#b3b3b3","bordaEscuro":"#3d3d3d","marcaNoEscuro":"#a9c7b6"}},"nomesProps":{"CLoja":["tela","marca","modo","fundoClaro","secaoClaro","textoClaro","textoSuaveClaro","bordaClaro","fundoEscuro","secaoEscuro","cartaoEscuro","textoEscuro","textoSuaveEscuro","bordaEscuro","marcaNoEscuro"]},"props":{"modo":"claro"},"propCelular":"celular","larguraCelular":760};</script>
 <script>
 // dc-solto.js: faz um artboard .dc.html (protótipo do Claude) funcionar como página comum,
 // sem login e sem o editor. Lê os modelos de <template id="dc-m-<Nome>">, as classes de
@@ -357,6 +357,16 @@ body{margin:0}
     filhos(modelo.content, escopo, saida, ctx);
   }
 
+  // o que o campo mostra acompanha o protótipo (texto, lista de opções e caixinha de marcar)
+  function valores(el) {
+    var n = el.localName;
+    if (n !== 'input' && n !== 'textarea' && n !== 'select') return;
+    var tipo = el.getAttribute('type');
+    if (n === 'input' && (tipo === 'checkbox' || tipo === 'radio')) { if (el.__ev && el.__ev.change) el.checked = el.hasAttribute('checked'); return; }
+    if (tipo === 'file' || !el.hasAttribute('value')) return;
+    if (el.__ev && (el.__ev.input || el.__ev.change) && el.value !== el.getAttribute('value')) el.value = el.getAttribute('value');
+  }
+
   // monta nós novos (soltos) a partir do modelo
   function monta(no, escopo, saida, ctx) {
     if (no.nodeType === 3) {
@@ -404,7 +414,12 @@ body{margin:0}
       var m = v.match(SO_BURACO);
       if (n.indexOf('on') === 0 && n.length > 2) {
         var f = m ? procura(escopo, m[1]) : null;
-        if (typeof f === 'function') { el.__ev = el.__ev || {}; el.__ev[n.slice(2)] = f; ouvir(el, n.slice(2)); }
+        if (typeof f === 'function') {
+          var ev = n.slice(2);
+          // campo de texto: onChange reage a cada letra, igual ao protótipo no Claude
+          if (ev === 'change' && (el.localName === 'textarea' || (el.localName === 'input' && !/^(checkbox|radio|file|color|range)$/.test(no.getAttribute('type') || '')))) ev = 'input';
+          el.__ev = el.__ev || {}; el.__ev[ev] = f; ouvir(el, ev);
+        }
         continue;
       }
       var x;
@@ -422,6 +437,7 @@ body{margin:0}
     var dentro = [];
     filhos(no, escopo, dentro, ctx);
     for (var k = 0; k < dentro.length; k++) el.appendChild(dentro[k]);
+    valores(el);
     saida.push(el);
   }
   function filhos(no, escopo, saida, ctx) {
@@ -444,6 +460,7 @@ body{margin:0}
       velho.__ev = novo.__ev || {};
       for (var tipo in velho.__ev) ouvir(velho, tipo);
       remenda(velho, Array.prototype.slice.call(novo.childNodes));
+      valores(velho);
     }
     while (pai.childNodes.length > novos.length) pai.removeChild(pai.lastChild);
   }
@@ -498,14 +515,14 @@ class Component extends DCLogic {
   }
   produtos() {
     return [
-      { id: 'p1', nome: 'Camisa de linho manga longa', cat: 'masculino', basico: false, preco: 189.9, de: 0, novo: true, tom: '#d9d4c7', desc: 'Linho puro, caimento solto e botões de coco. Fresca para o calor e boa para ocasiões mais arrumadas.' },
-      { id: 'p2', nome: 'Vestido midi de linho', cat: 'feminino', basico: false, preco: 229.9, de: 0, novo: true, tom: '#c9b8a3', desc: 'Vestido midi com alças largas e amarração na cintura. Tecido leve que não marca o corpo.' },
-      { id: 'p3', nome: 'Calça pantalona', cat: 'feminino', basico: false, preco: 199.9, de: 249.9, novo: false, tom: '#b9c2b4', desc: 'Cintura alta com elástico atrás e pernas largas. Confortável do trabalho ao fim de semana.' },
-      { id: 'p4', nome: 'Camiseta básica de algodão', cat: 'masculino', basico: true, preco: 69.9, de: 0, novo: false, tom: '#e3e0d8', desc: 'Algodão penteado, gola que não laceia. Aquela que você quer em todas as cores.' },
-      { id: 'p5', nome: 'Bermuda de sarja', cat: 'masculino', basico: false, preco: 129.9, de: 159.9, novo: false, tom: '#cfc6b0', desc: 'Sarja com elastano, bolsos fundos e barra italiana.' },
-      { id: 'p6', nome: 'Blusa de tricô leve', cat: 'feminino', basico: false, preco: 159.9, de: 0, novo: true, tom: '#e0cfc0', desc: 'Tricô de fio fino, para as noites mais frescas do verão.' },
-      { id: 'p7', nome: 'Saia midi plissada', cat: 'feminino', basico: false, preco: 149.9, de: 0, novo: false, tom: '#c4cbc9', desc: 'Plissado que balança ao andar, com forro e cós de elástico.' },
-      { id: 'p8', nome: 'Regata básica canelada', cat: 'feminino', basico: true, preco: 59.9, de: 79.9, novo: false, tom: '#ede6da', desc: 'Malha canelada macia, combina com saias, calças e shorts.' }
+      { id: 'p1', nome: 'Camisa de linho manga longa', cat: 'masculino', basico: false, preco: 189.9, de: 0, novo: true, tom: 'url(/_blob/41dec046b56c37f984bee24fb7cc70b3) center / cover no-repeat, #d9d4c7', desc: 'Linho puro, caimento solto e botões de coco. Fresca para o calor e boa para ocasiões mais arrumadas.' },
+      { id: 'p2', nome: 'Vestido midi de linho', cat: 'feminino', basico: false, preco: 229.9, de: 0, novo: true, tom: 'url(/_blob/518f200da6ce77c8e2a3b1094ca0ac72) center / cover no-repeat, #c9b8a3', desc: 'Vestido midi com alças largas e amarração na cintura. Tecido leve que não marca o corpo.' },
+      { id: 'p3', nome: 'Calça pantalona', cat: 'feminino', basico: false, preco: 199.9, de: 249.9, novo: false, tom: 'url(/_blob/14b59322513a3e4674ef55aee620ea3b) center / cover no-repeat, #b9c2b4', desc: 'Cintura alta com elástico atrás e pernas largas. Confortável do trabalho ao fim de semana.' },
+      { id: 'p4', nome: 'Camiseta básica de algodão', cat: 'masculino', basico: true, preco: 69.9, de: 0, novo: false, tom: 'url(/_blob/a2d389c4d006a10b48a3821dc91d8a15) center / cover no-repeat, #e3e0d8', desc: 'Algodão penteado, gola que não laceia. Aquela que você quer em todas as cores.' },
+      { id: 'p5', nome: 'Bermuda de sarja', cat: 'masculino', basico: false, preco: 129.9, de: 159.9, novo: false, tom: 'url(/_blob/40fa8afa2c9001e4ab6cb54ec34a36e9) center / cover no-repeat, #cfc6b0', desc: 'Sarja com elastano, bolsos fundos e barra italiana.' },
+      { id: 'p6', nome: 'Blusa de tricô leve', cat: 'feminino', basico: false, preco: 159.9, de: 0, novo: true, tom: 'url(/_blob/d4a5e86c64e16928844c71d9f386da5f) center / cover no-repeat, #e0cfc0', desc: 'Tricô de fio fino, para as noites mais frescas do verão.' },
+      { id: 'p7', nome: 'Saia midi plissada', cat: 'feminino', basico: false, preco: 149.9, de: 0, novo: false, tom: 'url(/_blob/211efa42556ca423d11b7f1520c31cc2) center / cover no-repeat, #c4cbc9', desc: 'Plissado que balança ao andar, com forro e cós de elástico.' },
+      { id: 'p8', nome: 'Regata básica canelada', cat: 'feminino', basico: true, preco: 59.9, de: 79.9, novo: false, tom: 'url(/_blob/d234fecbc08ec13c712473e137fe4f72) center / cover no-repeat, #ede6da', desc: 'Malha canelada macia, combina com saias, calças e shorts.' }
     ];
   }
   subir() {
@@ -581,11 +598,11 @@ class Component extends DCLogic {
       abrir: () => this.ir('produto', { prod: x.id, tam: null, foto: 1 })
     });
     const cats = [
-      { id: 'todos', label: 'Todos', titulo: 'Todos os produtos', nav: 'Novidades', tom: '#d9d4c7' },
-      { id: 'feminino', label: 'Feminino', titulo: 'Feminino', nav: 'Feminino', tom: '#c9b8a3' },
-      { id: 'masculino', label: 'Masculino', titulo: 'Masculino', nav: 'Masculino', tom: '#b9c2b4' },
-      { id: 'basicos', label: 'Básicos', titulo: 'Básicos', nav: 'Básicos', tom: '#e3e0d8' },
-      { id: 'promocoes', label: 'Promoções', titulo: 'Promoções', nav: 'Promoções', tom: '#e0cfc0' }
+      { id: 'todos', label: 'Todos', titulo: 'Todos os produtos', nav: 'Novidades', tom: 'url(/_blob/fa2a9d3e4ba0dacc82f34e0d29fd4913) center / cover no-repeat, #d9d4c7' },
+      { id: 'feminino', label: 'Feminino', titulo: 'Feminino', nav: 'Feminino', tom: 'url(/_blob/211efa42556ca423d11b7f1520c31cc2) center / cover no-repeat, #c9b8a3' },
+      { id: 'masculino', label: 'Masculino', titulo: 'Masculino', nav: 'Masculino', tom: 'url(/_blob/a2d389c4d006a10b48a3821dc91d8a15) center / cover no-repeat, #b9c2b4' },
+      { id: 'basicos', label: 'Básicos', titulo: 'Básicos', nav: 'Básicos', tom: 'url(/_blob/d234fecbc08ec13c712473e137fe4f72) center / cover no-repeat, #e3e0d8' },
+      { id: 'promocoes', label: 'Promoções', titulo: 'Promoções', nav: 'Promoções', tom: 'url(/_blob/0aa99b25690b3dbbddbba6058dad3f2b) center / cover no-repeat, #e0cfc0' }
     ];
     const filtro = (x) => s.cat === 'todos' || (s.cat === 'basicos' ? x.basico : s.cat === 'promocoes' ? x.de > 0 : x.cat === s.cat);
     let lista = todos.filter(filtro);

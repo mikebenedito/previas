@@ -9,6 +9,10 @@
 <style>
 body{margin:0}
 </style>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&amp;family=Source+Sans+3:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
 </head>
 <body>
 <div id="dc-raiz"></div>
@@ -32,7 +36,7 @@ body{margin:0}
       <p style="margin: 0">[Texto da história da clínica: quando abriu, quem fundou e por quê. Exemplo: a clínica nasceu em 2014 com a ideia de atender cada paciente sem pressa, explicando tudo antes de começar.]</p>
       <p style="margin: 0">Hoje somos três dentistas, cada um na sua especialidade, para que a família inteira possa se tratar no mesmo lugar: dos primeiros dentes das crianças ao implante dos avós.</p>
     </div>
-    <div style="flex: 1 1 380px; min-width: 0; height: 400px; border-radius: 8px; background: {{cor.foto}}; display: flex; align-items: center; justify-content: center; color: {{cor.textoSuave}}; font-weight: 700; font-size: 15px">Foto: fachada da clínica</div>
+    <div style="flex: 1 1 380px; min-width: 0; height: 400px; border-radius: 8px; background: url(img/ae7ce97b-dentista-paciente.jpg) center / cover no-repeat, {{cor.foto}}; display: flex; align-items: center; justify-content: center; color: {{cor.textoSuave}}; font-weight: 700; font-size: 15px" role="img" aria-label="Dentista conversando com a paciente"></div>
   </section>
 
   <section style="background: {{cor.cartao}}; border-top: 1px solid {{cor.borda}}; border-bottom: 1px solid {{cor.borda}}">
@@ -49,9 +53,9 @@ body{margin:0}
   <section style="max-width: 1180px; margin: 0 auto; padding: 80px 24px; display: flex; flex-direction: column; gap: 28px">
     <h2 style="margin: 0; font-family: Lora, serif; font-weight: 600; font-size: clamp(28px, 3.2cqi, 38px); line-height: 1.15">Nosso espaço</h2>
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px">
-      <div style="height: 240px; border-radius: 8px; background: {{cor.foto}}; display: flex; align-items: center; justify-content: center; color: {{cor.textoSuave}}; font-weight: 700; font-size: 14px">Foto: recepção</div>
-      <div style="height: 240px; border-radius: 8px; background: {{cor.foto}}; display: flex; align-items: center; justify-content: center; color: {{cor.textoSuave}}; font-weight: 700; font-size: 14px">Foto: consultório</div>
-      <div style="height: 240px; border-radius: 8px; background: {{cor.foto}}; display: flex; align-items: center; justify-content: center; color: {{cor.textoSuave}}; font-weight: 700; font-size: 14px">Foto: sala das crianças</div>
+      <div style="height: 240px; border-radius: 8px; background: url(img/1d54858d-recepcao.jpg) center / cover no-repeat, {{cor.foto}}; display: flex; align-items: center; justify-content: center; color: {{cor.textoSuave}}; font-weight: 700; font-size: 14px" role="img" aria-label="Sala de espera da clínica"></div>
+      <div style="height: 240px; border-radius: 8px; background: url(img/28f9cf38-consultorio.jpg) center / cover no-repeat, {{cor.foto}}; display: flex; align-items: center; justify-content: center; color: {{cor.textoSuave}}; font-weight: 700; font-size: 14px" role="img" aria-label="Consultório com cadeira odontológica"></div>
+      <div style="height: 240px; border-radius: 8px; background: url(img/b426fbf9-sala-criancas.jpg) center / cover no-repeat, {{cor.foto}}; display: flex; align-items: center; justify-content: center; color: {{cor.textoSuave}}; font-weight: 700; font-size: 14px" role="img" aria-label="Sala das crianças"></div>
     </div>
   </section>
 
@@ -59,9 +63,9 @@ body{margin:0}
     <div style="max-width: 1180px; margin: 0 auto; padding: 80px 24px; display: flex; flex-direction: column; gap: 32px">
       <h2 style="margin: 0; font-family: Lora, serif; font-weight: 600; font-size: clamp(28px, 3.2cqi, 38px); line-height: 1.15">Quem vai te atender</h2>
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px">
-        <div style="display: flex; gap: 16px; align-items: flex-start"><div style="width: 96px; height: 96px; flex: none; border-radius: 50%; background: {{cor.foto}}; display: flex; align-items: center; justify-content: center; color: {{cor.textoSuave}}; font-size: 12px; font-weight: 700">Foto</div><div style="display: flex; flex-direction: column; gap: 4px"><h3 style="margin: 0; font-family: Lora, serif; font-weight: 600; font-size: 20px">[Dentista 1]</h3><span style="font-size: 15px; font-weight: 600; color: {{cor.marcaTexto}}">Clínica geral e implantes</span><p style="margin: 0; font-size: 15px; color: {{cor.textoSuave}}">[Formação e anos de experiência.] CRO [número].</p></div></div>
-        <div style="display: flex; gap: 16px; align-items: flex-start"><div style="width: 96px; height: 96px; flex: none; border-radius: 50%; background: {{cor.foto}}; display: flex; align-items: center; justify-content: center; color: {{cor.textoSuave}}; font-size: 12px; font-weight: 700">Foto</div><div style="display: flex; flex-direction: column; gap: 4px"><h3 style="margin: 0; font-family: Lora, serif; font-weight: 600; font-size: 20px">[Dentista 2]</h3><span style="font-size: 15px; font-weight: 600; color: {{cor.marcaTexto}}">Ortodontia</span><p style="margin: 0; font-size: 15px; color: {{cor.textoSuave}}">[Formação e anos de experiência.] CRO [número].</p></div></div>
-        <div style="display: flex; gap: 16px; align-items: flex-start"><div style="width: 96px; height: 96px; flex: none; border-radius: 50%; background: {{cor.foto}}; display: flex; align-items: center; justify-content: center; color: {{cor.textoSuave}}; font-size: 12px; font-weight: 700">Foto</div><div style="display: flex; flex-direction: column; gap: 4px"><h3 style="margin: 0; font-family: Lora, serif; font-weight: 600; font-size: 20px">[Dentista 3]</h3><span style="font-size: 15px; font-weight: 600; color: {{cor.marcaTexto}}">Odontopediatria</span><p style="margin: 0; font-size: 15px; color: {{cor.textoSuave}}">[Formação e anos de experiência.] CRO [número].</p></div></div>
+        <div style="display: flex; gap: 16px; align-items: flex-start"><div style="width: 96px; height: 96px; flex: none; border-radius: 50%; background: url(img/835b7bd4-dentista-1.jpg) center / cover no-repeat, {{cor.foto}}; display: flex; align-items: center; justify-content: center; color: {{cor.textoSuave}}; font-size: 12px; font-weight: 700" role="img" aria-label="Foto de [Dentista 1]"></div><div style="display: flex; flex-direction: column; gap: 4px"><h3 style="margin: 0; font-family: Lora, serif; font-weight: 600; font-size: 20px">[Dentista 1]</h3><span style="font-size: 15px; font-weight: 600; color: {{cor.marcaTexto}}">Clínica geral e implantes</span><p style="margin: 0; font-size: 15px; color: {{cor.textoSuave}}">[Formação e anos de experiência.] CRO [número].</p></div></div>
+        <div style="display: flex; gap: 16px; align-items: flex-start"><div style="width: 96px; height: 96px; flex: none; border-radius: 50%; background: url(img/d0425548-dentista-2.jpg) center / cover no-repeat, {{cor.foto}}; display: flex; align-items: center; justify-content: center; color: {{cor.textoSuave}}; font-size: 12px; font-weight: 700" role="img" aria-label="Foto de [Dentista 2]"></div><div style="display: flex; flex-direction: column; gap: 4px"><h3 style="margin: 0; font-family: Lora, serif; font-weight: 600; font-size: 20px">[Dentista 2]</h3><span style="font-size: 15px; font-weight: 600; color: {{cor.marcaTexto}}">Ortodontia</span><p style="margin: 0; font-size: 15px; color: {{cor.textoSuave}}">[Formação e anos de experiência.] CRO [número].</p></div></div>
+        <div style="display: flex; gap: 16px; align-items: flex-start"><div style="width: 96px; height: 96px; flex: none; border-radius: 50%; background: url(img/52391186-dentista-3.jpg) center / cover no-repeat, {{cor.foto}}; display: flex; align-items: center; justify-content: center; color: {{cor.textoSuave}}; font-size: 12px; font-weight: 700" role="img" aria-label="Foto de [Dentista 3]"></div><div style="display: flex; flex-direction: column; gap: 4px"><h3 style="margin: 0; font-family: Lora, serif; font-weight: 600; font-size: 20px">[Dentista 3]</h3><span style="font-size: 15px; font-weight: 600; color: {{cor.marcaTexto}}">Odontopediatria</span><p style="margin: 0; font-size: 15px; color: {{cor.textoSuave}}">[Formação e anos de experiência.] CRO [número].</p></div></div>
       </div>
     </div>
   </section>
@@ -141,7 +145,7 @@ body{margin:0}
   </div>
 </footer>
 </template>
-<script>window.DC_CONFIG = {"alvo":"Sobre","blobs":{},"links":{"Main.dc.html":"index.html","Sobre.dc.html":"sobre.html","Tratamentos.dc.html":"tratamentos.html","Contato.dc.html":"contato.html","CelInicio.dc.html":"index.html","CelSobre.dc.html":"sobre.html","CelTratamentos.dc.html":"tratamentos.html","CelContato.dc.html":"contato.html"},"padroes":{"Sobre":{"celular":false,"marca":"#1f3a5f","modo":"claro","fundoClaro":"#f6f8fb","secaoClaro":"#e9eef5","textoClaro":"#141b26","textoSuaveClaro":"#56606e","bordaClaro":"#dde4ee","fundoEscuro":"#181818","secaoEscuro":"#222222","cartaoEscuro":"#2c2c2c","textoEscuro":"#f2f2f2","textoSuaveEscuro":"#b3b3b3","bordaEscuro":"#3d3d3d","marcaNoEscuro":"#9fbbe0"},"Cabecalho":{"celular":false,"ativo":"inicio","marca":"#1f3a5f","modo":"claro","fundoClaro":"#f6f8fb","secaoClaro":"#e9eef5","textoClaro":"#141b26","textoSuaveClaro":"#56606e","bordaClaro":"#dde4ee","fundoEscuro":"#181818","secaoEscuro":"#222222","cartaoEscuro":"#2c2c2c","textoEscuro":"#f2f2f2","textoSuaveEscuro":"#b3b3b3","bordaEscuro":"#3d3d3d","marcaNoEscuro":"#9fbbe0"},"Rodape":{"celular":false,"marca":"#1f3a5f","modo":"claro","fundoClaro":"#f6f8fb","secaoClaro":"#e9eef5","textoClaro":"#141b26","textoSuaveClaro":"#56606e","bordaClaro":"#dde4ee","fundoEscuro":"#181818","secaoEscuro":"#222222","cartaoEscuro":"#2c2c2c","textoEscuro":"#f2f2f2","textoSuaveEscuro":"#b3b3b3","bordaEscuro":"#3d3d3d","marcaNoEscuro":"#9fbbe0"}},"nomesProps":{"Sobre":["celular","marca","modo","fundoClaro","secaoClaro","textoClaro","textoSuaveClaro","bordaClaro","fundoEscuro","secaoEscuro","cartaoEscuro","textoEscuro","textoSuaveEscuro","bordaEscuro","marcaNoEscuro"],"Cabecalho":["celular","ativo","marca","modo","fundoClaro","secaoClaro","textoClaro","textoSuaveClaro","bordaClaro","fundoEscuro","secaoEscuro","cartaoEscuro","textoEscuro","textoSuaveEscuro","bordaEscuro","marcaNoEscuro"],"Rodape":["celular","marca","modo","fundoClaro","secaoClaro","textoClaro","textoSuaveClaro","bordaClaro","fundoEscuro","secaoEscuro","cartaoEscuro","textoEscuro","textoSuaveEscuro","bordaEscuro","marcaNoEscuro"]},"props":{"modo":"claro"},"propCelular":"celular","larguraCelular":760};</script>
+<script>window.DC_CONFIG = {"alvo":"Sobre","blobs":{"28f9cf38eeac5a59cb6a84df4a0fe26e":"img/28f9cf38-consultorio.jpg","835b7bd4fc75ca286ddeade26743c215":"img/835b7bd4-dentista-1.jpg","d0425548957dd50613a51496f359fb93":"img/d0425548-dentista-2.jpg","523911866ea4b058f904cc437c58d982":"img/52391186-dentista-3.jpg","ae7ce97b6736e6073916947f3f7d2476":"img/ae7ce97b-dentista-paciente.jpg","1d54858d057616e0bbbb7af3340183fa":"img/1d54858d-recepcao.jpg","b426fbf9c520b40e82d3ad25ea3283c2":"img/b426fbf9-sala-criancas.jpg","e58b2aa0e186102d819c4a04cc6f8e22":"img/e58b2aa0-sorriso.jpg"},"links":{"Main.dc.html":"index.html","Sobre.dc.html":"sobre.html","Tratamentos.dc.html":"tratamentos.html","Contato.dc.html":"contato.html","Inicio.dc.html":"index.html","CelInicio.dc.html":"index.html","CelSobre.dc.html":"sobre.html","CelTratamentos.dc.html":"tratamentos.html","CelContato.dc.html":"contato.html"},"padroes":{"Sobre":{"celular":false,"marca":"#1f3a5f","modo":"claro","fundoClaro":"#f6f8fb","secaoClaro":"#e9eef5","textoClaro":"#141b26","textoSuaveClaro":"#56606e","bordaClaro":"#dde4ee","fundoEscuro":"#181818","secaoEscuro":"#222222","cartaoEscuro":"#2c2c2c","textoEscuro":"#f2f2f2","textoSuaveEscuro":"#b3b3b3","bordaEscuro":"#3d3d3d","marcaNoEscuro":"#9fbbe0"},"Cabecalho":{"celular":false,"ativo":"inicio","marca":"#1f3a5f","modo":"claro","fundoClaro":"#f6f8fb","secaoClaro":"#e9eef5","textoClaro":"#141b26","textoSuaveClaro":"#56606e","bordaClaro":"#dde4ee","fundoEscuro":"#181818","secaoEscuro":"#222222","cartaoEscuro":"#2c2c2c","textoEscuro":"#f2f2f2","textoSuaveEscuro":"#b3b3b3","bordaEscuro":"#3d3d3d","marcaNoEscuro":"#9fbbe0"},"Rodape":{"celular":false,"marca":"#1f3a5f","modo":"claro","fundoClaro":"#f6f8fb","secaoClaro":"#e9eef5","textoClaro":"#141b26","textoSuaveClaro":"#56606e","bordaClaro":"#dde4ee","fundoEscuro":"#181818","secaoEscuro":"#222222","cartaoEscuro":"#2c2c2c","textoEscuro":"#f2f2f2","textoSuaveEscuro":"#b3b3b3","bordaEscuro":"#3d3d3d","marcaNoEscuro":"#9fbbe0"}},"nomesProps":{"Sobre":["celular","marca","modo","fundoClaro","secaoClaro","textoClaro","textoSuaveClaro","bordaClaro","fundoEscuro","secaoEscuro","cartaoEscuro","textoEscuro","textoSuaveEscuro","bordaEscuro","marcaNoEscuro"],"Cabecalho":["celular","ativo","marca","modo","fundoClaro","secaoClaro","textoClaro","textoSuaveClaro","bordaClaro","fundoEscuro","secaoEscuro","cartaoEscuro","textoEscuro","textoSuaveEscuro","bordaEscuro","marcaNoEscuro"],"Rodape":["celular","marca","modo","fundoClaro","secaoClaro","textoClaro","textoSuaveClaro","bordaClaro","fundoEscuro","secaoEscuro","cartaoEscuro","textoEscuro","textoSuaveEscuro","bordaEscuro","marcaNoEscuro"]},"props":{"modo":"claro"},"propCelular":"celular","larguraCelular":760};</script>
 <script>
 // dc-solto.js: faz um artboard .dc.html (protótipo do Claude) funcionar como página comum,
 // sem login e sem o editor. Lê os modelos de <template id="dc-m-<Nome>">, as classes de
@@ -236,6 +240,16 @@ body{margin:0}
     filhos(modelo.content, escopo, saida, ctx);
   }
 
+  // o que o campo mostra acompanha o protótipo (texto, lista de opções e caixinha de marcar)
+  function valores(el) {
+    var n = el.localName;
+    if (n !== 'input' && n !== 'textarea' && n !== 'select') return;
+    var tipo = el.getAttribute('type');
+    if (n === 'input' && (tipo === 'checkbox' || tipo === 'radio')) { if (el.__ev && el.__ev.change) el.checked = el.hasAttribute('checked'); return; }
+    if (tipo === 'file' || !el.hasAttribute('value')) return;
+    if (el.__ev && (el.__ev.input || el.__ev.change) && el.value !== el.getAttribute('value')) el.value = el.getAttribute('value');
+  }
+
   // monta nós novos (soltos) a partir do modelo
   function monta(no, escopo, saida, ctx) {
     if (no.nodeType === 3) {
@@ -283,7 +297,12 @@ body{margin:0}
       var m = v.match(SO_BURACO);
       if (n.indexOf('on') === 0 && n.length > 2) {
         var f = m ? procura(escopo, m[1]) : null;
-        if (typeof f === 'function') { el.__ev = el.__ev || {}; el.__ev[n.slice(2)] = f; ouvir(el, n.slice(2)); }
+        if (typeof f === 'function') {
+          var ev = n.slice(2);
+          // campo de texto: onChange reage a cada letra, igual ao protótipo no Claude
+          if (ev === 'change' && (el.localName === 'textarea' || (el.localName === 'input' && !/^(checkbox|radio|file|color|range)$/.test(no.getAttribute('type') || '')))) ev = 'input';
+          el.__ev = el.__ev || {}; el.__ev[ev] = f; ouvir(el, ev);
+        }
         continue;
       }
       var x;
@@ -301,6 +320,7 @@ body{margin:0}
     var dentro = [];
     filhos(no, escopo, dentro, ctx);
     for (var k = 0; k < dentro.length; k++) el.appendChild(dentro[k]);
+    valores(el);
     saida.push(el);
   }
   function filhos(no, escopo, saida, ctx) {
@@ -323,6 +343,7 @@ body{margin:0}
       velho.__ev = novo.__ev || {};
       for (var tipo in velho.__ev) ouvir(velho, tipo);
       remenda(velho, Array.prototype.slice.call(novo.childNodes));
+      valores(velho);
     }
     while (pai.childNodes.length > novos.length) pai.removeChild(pai.lastChild);
   }
