@@ -9,10 +9,6 @@
 <style>
 body{margin:0}
 </style>
-<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&amp;family=Source+Sans+3:wght@400;600;700&amp;display=swap" rel="stylesheet">
-<style>
-body{margin:0}
-</style>
 </head>
 <body>
 <div id="dc-raiz"></div>
@@ -42,7 +38,7 @@ body{margin:0}
   <section style="background: {{cor.cartao}}; border-top: 1px solid {{cor.borda}}; border-bottom: 1px solid {{cor.borda}}">
     <div style="max-width: 1180px; margin: 0 auto; padding: 80px 24px; display: flex; flex-direction: column; gap: 32px">
       <h2 style="margin: 0; font-family: Lora, serif; font-weight: 600; font-size: clamp(28px, 3.2cqi, 38px); line-height: 1.15">Como trabalhamos</h2>
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px">
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 20px">
         <div style="background: {{cor.fundo}}; border: 1px solid {{cor.borda}}; border-radius: 8px; padding: 26px; display: flex; flex-direction: column; gap: 10px"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="{{cor.marcaTexto}}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><h3 style="margin: 0; font-family: Lora, serif; font-weight: 600; font-size: 21px">Sem espera</h3><p style="margin: 0; color: {{cor.textoSuave}}; font-size: 16px">Agende seu horário e seja atendido na hora.</p></div>
         <div style="background: {{cor.fundo}}; border: 1px solid {{cor.borda}}; border-radius: 8px; padding: 26px; display: flex; flex-direction: column; gap: 10px"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="{{cor.marcaTexto}}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H8l-4 4z"/></svg><h3 style="margin: 0; font-family: Lora, serif; font-weight: 600; font-size: 21px">Tudo explicado</h3><p style="margin: 0; color: {{cor.textoSuave}}; font-size: 16px">Você entende cada etapa antes de começar, com plano e orçamento por escrito.</p></div>
         <div style="background: {{cor.fundo}}; border: 1px solid {{cor.borda}}; border-radius: 8px; padding: 26px; display: flex; flex-direction: column; gap: 10px"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="{{cor.marcaTexto}}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V21H3z"/><path d="M9 21v-6h6v6"/></svg><h3 style="margin: 0; font-family: Lora, serif; font-weight: 600; font-size: 21px">Para a família toda</h3><p style="margin: 0; color: {{cor.textoSuave}}; font-size: 16px">Sala própria para crianças e especialistas para cada fase da vida.</p></div>
@@ -52,7 +48,7 @@ body{margin:0}
 
   <section style="max-width: 1180px; margin: 0 auto; padding: 80px 24px; display: flex; flex-direction: column; gap: 28px">
     <h2 style="margin: 0; font-family: Lora, serif; font-weight: 600; font-size: clamp(28px, 3.2cqi, 38px); line-height: 1.15">Nosso espaço</h2>
-    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px">
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 16px">
       <div style="height: 240px; border-radius: 8px; background: url(img/1d54858d-recepcao.jpg) center / cover no-repeat, {{cor.foto}}; display: flex; align-items: center; justify-content: center; color: {{cor.textoSuave}}; font-weight: 700; font-size: 14px" role="img" aria-label="Sala de espera da clínica"></div>
       <div style="height: 240px; border-radius: 8px; background: url(img/28f9cf38-consultorio.jpg) center / cover no-repeat, {{cor.foto}}; display: flex; align-items: center; justify-content: center; color: {{cor.textoSuave}}; font-weight: 700; font-size: 14px" role="img" aria-label="Consultório com cadeira odontológica"></div>
       <div style="height: 240px; border-radius: 8px; background: url(img/b426fbf9-sala-criancas.jpg) center / cover no-repeat, {{cor.foto}}; display: flex; align-items: center; justify-content: center; color: {{cor.textoSuave}}; font-weight: 700; font-size: 14px" role="img" aria-label="Sala das crianças"></div>
@@ -62,7 +58,7 @@ body{margin:0}
   <section style="background: {{cor.cartao}}; border-top: 1px solid {{cor.borda}}">
     <div style="max-width: 1180px; margin: 0 auto; padding: 80px 24px; display: flex; flex-direction: column; gap: 32px">
       <h2 style="margin: 0; font-family: Lora, serif; font-weight: 600; font-size: clamp(28px, 3.2cqi, 38px); line-height: 1.15">Quem vai te atender</h2>
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px">
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 24px">
         <div style="display: flex; gap: 16px; align-items: flex-start"><div style="width: 96px; height: 96px; flex: none; border-radius: 50%; background: url(img/835b7bd4-dentista-1.jpg) center / cover no-repeat, {{cor.foto}}; display: flex; align-items: center; justify-content: center; color: {{cor.textoSuave}}; font-size: 12px; font-weight: 700" role="img" aria-label="Foto de [Dentista 1]"></div><div style="display: flex; flex-direction: column; gap: 4px"><h3 style="margin: 0; font-family: Lora, serif; font-weight: 600; font-size: 20px">[Dentista 1]</h3><span style="font-size: 15px; font-weight: 600; color: {{cor.marcaTexto}}">Clínica geral e implantes</span><p style="margin: 0; font-size: 15px; color: {{cor.textoSuave}}">[Formação e anos de experiência.] CRO [número].</p></div></div>
         <div style="display: flex; gap: 16px; align-items: flex-start"><div style="width: 96px; height: 96px; flex: none; border-radius: 50%; background: url(img/d0425548-dentista-2.jpg) center / cover no-repeat, {{cor.foto}}; display: flex; align-items: center; justify-content: center; color: {{cor.textoSuave}}; font-size: 12px; font-weight: 700" role="img" aria-label="Foto de [Dentista 2]"></div><div style="display: flex; flex-direction: column; gap: 4px"><h3 style="margin: 0; font-family: Lora, serif; font-weight: 600; font-size: 20px">[Dentista 2]</h3><span style="font-size: 15px; font-weight: 600; color: {{cor.marcaTexto}}">Ortodontia</span><p style="margin: 0; font-size: 15px; color: {{cor.textoSuave}}">[Formação e anos de experiência.] CRO [número].</p></div></div>
         <div style="display: flex; gap: 16px; align-items: flex-start"><div style="width: 96px; height: 96px; flex: none; border-radius: 50%; background: url(img/52391186-dentista-3.jpg) center / cover no-repeat, {{cor.foto}}; display: flex; align-items: center; justify-content: center; color: {{cor.textoSuave}}; font-size: 12px; font-weight: 700" role="img" aria-label="Foto de [Dentista 3]"></div><div style="display: flex; flex-direction: column; gap: 4px"><h3 style="margin: 0; font-family: Lora, serif; font-weight: 600; font-size: 20px">[Dentista 3]</h3><span style="font-size: 15px; font-weight: 600; color: {{cor.marcaTexto}}">Odontopediatria</span><p style="margin: 0; font-size: 15px; color: {{cor.textoSuave}}">[Formação e anos de experiência.] CRO [número].</p></div></div>
@@ -92,8 +88,8 @@ body{margin:0}
       <span>Seg a sex 8h–19h · Sáb 8h–12h · (00) 0000-0000</span>
     </div>
   </div>
-  <div style="max-width: 1180px; margin: 0 auto; padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; gap: 12px">
-    <a href="{{inicio}}" style="display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: {{cor.marcaTexto}}"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="{{cor.marcaTexto}}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V11M12 11c0-4 3-7 7-7 0 4-3 7-7 7zM12 14c0-3-2.5-5.5-6-5.5 0 3.5 2.5 5.5 6 5.5z"/></svg><span style="font-family: Lora, serif; font-weight: 600; font-size: 22px; white-space: nowrap">Raiz Odontologia</span></a>
+  <div style="max-width: 1180px; margin: 0 auto; padding: 14px min(24px, 4.5vw); display: flex; align-items: center; justify-content: space-between; gap: 12px">
+    <a href="{{inicio}}" style="display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: {{cor.marcaTexto}}"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="{{cor.marcaTexto}}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V11M12 11c0-4 3-7 7-7 0 4-3 7-7 7zM12 14c0-3-2.5-5.5-6-5.5 0 3.5 2.5 5.5 6 5.5z"/></svg><span style="font-family: Lora, serif; font-weight: 600; font-size: min(22px, 5.4vw); white-space: nowrap">Raiz Odontologia</span></a>
     <sc-if value="{{menuLinha}}" hint-placeholder-val="{{ true }}">
     <a href="{{contato}}" style="display: inline-flex; align-items: center; min-height: 44px; box-sizing: border-box; padding: 10px 16px; border-radius: 6px; background: {{cor.botao}}; color: #ffffff; font-weight: 700; text-decoration: none; font-size: 15px; white-space: nowrap">Agendar</a>
     </sc-if>
@@ -128,13 +124,13 @@ body{margin:0}
       <p style="margin: 0; font-family: Lora, serif; font-weight: 600; font-size: clamp(26px, 3cqi, 38px); line-height: 1.2">Sua primeira avaliação é <span style="color: #e6c98f">por nossa conta.</span></p>
       <a href="{{l.contato}}" style="display: inline-flex; align-items: center; min-height: 52px; box-sizing: border-box; padding: 12px 26px; border-radius: 6px; background: {{cor.cartao}}; color: {{cor.texto}}; font-weight: 700; text-decoration: none; white-space: nowrap; gap: 8px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.5A9 9 0 1 1 21 12z"/></svg>Agendar pelo WhatsApp</a>
     </div>
-    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 32px; font-size: 15px">
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(190px, 100%), 1fr)); gap: 32px; font-size: 15px">
       <div style="display: flex; flex-direction: column; gap: 12px">
         <span style="font-family: Lora, serif; font-weight: 600; font-size: 22px">Raiz Odontologia</span>
         <p style="margin: 0; color: #c3cad6">Clínica odontológica de família no centro de Santa Rosa.</p>
         <div style="display: flex; gap: 10px">
-          <a href="#" aria-label="Instagram" style="width: 44px; height: 44px; border: 1px solid #3a4658; border-radius: 6px; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg></a>
-          <a href="#" aria-label="WhatsApp" style="width: 44px; height: 44px; border: 1px solid #3a4658; border-radius: 6px; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg></a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram" style="width: 44px; height: 44px; border: 1px solid #3a4658; border-radius: 6px; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg></a>
+          <a href="https://wa.me/" target="_blank" rel="noopener" aria-label="WhatsApp" style="width: 44px; height: 44px; border: 1px solid #3a4658; border-radius: 6px; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg></a>
         </div>
       </div>
       <div style="display: flex; flex-direction: column; gap: 8px"><span style="font-weight: 700; color: #e6c98f; text-transform: uppercase; letter-spacing: 1px; font-size: 13px">Navegue</span><a href="{{l.inicio}}" style="text-decoration: none; color: #c3cad6">Início</a><a href="{{l.sobre}}" style="text-decoration: none; color: #c3cad6">A clínica</a><a href="{{l.tratamentos}}" style="text-decoration: none; color: #c3cad6">Tratamentos</a><a href="{{l.contato}}" style="text-decoration: none; color: #c3cad6">Contato</a></div>
@@ -512,8 +508,8 @@ class Component extends DCLogic {
         href: cel ? it.cel : it.href,
         label: it.label,
         current: it.id === ativo ? 'page' : 'false',
-        cor: it.id === ativo ? marca : "#56606e",
-        sombra: it.id === ativo ? "inset 0 -3px 0 " + marca : "none"
+        cor: it.id === ativo ? ((this.cor && this.cor.escuro) ? this.cor.marcaTexto : marca) : ((this.cor && this.cor.textoSuave) || "#56606e"),
+        sombra: it.id === ativo ? "inset 0 -3px 0 " + ((this.cor && this.cor.escuro) ? this.cor.marcaTexto : marca) : "none"
       }))
     };
   }
