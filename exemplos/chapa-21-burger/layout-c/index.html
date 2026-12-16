@@ -49,7 +49,7 @@ a{color:inherit}
     <sc-if value="{{menuAberto}}" hint-placeholder-val="{{ false }}">
       <nav aria-label="Menu do celular" style="padding: 4px 24px 18px; display: flex; flex-direction: column; font-weight: 700; font-size: 18px; border-top: 1px solid #3a2f26">
         <sc-for list="{{linksMenu}}" as="l" hint-placeholder-count="5">
-          <a href="{{l.href}}" onClick="{{fecharMenu}}" style="display: flex; align-items: center; justify-content: space-between; min-height: 52px; border-bottom: 1px solid #3a2f26; text-decoration: none">{{l.nome}}<span aria-hidden="true" style="color: #f2b33d">→</span></a>
+          <a href="{{l.href}}" onClick="{{l.ir}}" style="display: flex; align-items: center; justify-content: space-between; min-height: 52px; border-bottom: 1px solid #3a2f26; text-decoration: none">{{l.nome}}<span aria-hidden="true" style="color: #f2b33d">→</span></a>
         </sc-for>
         <a class="menu-cta" href="{{zap}}" target="_blank" rel="noopener" style="align-items: center; justify-content: center; gap: 8px; min-height: 52px; margin-top: 14px; border-radius: 2px; background: #f2b33d; color: #17110d; font-weight: 700; text-decoration: none; text-transform: uppercase"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#17110d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.5A9 9 0 1 1 21 12z"/></svg>Pedir agora</a>
       </nav>
@@ -490,6 +490,25 @@ class Component extends DCLogic {
     try { document.addEventListener('scroll', this.onRolar, true); } catch (e) {}
   }
   componentWillUnmount() { try { document.removeEventListener('scroll', this.onRolar, true); } catch (e) {} }
+  rolar(id) {
+    try {
+      const raiz = this.achaRaiz();
+      const alvo = raiz ? raiz.querySelector('#' + id) : null;
+      if (!alvo) return;
+      let p = alvo.parentElement;
+      while (p) {
+        const o = getComputedStyle(p).overflowY;
+        if ((o === 'auto' || o === 'scroll') && p.scrollHeight > p.clientHeight) {
+          const escala = (p.getBoundingClientRect().height / p.offsetHeight) || 1;
+          const topo = p.scrollTop + (alvo.getBoundingClientRect().top - p.getBoundingClientRect().top) / escala;
+          p.scrollTo({ top: topo, behavior: 'smooth' });
+          return;
+        }
+        p = p.parentElement;
+      }
+      alvo.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    } catch (e) {}
+  }
   irTopo() { try { if (this.rolador) this.rolador.scrollTo({ top: 0, behavior: 'smooth' }); else window.scrollTo({ top: 0, behavior: 'smooth' }); } catch (e) {} }
   renderVals() {
     if (!this.raiz) this.raiz = 'ch21' + Math.random().toString(36).slice(2, 9);
@@ -564,7 +583,7 @@ class Component extends DCLogic {
       menuAberto: s.menu === true, menuExpandido: s.menu === true ? 'true' : 'false',
       iconeMenu: s.menu === true ? 'M6 6l12 12M18 6L6 18' : 'M4 7h16M4 12h16M4 17h16',
       alternarMenu: () => this.setState({ menu: !(this.state?.menu === true) }), fecharMenu: () => this.setState({ menu: false }),
-      linksMenu: [['Cardápio', '#c-cardapio'], ['Combos', '#c-combos'], ['Delivery', '#c-delivery'], ['Dúvidas', '#c-duvidas'], ['Contato', '#c-contato']].map(([nome, href]) => ({ nome, href })),
+      linksMenu: [['Cardápio', '#c-cardapio'], ['Combos', '#c-combos'], ['Delivery', '#c-delivery'], ['Dúvidas', '#c-duvidas'], ['Contato', '#c-contato']].map(([nome, href]) => ({ nome, href, ir: (e) => { if (e && e.preventDefault) e.preventDefault(); this.setState({ menu: false }); setTimeout(() => this.rolar(href.slice(1)), 80); } })),
       abas: abas, itens: itens, notaAba: cardapio[aba].nota,
       linksRodape: Object.keys(cardapio).map((k) => ({ nome: cardapio[k].nome, ir: () => irAba(k) })),
       combos: combos, duvidas: duvidas,
